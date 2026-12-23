@@ -24,6 +24,19 @@ drops, sends `go_away` or silently stalls.
 
 **Result.** Baseline 66.1 training / 53.8 held-out at $0.0631/min → final (v7) 84.8 / 81.7 at $0.0630/min.
 
+**Who made what.**
+
+| version | author | how it came about | decision |
+|---|---|---|---|
+| v2 | system | first optimiser proposal from v1's calls | accepted, +16.4 (the quality gain; v7's later +2.3 is within noise) |
+| v3, v4 | system | next optimiser proposals | rejected; the loop stopped (patience 2) |
+| v5, v6 | me | prompt rewrites after listening to v2's calls | rejected (−3.1, −3.7) |
+| v7 | me | cost change: v2's prompt, knowledge pack −57% | accepted on the cost gate (−19% $/min) |
+
+So the system produced the quality improvement on its own; the cost reduction was my decision, made from the usage
+data, and only *tested* by the system. The optimiser's instructions are about call quality and say nothing about
+cost, so a reviewer running the loop from the starter prompt gets a quality climb but no cost round.
+
 ## What I heard in the calls
 
 - **Baseline:** generic, pitches before asking who's going or why, invents details.
@@ -100,6 +113,8 @@ offer term (numbers re-checked against `data/`). The prompt is v2's, byte for by
 - **More runs per candidate (3).** That lets the gate accept real but smaller gains, like v5's opening.
 - **Targeted optimiser edits:** one failing behaviour per round, a diff budget, and the reasons earlier candidates
   were rejected.
+- **Make cost a loop stage:** after the quality rounds, have the optimiser propose cost cuts (a smaller knowledge
+  pack first) and gate them with the cost gate, so the whole path from starter prompt to final is automatic.
 - **Cost:** activity-detection tuning with an interruption test set; a knowledge pack trimmed per lead.
 - **Production:**
   - confirm identity before naming the trip;

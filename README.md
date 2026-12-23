@@ -24,6 +24,13 @@ reports at Google's paid prices. Full record, including the rejected versions: [
 
 v3, v4 (system) and v5, v6 (me) were tested the same way and rejected by the gate.
 
+**What was automatic and what wasn't.** The quality gain (66.1 → 82.5) came from the automatic loop: one command
+took the starter prompt to v2 with no human edits. The loop then proposed v3 and v4, the gate rejected both, and it
+stopped. Everything after that was me: v5 and v6 (my prompt rewrites after listening to calls, rejected) and v7 (my
+cost change: v2's prompt unchanged, knowledge pack cut by 57%). My versions went through exactly the same test and
+gate as the system's (`./improve.sh --candidate`), and the record marks each version's author. The loop optimises
+quality only; it never proposes a cost change by itself.
+
 ## Setup
 
 Python ≥ 3.10, macOS or Linux. A free Google AI Studio key is enough.
@@ -72,6 +79,11 @@ A new lineage starts from v1 (the starter prompt, unchanged): it first tests v1,
 
 It stops after `--rounds` or 2 rejected rounds in a row, then tests the best version on 3 **held-out** scenarios
 the optimiser never sees. A lineage other than `main` never moves the `final` alias.
+
+**What to expect when you run it.** It reproduces the *quality* climb from the starter prompt without any human
+step. It will not produce the same versions as ours (calls vary, the optimiser's output varies), and it will not
+reproduce the cost cut, because the optimiser aims at quality only. Cost changes are made by hand and tested with
+`./improve.sh --candidate <vid>` and `kind: cost` in the version's manifest (see GUIDE.md §4.3, worked example §5).
 
 **Time and quota on a free key.** One test run is ~15–20 min (calls run 1–2 at a time to stay under Live's 65K
 tokens/minute), judging ~3 min. A round is ~20–40 min. A 3-round lineage uses ~100 judge requests (free daily

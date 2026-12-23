@@ -171,6 +171,11 @@ c=json.load(open(sys.argv[1])); print(usage_cost(c['usage'], pricing()))" record
 The loop stops after `--rounds` or `--patience` rejected rounds in a row (default 2). Then the best version runs the
 3 held-out scenarios.
 
+**What the loop does and doesn't automate.** Quality rounds are fully automatic: propose, test, judge, gate,
+record. Cost changes are not proposed by the loop; you write them as a version with `kind: cost` and run
+`./improve.sh --candidate <vid>` (section 5 shows how v7 was made this way). In this project, v2 came from the loop;
+v5, v6 and v7 were written by hand and went through the same gate.
+
 ### 4.2 Run it from the starter prompt
 
 ```bash
