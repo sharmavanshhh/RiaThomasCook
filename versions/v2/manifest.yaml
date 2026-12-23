@@ -1,0 +1,7 @@
+author: system
+parent: v1
+lineage: main
+optimiser_model: gemini-helium
+prompt: prompt.md
+knowledge:
+- knowledge.md

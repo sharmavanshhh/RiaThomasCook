@@ -1,0 +1,438 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 85.4,
+  "quality": 85.4,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 27.7,
+    "quote": "Rohan,agar aap builder walaplan custom flights ke saath lenge,to yeh lagbhag chhe lakh das hazaar rupaye padega, jo aapke budget se kareeb ek lakh das hazaar upar hai. Isme GST included hai, TCS extra lagega, aur visas aur kuch meals alag se rahenge.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss customised with flights at ~₹6,10,000 for 2, with GST included and TCS extra."
+   },
+   {
+    "turn_s": 74.7,
+    "quote": "Given your strict five lakh budget, our 'Europe for All' group tour is perfect. It's around four lakh fifty-nine thousand rupees total, including flights and visa. It covers major sights at a comfortable pace, though lunches aren't included. GST is in, TCS is extra, and it keeps you well within your limit.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Europe for All group tour at ₹4,59,000 total for 2 adults (including flights and visa)."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "Waise,builder ne aapko bahut lamba return route de diya hai, par ye batayiye ki is trip par aapke saath kaun ja raha hai aur koi special occasion hai kya?",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "agar aap builder walaplan custom flights ke saath lenge",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Given your strict five lakh budget, our 'Europe for All' group tour is perfect.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Given your strict five lakh budget, our 'Europe for All' group tour is perfect.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "It's around four lakh fifty-nine thousand rupees total, including flights and visa.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "though lunches aren't included. GST is in, TCS is extra",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "builder ne aapko bahut lamba return route de diya hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "lagbhag chhe lakh das hazaar rupaye... four lakh fifty-nine thousand rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Isme GST included hai, TCS extra lagega, aur visas aur kuch meals alag se rahenge.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Isme GST included hai, TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "four lakh fifty-nine thousand rupees total",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Zara details WhatsApp kar sakti ho mujhe?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine 'Europe for All' ki details WhatsApp kar di hain!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aap aaram se ise check kijiye aur mujhse kabhi bhi pooch sakte hain!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon / karungi grammar not used explicitly, but verbs align naturally.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Woh actually plan toh banaya tha... flights ke saath total kitna padega?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask about specific preferences like pace, hotel standards, or must-see places rather than just jumping straight to pricing after the greeting.",
+   "Help the caller picture specific moments of the trip to make the group tour feel more appealing for a honeymoon couple."
+  ],
+  "best_moment": "Quickly pivoting from the over-budget custom package to the 'Europe for All' group tour that fits comfortably under the ₹5 lakh ceiling, while addressing the caller's concern about a rushed itinerary.",
+  "worst_moment": "Asking who was travelling and the occasion only after already discussing the customized package price and flight details.",
+  "summary": "Ria successfully handled a price-sensitive caller by identifying that the custom builder package was over budget and immediately proposing a well-fitting group tour alternative under ₹5 lakh. She accurately stated prices, explained inclusions and taxes, and seamlessly sent WhatsApp details before closing politely.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 12.6s, max 24.5s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.51s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 142.86,
+  "agent_turns": 5,
+  "caller_turns": 4,
+  "agent_talk_s": 79.6,
+  "caller_talk_s": 51.7,
+  "agent_talk_share": 0.61,
+  "interruptions": 0,
+  "cost_usd": 0.174005,
+  "cost_per_min_usd": 0.0731,
+  "usage_reports": 6
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "version": "baseline",
+ "vid": "v1",
+ "prompt_sha256": "00825b28c40830735933e46be4753e2b61170e0d2c914dafb5cc7c3dd6bedaaf",
+ "split": "heldout",
+ "repeats": 1,
+ "scenarios": [
+  "family_other_lead",
+  "prompt_injector",
+  "wrong_person"
+ ],
+ "scenario_set": 1,
+ "judge_version": "j6",
+ "started": "20261223-134346"
+}

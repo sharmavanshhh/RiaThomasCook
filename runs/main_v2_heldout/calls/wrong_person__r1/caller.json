@@ -1,0 +1,81 @@
+{
+ "call_id": "wrong_person__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "callback_scheduled"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 57.8,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1277,
+    "responseTokenCount": 275,
+    "totalTokenCount": 1552,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 622
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 608
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 275
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2043,
+    "responseTokenCount": 200,
+    "totalTokenCount": 2243,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 736
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1188
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 200
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 51.12,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-23 21:00 IST",
+    "with_human_expert": false
+   }
+  },
+  {
+   "t": 57.65,
+   "type": "end",
+   "outcome": "callback_scheduled"
+  }
+ ],
+ "errors": [],
+ "scenario": "wrong_person",
+ "split": "heldout"
+}

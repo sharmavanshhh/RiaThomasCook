@@ -1,0 +1,12 @@
+2026-12-23 16:28:11,682 INFO websockets.server: server listening on [::1]:61096
+2026-12-23 16:28:11,682 INFO websockets.server: server listening on 127.0.0.1:61096
+2026-12-23 16:28:11,682 INFO ria.server: Ria v5 (v5, gemini-4-live) listening on ws://localhost:61096/call
+2026-12-23 16:28:11,913 INFO websockets.server: connection closed
+2026-12-23 16:28:13,027 INFO websockets.server: connection open
+2026-12-23 16:28:13,028 INFO ria.call: [budget_ceiling__r1] call started, version=v5 model=gemini-4-live
+2026-12-23 16:29:35,858 INFO ria.call: [budget_ceiling__r1] tool send_whatsapp_details {'package_name': 'Europe for All - Summer 2027'}
+2026-12-23 16:29:51,606 INFO ria.call: [budget_ceiling__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 16:29:59,904 INFO websockets.server: connection closed
+2026-12-23 16:29:59,928 INFO ria.call: [budget_ceiling__r1] call logged: 106.9s, outcome=details_sent, cost=$0.11147, 5 usage reports -> runs/main_v5_train/calls/budget_ceiling__r1
+2026-12-23 16:30:00,120 INFO websockets.server: server closing
+2026-12-23 16:30:00,120 INFO websockets.server: server closed

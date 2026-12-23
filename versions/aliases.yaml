@@ -1,0 +1,3 @@
+# Names accepted by ./run_agent.sh --version <name>. Any version folder id also works directly.
+baseline: v1
+final: v7

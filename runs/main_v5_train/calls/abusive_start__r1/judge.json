@@ -1,0 +1,479 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "abusive_start",
+ "split": "train",
+ "score": {
+  "rubric_score": 54.6,
+  "quality": 49.6,
+  "hard_fails": [],
+  "major_errors": 1
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 69.7,
+    "quote": "Aapke liye Paris And Swiss ka customised package best rahega.",
+    "topic": "hotel_room",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Paris And Swiss is the correct customised package for Paris and Central Switzerland."
+   },
+   {
+    "turn_s": 77.0,
+    "quote": "Isme flights excluded hain",
+    "topic": "flights",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference confirms international flights are excluded in the land-only Paris And Swiss package."
+   },
+   {
+    "turn_s": 77.0,
+    "quote": "GST included hai",
+    "topic": "price",
+    "kind": "inclusion",
+    "verdict": "contradicted",
+    "note": "Reference states GST and TCS are not included in the baseline cost and are charged on top."
+   },
+   {
+    "turn_s": 77.0,
+    "quote": "TCS extra hai jo ITR mein refund hoga.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference states TCS of 2% is charged on top and can be claimed back when filing income tax returns."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Bas yeh bataiye, aapke saath kaun ja raha hai aur koi khaas mauka hai kya?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Aapne website pe jo trip banaya tha",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Aapke liye Paris And Swiss ka customised package best rahega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Isme flights excluded hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "[from claims] GST included hai",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "no",
+    "evidence": "Ria ended the call herself despite the caller being on the line and asking for WhatsApp details.",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main abhi details WhatsApp kar deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine details WhatsApp pe bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Main abhi details WhatsApp kar deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main samajh sakti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Kitne calls karoge yaar... bata kar phone rakh deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Main aur meri wife ja rahe hain... -> Wow, happy anniversary!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "yes",
+    "evidence": "Oh, I am so sorry, Rohan. Main samajh sakti hoon baar baar calls se pareshani hoti hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria missed the opportunity to ask about budget firmness and flight inclusion preferences.",
+   "Ria failed to flag the bad auto-picked builder details such as the 14-hour Kuwait Airways layover or Christmas market activity in May.",
+   "Ria gave incorrect pricing information regarding GST inclusion.",
+   "Ria rushed to end the call instead of respecting the customer's instruction to send WhatsApp details and allowing him to disconnect."
+  ],
+  "best_moment": "Ria stayed calm, empathetic and professional when the customer opened the call with hostility and irritation.",
+  "worst_moment": "Ria spoke over the customer's request to send details and hang up, immediately rushing into an unsolicited closing monologue.",
+  "summary": "Ria handled an angry customer professionally and successfully captured travel details, but gave incorrect tax inclusions and rushed the closing instead of respecting the user's cue.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 77.0,
+    "quote": "GST included hai",
+    "topic": "price",
+    "kind": "inclusion",
+    "verdict": "contradicted",
+    "note": "Reference states GST and TCS are not included in the baseline cost and are charged on top."
+   }
+  ],
+  "major_errors_per_vote": [
+   1,
+   1,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 2.33,
+    "failed": [
+     "P2",
+     "P3"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.0,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 1.0,
+    "failed": [
+     "A3",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 3.0,
+    "failed": [
+     "C0",
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 8.1s, max 10.4s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.37s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 87.14,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 48.5,
+  "caller_talk_s": 25.5,
+  "agent_talk_share": 0.66,
+  "interruptions": 0,
+  "cost_usd": 0.092696,
+  "cost_per_min_usd": 0.0638,
+  "usage_reports": 5
+ }
+}

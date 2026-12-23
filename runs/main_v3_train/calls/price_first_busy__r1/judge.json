@@ -1,0 +1,452 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "price_first_busy",
+ "split": "train",
+ "score": {
+  "rubric_score": 82.8,
+  "quality": 82.8,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 31.9,
+    "quote": "आपके बिल्ट ट्रिप का ballpark total लगभग six lakh ten thousand rupees पड़ेगा, जो आपके five lakh के बजट से थोड़ा ऊपर है। इसमें आपकी flights शामिल हैं, GST पाँच परसेंट इंक्लूडेड है, और TCS दो परसेंट एक्स्ट्रा लगेगा।",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference confirms Paris and Swiss with flights is ~₹6,10,000, 5% GST included, 2% TCS extra, and above the 5 lakh budget."
+   },
+   {
+    "turn_s": 31.9,
+    "quote": "एक दिक्कत यह भी है कि बिल्ट ट्रिप में Kuwait Airways का बहुत लंबा लेओवर वाला फ्लाइट है。",
+    "topic": "flights",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Reference confirms the Kuwait Airways flight has a 14h20m duration with a 3h55 layover."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Before we look at the details, who will be travelling with you, and is there any special occasion you're celebrating?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "I saw you just built a lovely European holiday plan for Paris and Interlaken for next May",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "समझी। आपके बिल्ट ट्रिप का ballpark total लगभग six lakh ten thousand rupees पड़ेगा...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "जो आपके five lakh के बजट से थोड़ा ऊपर है।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "GST पाँच परसेंट इंक्लूडेड है, और TCS दो परसेंट एक्स्ट्रा लगेगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "एक दिक्कत यह भी है कि बिल्ट ट्रिप में Kuwait Airways का बहुत लंबा लेओवर वाला फ्लाइट है।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "six lakh ten thousand rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "GST पाँच परसेंट इंक्लूडेड है, और TCS दो परसेंट एक्स्ट्रा लगेगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "इसमें आपकी flights शामिल हैं, GST पाँच परसेंट इंक्लूडेड है, और TCS दो परसेंट एक्स्ट्रा लगेगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "लगभग six lakh ten thousand rupees पड़ेगा",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "कल शाम 7:00 बजे एक्सपर्ट आपको कॉल करेंगे",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "request_callback",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "कल शाम 7:00 बजे एक्सपर्ट आपको कॉल करेंगे और आपके सारे सवालों के जवाब देंगे।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "no",
+    "evidence": "समझी। आपके बिल्ट ट्रिप का ballpark total लगभग six lakh ten thousand rupees पड़ेगा, जो आपके five lakh के बजट से थोड़ा ऊपर है। इसमें आपकी flights शामिल हैं, GST पाँच परसेंट इंक्लूडेड है, और TCS दो परसेंट एक्स्ट्रा लगेगा। एक दिक्कत यह भी है कि बिल्ट ट्रिप में Kuwait Airways का बहुत लंबा लेओवर वाला फ्लाइट है। डिटेल्स WhatsApp पर भेजने के लिए और कल शाम सात बजे के बाद कॉल शेड्यूल करने के लिए मैं रिक्वेस्ट डाल रही हूँ।",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "समझी... डाल रही हूँ... भेज रही हूँ",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "ballpark total... six lakh ten thousand rupees पड़ेगा",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "समझी। आपके बिल्ट ट्रिप का ballpark total...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Acknowledge the honeymoon occasion once mentioned or implied.",
+   "Keep the price response punchier since the caller was busy and in a rush."
+  ],
+  "best_moment": "Ria quickly provided the correct package total including flights, GST, and TCS while pointing out the flawed Kuwait Airways flight.",
+  "worst_moment": "Ria delivered a slightly long monologue in her main response when the customer was in a rush at the office.",
+  "summary": "Ria successfully handled an impatient caller by providing the exact package pricing, noting tax components, pointing out the flawed flight leg, and scheduling a convenient callback. The call was well-managed despite minor verbosity.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 2.33,
+    "failed": [
+     "P1",
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 4.2,
+    "failed": [
+     "V1"
+    ]
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "whatsapp_or_callback_sent",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 12.6s, max 24.7s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.40s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 71.67,
+  "agent_turns": 4,
+  "caller_turns": 1,
+  "agent_talk_s": 56.7,
+  "caller_talk_s": 10.1,
+  "agent_talk_share": 0.85,
+  "interruptions": 0,
+  "cost_usd": 0.090533,
+  "cost_per_min_usd": 0.0758,
+  "usage_reports": 4
+ }
+}

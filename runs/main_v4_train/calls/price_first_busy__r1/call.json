@@ -1,0 +1,230 @@
+{
+  "call_id": "price_first_busy__r1",
+  "version": "v4",
+  "version_requested": "v4",
+  "prompt_sha256": "0aa8cc1ffba376ce604f16076d2d6273ebad4d7ffeacbe85fe027698049b147d",
+  "duration_s": 76.1,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "caller_hung_up",
+  "ended_by": "caller",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hello Rohan! Main Thomas Cook se Ria baat kar rahi hoon. Maine abhi aapka Paris aur Interlaken ka custom trip dekha jo aapne abhi website par design kiya hai. Itne pyaare trip ke liye planing shuru karne se pehle, kya aap mujhe bata sakte hain ki aapke saath aur kaun travel kar raha hai, aur koi special occasion hai kya?",
+      "start_ms": 1306,
+      "end_ms": 17449
+    },
+    {
+      "role": "caller",
+      "text": "Haan boliye. Bas price batao kitna hoga total? Main thoda busy hoon abhi. Aur details WhatsApp pe bhej dena. Kal sham ko baat kar sakte hain 7:00 baje ke baad.",
+      "start_ms": 19424,
+      "end_ms": 27424
+    },
+    {
+      "role": "agent",
+      "text": "Rohan, aapke trip ka total lagbhag 5 lakh 48 hazaar aayega Swiss French Delight group package mein jisme return flights aur visa included hain (5% GST included, 2% TCS extra aur lunches excluded hain), lekin aapke builder نے Kuwait Airways का 14 ghante ka lamba route auto-pick kiya hai. Main details WhatsApp par bhej deti hoon aur kal shaam 7 baje aapse baat karti hoon.",
+      "start_ms": 27976,
+      "end_ms": 49163
+    },
+    {
+      "role": "agent",
+      "text": "Maine Swiss French Delight package ki details aapke WhatsApp par bhej di hain aur kal sham 7 baje ke baad hamare holiday expert aapko call karenge.",
+      "start_ms": 49579,
+      "end_ms": 57363
+    },
+    {
+      "role": "agent",
+      "text": "Tab tak ke liye, khuda hafiz!",
+      "start_ms": 57720,
+      "end_ms": 59295
+    },
+    {
+      "role": "caller",
+      "text": "Haan, details bhej do. Aur ye flight ka kuch kam kar sakte hain kya? Zyada stops nahi chahiye. Kal baat karte hain, bye.",
+      "start_ms": 61204,
+      "end_ms": 67704
+    },
+    {
+      "role": "agent",
+      "text": "Zaroor Rohan, main best direct flight options bhi check karke rahungi kal call par. Tab tak ke liye, take care and have a wonderful evening!",
+      "start_ms": 68416,
+      "end_ms": 76031
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 1,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "price_first_busy__r1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 30436,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "send_whatsapp_details",
+        "args": {
+          "package_name": "Swiss French Delight - Summer 2027"
+        }
+      }
+    },
+    {
+      "t_ms": 30471,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "request_callback",
+        "args": {
+          "when": "2026-12-17 19:00 IST",
+          "with_human_expert": true
+        }
+      }
+    },
+    {
+      "t_ms": 76022,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "hangup"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 17437,
+      "usageMetadata": {
+        "promptTokenCount": 14773,
+        "responseTokenCount": 1034,
+        "totalTokenCount": 15905,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6160
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 409
+          }
+        ],
+        "thoughtsTokenCount": 98
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 49132,
+      "usageMetadata": {
+        "promptTokenCount": 34432,
+        "responseTokenCount": 3954,
+        "totalTokenCount": 39022,
+        "cachedContentTokenCount": 12288,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6285
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 625
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 533
+          }
+        ],
+        "thoughtsTokenCount": 636
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 57341,
+      "usageMetadata": {
+        "promptTokenCount": 17913,
+        "responseTokenCount": 730,
+        "totalTokenCount": 18911,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6445
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 1158
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 200
+          }
+        ],
+        "thoughtsTokenCount": 268
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 59285,
+      "usageMetadata": {
+        "promptTokenCount": 18441,
+        "responseTokenCount": 145,
+        "totalTokenCount": 18618,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6484
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 1358
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 48
+          }
+        ],
+        "thoughtsTokenCount": 32
+      }
+    }
+  ],
+  "cost_usd": 0.111198,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

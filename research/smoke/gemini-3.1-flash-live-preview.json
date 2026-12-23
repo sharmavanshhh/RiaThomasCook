@@ -1,0 +1,70 @@
+{
+  "model": "gemini-3.1-flash-live-preview",
+  "ok": true,
+  "phases": [
+    {
+      "phase": "A_silence_only",
+      "t": 1.4,
+      "audio_s": 6.0
+    },
+    {
+      "phase": "B_speech",
+      "t": 7.49,
+      "audio_s": 5.06
+    },
+    {
+      "phase": "B_silence_while_answering",
+      "t": 12.67,
+      "audio_s": 8.0
+    },
+    {
+      "phase": "C_silence_after_turn",
+      "t": 20.78,
+      "audio_s": 8.0
+    }
+  ],
+  "usage_raw": [
+    {
+      "t": 15.77,
+      "phase": "B_silence_while_answering",
+      "usageMetadata": {
+        "promptTokenCount": 281,
+        "responseTokenCount": 56,
+        "totalTokenCount": 337,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 150
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 106
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 56
+          }
+        ]
+      }
+    }
+  ],
+  "other_raw_keys": [
+    [
+      "sessionResumptionUpdate"
+    ],
+    [
+      "serverContent",
+      "voiceActivity"
+    ],
+    [
+      "serverContent"
+    ]
+  ],
+  "transcript_in": "Hello, can you tell me in one short sentence what the capital of Spain is?",
+  "transcript_out": "The capital of Spain is Madrid.",
+  "out_audio_bytes": 95522,
+  "out_mime": "audio/pcm;rate=24000",
+  "duration_s": 30.5
+}

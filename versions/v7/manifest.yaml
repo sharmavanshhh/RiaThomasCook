@@ -1,0 +1,7 @@
+author: human
+kind: cost
+parent: v2
+lineage: main
+prompt: prompt.md
+knowledge:
+- knowledge.md

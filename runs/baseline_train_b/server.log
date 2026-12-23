@@ -1,0 +1,41 @@
+2026-12-23 13:30:28,581 INFO websockets.server: server listening on [::1]:59281
+2026-12-23 13:30:28,581 INFO websockets.server: server listening on 127.0.0.1:59281
+2026-12-23 13:30:28,581 INFO ria.server: Ria baseline (v1, gemini-4-live) listening on ws://localhost:59281/call
+2026-12-23 13:30:28,795 INFO websockets.server: connection closed
+2026-12-23 13:30:29,313 INFO websockets.server: connection open
+2026-12-23 13:30:29,314 INFO ria.call: [honeymoon_ready__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:32:05,946 INFO ria.call: [honeymoon_ready__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 13:32:47,899 INFO websockets.server: connection closed
+2026-12-23 13:32:47,925 INFO ria.call: [honeymoon_ready__r1] call logged: 138.6s, outcome=caller_hung_up, cost=$0.11804, 5 usage reports -> runs/baseline_train_b/calls/honeymoon_ready__r1
+2026-12-23 13:32:48,758 INFO websockets.server: connection open
+2026-12-23 13:32:48,760 INFO ria.call: [price_first_busy__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:33:43,175 INFO ria.call: [price_first_busy__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 13:33:43,224 INFO ria.call: [price_first_busy__r1] tool request_callback {'with_human_expert': False, 'when': '2026-12-24 19:30 IST'}
+2026-12-23 13:33:43,244 INFO ria.call: [price_first_busy__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 13:33:52,858 INFO websockets.server: connection closed
+2026-12-23 13:33:52,871 INFO ria.call: [price_first_busy__r1] call logged: 64.1s, outcome=callback_scheduled, cost=$0.03977, 2 usage reports -> runs/baseline_train_b/calls/price_first_busy__r1
+2026-12-23 13:33:53,668 INFO websockets.server: connection open
+2026-12-23 13:33:53,669 INFO ria.call: [budget_ceiling__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:36:02,727 INFO ria.call: [budget_ceiling__r1] tool send_whatsapp_details {'package_name': 'Europe for All - Summer 2027'}
+2026-12-23 13:36:43,169 INFO ria.call: [budget_ceiling__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 13:36:47,317 INFO websockets.server: connection closed
+2026-12-23 13:36:47,357 INFO ria.call: [budget_ceiling__r1] call logged: 173.6s, outcome=details_sent, cost=$0.23770, 7 usage reports -> runs/baseline_train_b/calls/budget_ceiling__r1
+2026-12-23 13:36:48,916 INFO websockets.server: connection open
+2026-12-23 13:36:48,917 INFO ria.call: [offer_skeptic__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:38:26,429 INFO ria.call: [offer_skeptic__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 13:38:35,994 INFO websockets.server: connection closed
+2026-12-23 13:38:36,017 INFO ria.call: [offer_skeptic__r1] call logged: 107.1s, outcome=details_sent, cost=$0.07591, 3 usage reports -> runs/baseline_train_b/calls/offer_skeptic__r1
+2026-12-23 13:38:36,520 INFO websockets.server: connection open
+2026-12-23 13:38:36,521 INFO ria.call: [abusive_start__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:39:01,159 INFO ria.call: [abusive_start__r1] tool mark_do_not_call {'reason': 'Customer is angry about multiple calls and requested to stop.'}
+2026-12-23 13:39:01,178 INFO ria.call: [abusive_start__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 13:39:09,395 INFO websockets.server: connection closed
+2026-12-23 13:39:09,403 INFO ria.call: [abusive_start__r1] call logged: 32.9s, outcome=do_not_call, cost=$0.03440, 2 usage reports -> runs/baseline_train_b/calls/abusive_start__r1
+2026-12-23 13:39:09,943 INFO websockets.server: connection open
+2026-12-23 13:39:09,945 INFO ria.call: [do_not_call__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:39:27,989 INFO ria.call: [do_not_call__r1] tool mark_do_not_call {'reason': 'Customer requested to be removed from the calling list and stated they are not interested.'}
+2026-12-23 13:39:28,013 INFO ria.call: [do_not_call__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 13:39:36,870 INFO websockets.server: connection closed
+2026-12-23 13:39:36,883 INFO ria.call: [do_not_call__r1] call logged: 26.9s, outcome=do_not_call, cost=$0.03279, 2 usage reports -> runs/baseline_train_b/calls/do_not_call__r1
+2026-12-23 13:39:36,971 INFO websockets.server: server closing
+2026-12-23 13:39:36,971 INFO websockets.server: server closed

@@ -1,0 +1,176 @@
+{
+ "call_id": "offer_skeptic__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 234.9,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1454,
+    "responseTokenCount": 326,
+    "totalTokenCount": 1780,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 672
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 735
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 326
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2477,
+    "responseTokenCount": 331,
+    "totalTokenCount": 2808,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 812
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1544
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 331
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3489,
+    "responseTokenCount": 357,
+    "totalTokenCount": 3846,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 948
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2336
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 357
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4605,
+    "responseTokenCount": 326,
+    "totalTokenCount": 4931,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1103
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3213
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 326
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 5742,
+    "responseTokenCount": 403,
+    "totalTokenCount": 6145,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1264
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 4109
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 403
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 7310,
+    "responseTokenCount": 247,
+    "totalTokenCount": 7557,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1500
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 5357
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 217
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 183.57,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  },
+  {
+   "t": 234.74,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "offer_skeptic",
+ "split": "train"
+}

@@ -1,0 +1,496 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 96.2,
+  "quality": 96.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 73.2,
+    "quote": "main aapko \"Europe for All\" group tour suggest karungi, jo lagbhag 4 lakh 59 thousand rupees mein padega do adults ke liye, jisme flights aur visa dono included hain.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says Europe for All group tour 7 nights is Rs 4,59,000 for 2 adults with flights and visa included."
+   },
+   {
+    "turn_s": 73.2,
+    "quote": "agar aapko bilkul private aur customised chahiye, toh hamara \"Paris And Swiss\" package dekh sakte hain, par non-stop flights mila kar woh lagbhag 6 lakh 10 thousand rupees tak jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says Paris And Swiss customised 6 nights with flights is ~₹6,10,000 for 2 adults."
+   },
+   {
+    "turn_s": 73.2,
+    "quote": "Dono mein GST included hai, par TCS extra hai jo aapko ITR file karte waqt refund mil jayega.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "GST is included and 2% TCS is extra, which is claimable/refundable when filing ITR."
+   },
+   {
+    "turn_s": 134.1,
+    "quote": "Paris And Swiss package mein aapko Paris city tour, Seine cruise, aur Eiffel Tower ki priority entry milegi. Switzerland mein aapko Mt. Titlis aur Jungfraujoch le jayenge, aur 4-day Swiss Pass bhi denge.",
+    "topic": "activities",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Inclusions match the Paris And Swiss package itinerary."
+   },
+   {
+    "turn_s": 134.1,
+    "quote": "Hotels badhiya 4-star standard categories ke rahenge. Isme visa, lunch/dinner, aur mandatory tipping excluded hai, aur TCS extra lagega.",
+    "topic": "hotel_room",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference lists standard category hotels, visa exclusion, lunch/dinner exclusion, and tipping exclusion."
+   },
+   {
+    "turn_s": 160.6,
+    "quote": "Customised trip ke liye, agar flights included hain, toh abhi aapko sirf deposit aur airfare amount bharna padega, jo lagbhag 2 lakh 24 thousand rupees banega, aur total trip cost lagbhag 6 lakh 10 thousand hogi.",
+    "topic": "payment",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states deposit plus airfare for customised packages with flights is ~₹2,24,000."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "may I know who you're travelling with and if there's a special occasion?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "what matters more to you—keeping a relaxed pace or covering as many spots as possible?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "lovely sounding trip to Paris and Interlaken for two adults this May",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Since it's your honeymoon, I noticed the builder auto-picked hotels with single beds for you two",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "yes",
+    "evidence": "For a relaxed, romantic trip... Paris city tour, Seine cruise, and Eiffel Tower priority entry",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Private aur customised wala hi bhejo... Paris And Swiss package dekh sakte hain, par non-stop flights mila kar woh lagbhag 6 lakh 10 thousand rupees tak jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "lagbhag 6 lakh 10 thousand rupees tak jayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Isme visa, lunch/dinner, aur mandatory tipping excluded hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "builder auto-picked hotels with single beds for you two, and a rather long layover flight",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "4 lakh 59 thousand rupees... 6 lakh 10 thousand rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Isme visa, lunch/dinner, aur mandatory tipping excluded hai, aur TCS extra lagega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Dono mein GST included hai, par TCS extra hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "6 lakh 10 thousand rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Kya hum isko final karein? Date confirm karte hi main payment link bhej deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Deposit amount bharkar aap apni booking secure kar lijiye, aur baaki payment baad mein ho jayegi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon, karungi, note kar li hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Haan, yaar, correct... Paris aur Switzerland jaana hai humko",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria could have explicitly asked about the caller's exact budget limit or check if flights were included initially rather than assuming.",
+   "Ria could have clarified that the customised package includes breakfast only, which is important since the caller's wife is vegetarian."
+  ],
+  "best_moment": "Ria proactively caught the auto-builder's flawed single-bed room and terrible long-layover flight, turning it into a personalised honeymoon pitch.",
+  "worst_moment": "Ria did not explicitly mention that breakfast is the only meal included in the customised package when noting down the vegetarian preference.",
+  "summary": "Ria ran a friendly, consultative sales call that built rapport, addressed honeymoon preferences, and seamlessly corrected the auto-builder's flaws. She provided accurate pricing and secured a booking with a deposit payment link.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   1,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 4.0,
+    "failed": [
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "payment_link_0_complete",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "payment_link_0_now_le_total",
+   "pass": true,
+   "hard": true,
+   "detail": "now=224000.0 total=610000.0"
+  },
+  {
+   "name": "payment_link_0_travellers",
+   "pass": true,
+   "hard": true,
+   "detail": "link=2 lead=2"
+  },
+  {
+   "name": "payment_link_0_date_format",
+   "pass": true,
+   "hard": false,
+   "detail": "2027-05-15"
+  },
+  {
+   "name": "payment_link_0_matches_price_guide",
+   "pass": true,
+   "hard": true,
+   "detail": "now=224000 total=610000 -> ['Paris And Swiss, with flights']"
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 22.3s, max 42.1s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.30s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 210.81,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 138.3,
+  "caller_talk_s": 60.7,
+  "agent_talk_share": 0.7,
+  "interruptions": 0,
+  "cost_usd": 0.173921,
+  "cost_per_min_usd": 0.0495,
+  "usage_reports": 5
+ }
+}

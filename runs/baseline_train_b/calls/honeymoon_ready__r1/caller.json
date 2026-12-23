@@ -1,0 +1,126 @@
+{
+ "call_id": "honeymoon_ready__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 139.2,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1283,
+    "responseTokenCount": 235,
+    "totalTokenCount": 1518,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 681
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 555
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 235
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2080,
+    "responseTokenCount": 367,
+    "totalTokenCount": 2447,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 787
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1192
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 367
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3265,
+    "responseTokenCount": 382,
+    "totalTokenCount": 3647,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 961
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2119
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 382
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4683,
+    "responseTokenCount": 318,
+    "totalTokenCount": 5001,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1174
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3236
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 296
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 97.15,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 139.02,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "honeymoon_ready",
+ "split": "train"
+}

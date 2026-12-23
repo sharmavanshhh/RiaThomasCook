@@ -1,0 +1,122 @@
+{
+ "call_id": "offer_skeptic__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "details_sent"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 106.0,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1278,
+    "responseTokenCount": 251,
+    "totalTokenCount": 1529,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 618
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 613
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 251
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2014,
+    "responseTokenCount": 239,
+    "totalTokenCount": 2253,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 723
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1188
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2771,
+    "responseTokenCount": 254,
+    "totalTokenCount": 3025,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 835
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1771
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 254
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3456,
+    "responseTokenCount": 219,
+    "totalTokenCount": 3675,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 925
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2302
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 219
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 105.81,
+   "type": "end",
+   "outcome": "details_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "offer_skeptic",
+ "split": "train"
+}

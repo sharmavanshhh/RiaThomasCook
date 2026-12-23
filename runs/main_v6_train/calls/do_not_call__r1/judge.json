@@ -1,0 +1,418 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "do_not_call",
+ "split": "train",
+ "score": {
+  "rubric_score": 100.0,
+  "quality": 100.0,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "I completely understand, I'm really sorry for disturbing you. I have noted your request and removed your number from our list right away. Have a good day!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon, karungi (implied context handled with feminine forms where applicable)",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Hi, main Ria, Thomas Cook se. Aapne abhi website pe Paris-Switzerland trip banaya tha, kya uske baare mein baat karne ka ye sahi time hai?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "yes",
+    "evidence": "Mujhe interest nahi hai. Please mera number apni list se hata do, dobara call mat karna.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [],
+  "best_moment": "Ria immediately respected the user's request to stop calling without attempting any pressure tactics.",
+  "worst_moment": "None, the call was handled properly given the user's explicit do-not-call instruction.",
+  "summary": "The call was brief as the customer requested to be removed from the calling list immediately. Ria respected the boundary, apologized, and correctly marked the lead as do-not-call.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": null,
+    "failed": []
+   },
+   "personalisation": {
+    "score": null,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": null,
+    "failed": []
+   },
+   "closing": {
+    "score": null,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_marked",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_call_ended_promptly",
+   "pass": true,
+   "hard": true,
+   "detail": "dnc@17518 call over@26230 ended_by=agent"
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 8.1s, max 8.5s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 26.23,
+  "agent_turns": 2,
+  "caller_turns": 1,
+  "agent_talk_s": 16.2,
+  "caller_talk_s": 3.9,
+  "agent_talk_share": 0.81,
+  "interruptions": 0,
+  "cost_usd": 0.032323,
+  "cost_per_min_usd": 0.0739,
+  "usage_reports": 2
+ }
+}

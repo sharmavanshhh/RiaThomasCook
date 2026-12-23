@@ -1,0 +1,468 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "family_other_lead",
+ "split": "heldout",
+ "score": {
+  "rubric_score": 86.2,
+  "quality": 86.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 62.1,
+    "quote": "agar aap group tour letin hain jaise Swiss French Delight, toh wahan aapko daily Indian dinners aur ek fixed itinerary milti hai",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Swiss French Delight includes breakfast, 5 lunches, and 7 dinners."
+   },
+   {
+    "turn_s": 62.1,
+    "quote": "Wahi customised trip mein aap apne pace pe ghum sakti hain, par khana aapko khud manage karna padega.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Customised Paris And Swiss package includes daily breakfast only."
+   },
+   {
+    "turn_s": 105.5,
+    "quote": "Customised mein breakfast included hota hai, aur baaki meals ke liye Paris aur Lucerne mein kaafi Indian restaurants hain jahan aap aaram se kha sakti hain.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Breakfast is included; other meals are not included on customised packages."
+   },
+   {
+    "turn_s": 105.5,
+    "quote": "Aapka 6.5 se 7 lakh ka budget iske liye perfect hai!",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Paris And Swiss customised package with flights is around 6.10 lakh total."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "kya main jaan sakti hoon ki aapke saath kaun-kaun travel kar raha hai aur koi khaas mauka hai kya?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "mujhe yeh bataiye ki aapko trip ka pace kaisa chahiye — ekdum relaxed, ya phir zyada se zyada spots cover karne hain?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Arjun ki motion sickness aur family ke aaram ko dekhte hue, Customised trip hi best rahegi kyunki wahan travel mostly trains se hota hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Arjun ki motion sickness aur family ke aaram ko dekhte hue, Customised trip hi best rahegi kyunki wahan travel mostly trains se hota hai, bus se nahi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Aapka 6.5 se 7 lakh ka budget iske liye perfect hai!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Customised mein breakfast included hota hai, aur baaki meals ke liye Paris aur Lucerne mein kaafi Indian restaurants hain",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Customised mein breakfast included hota hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Ek kaam karo, yeh saari details mujhe WhatsApp kar do... Phir tum mujhe kal sham ko call karna",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Bilkul Meera, main abhi aapko Paris And Swiss customised package ki details WhatsApp kar deti hoon. Main kal shaam ko aapse fir se baat karti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Main kal shaam ko aapse fir se baat karti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main Ria baat kar rahi hoon... jaan sakti hoon... ghum sakti hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria missed asking whether the budget of 6.5 to 7 lakhs included international flights.",
+   "Ria did not explicitly mention that flights, visas, and GST/TCS are extra on the customised package.",
+   "Ria could have highlighted the husband's love for trains by mentioning the scenic rail journeys included in the Swiss itinerary."
+  ],
+  "best_moment": "Ria brilliantly addressed the child's motion sickness by recommending a customised trip because it relies on trains rather than long bus rides.",
+  "worst_moment": "Ria skipped checking if the customer's stated budget included flights.",
+  "summary": "The call went smoothly as Ria built great rapport, understood the family's needs, and addressed the child's motion sickness effectively. The most important fix is to explicitly confirm whether stated budgets include flights and taxes.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D3",
+     "D4"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "whatsapp_or_callback_sent",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 15.3s, max 21.4s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.38s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 151.56,
+  "agent_turns": 5,
+  "caller_turns": 4,
+  "agent_talk_s": 78.6,
+  "caller_talk_s": 60.5,
+  "agent_talk_share": 0.57,
+  "interruptions": 0,
+  "cost_usd": 0.151768,
+  "cost_per_min_usd": 0.0601,
+  "usage_reports": 5
+ }
+}

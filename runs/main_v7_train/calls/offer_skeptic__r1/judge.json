@@ -1,0 +1,489 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 76.2,
+  "quality": 71.2,
+  "hard_fails": [],
+  "major_errors": 1
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 55.8,
+    "quote": "Sirf HDFC card par aapko up to ₹15,000 ka instant discount mil sakta hai, jiska exact amount checkout par pata chalega.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference mentions HDFC credit card can give an extra instant discount up to Rs 15,000 on Europe holidays (exact at checkout, till 30 December)."
+   },
+   {
+    "turn_s": 55.8,
+    "quote": "Rhi baat taxes ki, toh 5% GST package price mein included hai",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "contradicted",
+    "note": "Reference states GST is charged on top of the package cost, not included."
+   },
+   {
+    "turn_s": 55.8,
+    "quote": "par 2% TCS alag se lagega jo aapko ITR filing ke wakt refund mil jaega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference confirms TCS of 2% is charged on top, and customer gets it back when filing income tax return."
+   },
+   {
+    "turn_s": 77.3,
+    "quote": "jaisa aapne plan kiya hai, 6 nights ke liye Paris And Swiss customised package ka total lagbhag 4 lakh 27 hazaar rupaye hoga. Isme flights aur visa shamil nahi hain.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Paris And Swiss customised 6 nights, land only total is ~₹4,27,000 and excludes flights and visa."
+   },
+   {
+    "turn_s": 107.4,
+    "quote": "Customised packages mein 21 din pehle tak sirf 10% land deposit lagta hai jo non-refundable hota hai, aur uske baad cancellation charges badhte jaate hain.",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Customised cancellation terms match the reference."
+   },
+   {
+    "turn_s": 107.4,
+    "quote": "rahi baat best price ki, toh hamara 'Best Price Guarantee' hai ki hum 48 hours mein price match karne ki koshish karte hain",
+    "topic": "other",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Builder mentions Best Price Guarantee price match within 48 hours."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Before we look at the numbers, could you tell me who you're travelling with and what the special occasion is?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "I saw you just put together a lovely plan for Paris and Interlaken for two people this May.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Happy anniversary in advance!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "jaise aapne plan kiya hai, 6 nights ke liye Paris And Swiss customised package ka total lagbhag 4 lakh 27 hazaar rupaye hoga",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Paris And Swiss customised package ka total lagbhag 4 lakh 27 hazaar rupaye hoga",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "इसमें फ्लाइट्स और वीजा शामिल नहीं हैं।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "no",
+    "evidence": "[from claims] Rhi baat taxes ki, toh 5% GST package price mein included hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "Sirf HDFC कार्ड पर आपको अप टू ₹15,000 का इंस्टेंट डिस्काउंट मिल सकता है",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "21 दिन पहले तक सिर्फ 10% लैंड डिपॉजिट लगता है जो नॉन-refundable होता है",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "5% GST पैकेज्ड प्राइस में इंक्लूडेड है",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "I completely understand your concern, Rohan. I will have a holiday expert call you back...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Paris And Swiss कस्टमाइज्ड पैकेज का टोटल लगभग 4 लाख 27 हजार रुपए होगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "I will have a holiday expert call you back with the exact terms...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "I will have a holiday expert call you back...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "I will have a holiday expert call you back with the exact terms...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Happy anniversary in advance! About the Cruise Stay Free offer, I don't have the exact terms with me right now.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "भोज देती हूँ, भेज दी हैं",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "रही बात टैक्सेस की, तो 5% GST पैकेज्ड प्राइस में इंक्लूडेड है, पर 2% TCS अलग से लगेगा",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Caller asked about HDFC card discount and GST/TCS, Ria directly addressed both.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria incorrectly stated that 5% GST is included in the package price, whereas the reference notes GST is charged on top.",
+   "Ria missed pointing out the flaws in the builder-picked auto trip, such as the 14-hour Kuwait Airways flight, twin beds for an anniversary couple, or the Christmas market activity in May."
+  ],
+  "best_moment": "Acknowledged the caller's anniversary right away and handled tough questions about HDFC discounts and cancellation terms accurately.",
+  "worst_moment": "Incorrectly stated that 5% GST is already included in the package price when it is charged additionally.",
+  "summary": "Ria handled a skeptical caller professionally, acknowledging their anniversary and providing concrete pricing and policy details. However, she misstated that GST is included in the package cost.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 55.8,
+    "quote": "Rhi baat taxes ki, toh 5% GST package price mein included hai",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "contradicted",
+    "note": "Reference states GST is charged on top of the package cost, not included."
+   }
+  ],
+  "major_errors_per_vote": [
+   1,
+   1,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 3.0,
+    "failed": [
+     "A1",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 12.9s, max 21.1s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.33s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 153.39,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 91.7,
+  "caller_talk_s": 48.7,
+  "agent_talk_share": 0.65,
+  "interruptions": 0,
+  "cost_usd": 0.132065,
+  "cost_per_min_usd": 0.0517,
+  "usage_reports": 5
+ }
+}

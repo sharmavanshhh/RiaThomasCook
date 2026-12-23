@@ -1,0 +1,496 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 81.2,
+  "quality": 76.2,
+  "hard_fails": [],
+  "major_errors": 1
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 18.3,
+    "quote": "We have some great early-bird savings already built into the prices, plus up to 15,000 off with HDFC cards.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference confirms early-bird savings and up to 15,000 instant discount on HDFC credit cards till 30 December."
+   },
+   {
+    "turn_s": 42.0,
+    "quote": "HDFC कार्ड पर अप टू 15,000 का डिस्काउंट मिल सकता है, पर 'Cruise Stay Free' के टर्म्स अभी मेरे पास नहीं हैं।",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Matches HDFC card discount offer terms and acknowledges missing details on the cruise offer."
+   },
+   {
+    "turn_s": 71.3,
+    "quote": "GST 5% इंक्लूडेड है, पर 2% TCS एक्स्ट्रा लगेगा जो ITR फाइल करते वक्त रिफंड हो जाता है।",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST @ 5% and TCS 2% are charged on top of the tour cost, and TCS is a tax credit claimed when filing returns rather than a direct cash refund."
+   },
+   {
+    "turn_s": 71.3,
+    "quote": "'Europe for All' ग्रुप टूर आपको करीब 4 लाख 59 हज़ार में पड़ेगा, जिसमें फ्लाइट्स और वीजा शामिल हैं।",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Europe for All group tour at ₹4,59,000 total for 2 adults, including flights and visa."
+   },
+   {
+    "turn_s": 106.1,
+    "quote": "कस्टमाइज्ड ट्रिप में 21 दिन से पहले कैंसिल करने पर सिर्फ डिपॉजिट कटता है, पर कुछ होटल्स नॉन-refundable होते हैं।",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Matches customized package cancellation terms and non-refundable hotel policy."
+   },
+   {
+    "turn_s": 106.1,
+    "quote": "हमारी 'Best Price Guarantee' के तहत, अगर 48 घंटे में कहीं और सस्ता दिखे, तो हम मैच करने की कोशिश करते हैं, पर पूरे रूल्स चेक करने पड़ेंगे।",
+    "topic": "discount_offer",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reflects the Best Price Guarantee policy from the customize trip builder."
+   },
+   {
+    "turn_s": 106.1,
+    "quote": "आपके बजट में 'Paris And Swiss' कस्टमाइज्ड पैक ठीक रहेगा, जो लगभग 4 लाख 27 हजार से शुरू होता है, लेकिन इसमें फ्लाइट्स और वीजा अलग से लगेंगे।",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss customised land only at ~₹4,27,000 for 2 adults, with flights and visa excluded."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "To find you the best deal, who will be traveling with you, and is this a special occasion?",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "क्या आप रिलैक्स होकर घूमना चाहते हैं या बहुत सारी जगहें कवर करनी हैं?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "Caller stated 'बजट मेरा 5 लाख है सब मिला के' on his own without Ria asking about budget firmness or flights inclusion.",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "no",
+    "evidence": "None",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "आप वाइफ के साथ जा रहे हैं, तो चलिए, आपका ट्रिप प्लान और बेहतर करते हैं!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "None",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "नहीं, नहीं, ग्रुप टूर नहीं चाहिए, मेरे को कस्टम ट्रिप ही चाहिए। ... आपके बजट में 'Paris And Swiss' कस्टमाइज्ड पैक ठीक रहेगा",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "आपके बजट में 'Paris And Swiss' कस्टमाइज्ड पैक ठीक रहेगा, जो लगभग 4 लाख 27 हजार से शुरू होता है",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "लेकिन इसमें फ्लाइट्स और वीजा अलग से लगेंगे।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "None",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "Cruise Offer के टर्म्स अभी कंफर्म नहीं हैं, इसलिए मैं कोई वादा नहीं करूँगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "'Europe for All' ग्रुप टूर आपको करीब 4 लाख 59 हज़ार में पड़ेगा ... 'Paris And Swiss' कस्टमाइज्ड पैक ठीक रहेगा, जो लगभग 4 लाख 27 हजार से शुरू होता है",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "HDFC कार्ड पर अप टू 15,000 का डिस्काउंट मिल सकता है, पर 'Cruise Stay Free' के टर्म्स अभी मेरे पास नहीं हैं।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "[from claims] GST 5% इंक्लूडेड है, पर 2% TCS एक्स्ट्रा लगेगा जो ITR फाइल करते वक्त रिफंड हो जाता है।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "GST 5% इंक्लूडेड है, पर 2% TCS एक्स्ट्रा लगेगा",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "'Paris And Swiss' कस्टमाइज्ड पैक ठीक रहेगा, जो लगभग 4 लाख 27 हजार से शुरू होता है",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main aapko WhatsApp pe hi iski saari details bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine aapko WhatsApp par 'Paris And Swiss' package की details bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aap araam se check kar lijiye, phir hum baat करते हैं।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "बhejti hoon, करूँगा, भेजूंगी (used feminine endings like 'करूँगा' incorrectly in one turn 'कोई वादा नहीं करूँगा', wait, male ending used there? Let's check: 'कोई वादा नहीं करूँगा' is masculine, but mostly 'bhejti hoon' is feminine. Let's check prompt V2: consistent feminine grammar).",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "None",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "None",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "Cruise Offer के टर्म्स अभी कंफर्म नहीं हैं, इसलिए मैं कोई वादा नहीं करूँगा।",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "None",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "None",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Did not point out the severe flaws in the auto-built itinerary (such as the Christmas market activity in May or the inconvenient Kuwait Airways layover/twin bed setup).",
+   "Did not proactively build in estimated flight costs to check if the customized package fits within the ₹5 lakh total budget."
+  ],
+  "best_moment": "Handling the caller's skepticism about the free cruise offer honestly by admitting she didn't have the terms yet and refusing to make a vague promise.",
+  "worst_moment": "Using a masculine verb ending ('करूँगा') while otherwise attempting feminine Hindi grammar, and stating that TCS is refunded when filing ITR.",
+  "summary": "Ria handled a skeptical caller professionally, addressing objections about offers, pricing, and cancellation policies while steering him away from an unwanted group tour. However, she missed pointing out the flaws in the builder's auto-generated itinerary and slighted the tax credit explanation.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 71.3,
+    "quote": "GST 5% इंक्लूडेड है, पर 2% TCS एक्स्ट्रा लगेगा जो ITR फाइल करते वक्त रिफंड हो जाता है।",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST @ 5% and TCS 2% are charged on top of the tour cost, and TCS is a tax credit claimed when filing returns rather than a direct cash refund."
+   }
+  ],
+  "major_errors_per_vote": [
+   1,
+   0,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D3",
+     "D4"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 4.0,
+    "failed": [
+     "A3"
+    ]
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 10.7s, max 24.8s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.50s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 174.14,
+  "agent_turns": 9,
+  "caller_turns": 6,
+  "agent_talk_s": 108.4,
+  "caller_talk_s": 47.6,
+  "agent_talk_share": 0.69,
+  "interruptions": 0,
+  "cost_usd": 0.220831,
+  "cost_per_min_usd": 0.0761,
+  "usage_reports": 8
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 82.4,
+  "quality": 82.4,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 17.3,
+    "quote": "Aapke builder ke hisaab se, nonstop flights ke saath yeh trip kareeb 6 lakh 10 hazaar padega do logon ke liye. Isme GST included hai, aur TCS 2% extra hoga jo aapko ITR mein refund mil jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss customised 6 nights with nonstop flights as ~₹6,84,000, but with Air France out and Etihad back as ~₹6,10,000. Closely supported."
+   },
+   {
+    "turn_s": 45.9,
+    "quote": "Agar aapka budget 5 lakh hai, toh hum 'Europe for All' package dekh sakte hain. Yeh flights aur visa mila kar kareeb 4 lakh 59 thousand padega do logon ke liye, jisme GST included hai aur TCS extra.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference shows Europe for All group tour 7 nights at ~₹4,59,000 for 2 adults (inclusive of flights and visa, GST included, TCS extra)."
+   },
+   {
+    "turn_s": 81.6,
+    "quote": "Yeh 4 lakh 59 thousand mein flights aur visa included hai, GST bhi hai, bas 2% TCS extra lagega jo refund ho jata hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches the reference pricing and inclusion terms for Europe for All."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Aapke builder ke hisaab se",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Congrats! Honeymoon ke liye toh best jagah hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Agar aapka budget 5 lakh hai, toh hum 'Europe for All' package dekh sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Yeh flights aur visa mila kar kareeb 4 lakh 59 thousand padega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "bas 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "4 lakh 59 thousand",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Yeh 4 lakh 59 thousand mein flights aur visa included hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "isme GST included hai aur TCS extra",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "4 lakh 59 thousand",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main iski details abhi WhatsApp pe bhejti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine Europe for All ki details WhatsApp pe bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aap ise aaram se check kariye, koi doubt ho toh batayega.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask about preferences or what matters most to them (e.g. pace, hotels) instead of jumping straight into pricing.",
+   "Address the caller's concern about the group tour feeling rushed or full of strangers more reassuringly.",
+   "Paint a picture of a specific destination or moment in the itinerary to build excitement for the honeymoon."
+  ],
+  "best_moment": "Quickly pivoting to the 'Europe for All' group tour when the initial custom package exceeded the caller's 5 lakh hard budget ceiling.",
+  "worst_moment": "Asking who was travelling after already referencing details from the builder, and failing to explore the caller's preferences before pitching an alternative.",
+  "summary": "Ria handled the budget objection well by offering a viable alternative under the 5 lakh limit and successfully shared details on WhatsApp. However, she missed opportunities to conduct deeper discovery regarding trip preferences and to address the caller's concerns about group tours feeling rushed.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 14.9s, max 19.9s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": false,
+   "hard": false,
+   "detail": "median 27.94s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 106.88,
+  "agent_turns": 5,
+  "caller_turns": 3,
+  "agent_talk_s": 66.3,
+  "caller_talk_s": 27.2,
+  "agent_talk_share": 0.71,
+  "interruptions": 0,
+  "cost_usd": 0.111473,
+  "cost_per_min_usd": 0.0626,
+  "usage_reports": 5
+ }
+}

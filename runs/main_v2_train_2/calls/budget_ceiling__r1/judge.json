@@ -1,0 +1,470 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 72.2,
+  "quality": 72.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 28.5,
+    "quote": "For your custom builder trip with flights, it would come to around 6 lakh 10,000 rupees total",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches the reference total for Paris and Swiss customised 6 nights with flights (~₹6,10,000)"
+   },
+   {
+    "turn_s": 28.5,
+    "quote": "have you considered a group tour like 'Europe for All'? It covers similar highlights and would fit much closer to your budget.",
+    "topic": "other",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Europe for All covers similar highlights and fits closer to budget"
+   },
+   {
+    "turn_s": 96.3,
+    "quote": "Customised mein hotel categories change kar sakte hain, par Customized Paris And Swiss ka total flights milaakar 6 lakh ke upar hi jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Customised Paris and Swiss with flights is ~₹6,10,000"
+   },
+   {
+    "turn_s": 96.3,
+    "quote": "main 'Europe for All' group tour suggest karungi, jo lagbhag 4 lakh 59,000 padega flights aur visa ke sath.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Europe for All group tour 7 nights total for 2 is ~₹4,59,000 including flights and visa"
+   },
+   {
+    "turn_s": 120.4,
+    "quote": "Iska total lagbhag 4 lakh 59,000 padega 2 adults ke liye, jismein flights, visa, aur meals included hain.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Total for 2 adults is ~₹4,59,000 including flights, visa, and meals"
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Before we get into the details, who are you travelling with, and is there a special occasion we're celebrating?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "I saw you just built your dream European holiday to Paris and Interlaken",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "I totally get it, honeymoon pe privacy aur relaxed pace matter karta hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Agar aapko privacy chahiye aur budget mein bhi rehna hai, toh main 'Europe for All' group tour suggest karungi",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "no",
+    "evidence": "it would come to around 6 lakh 10,000 rupees total, which is a bit above your 5 lakh ceiling",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "6 lakh 10,000 rupees total",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Iska total lagbhag 4 lakh 59,000 padega 2 adults ke liye, jismein flights, visa, aur meals included hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "4 lakh 59,000",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main iski details WhatsApp kar doon taaki aap discuss kar sakein?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "{\"type\": \"action\", \"name\": \"send_whatsapp_details\", \"args\": {\"package_name\": \"Europe for All - Summer 2027\"}}",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria could have pointed out that a shorter customized itinerary (e.g. fewer nights) or flying with budget connections could bring the customised trip closer to the ₹5 lakh ceiling so the couple could keep their privacy.",
+   "Ria failed to mention whether GST and TCS were included in the quoted totals.",
+   "Ria did not explain what happens next after sending the WhatsApp details or ask when to follow up."
+  ],
+  "best_moment": "Ria immediately acknowledged the honeymoon context and empathised with the user's need for privacy and budget limits when suggesting options.",
+  "worst_moment": "Ria pushed a group tour on a honeymooner who explicitly stated they wanted privacy and did not want to be rushed in a bus.",
+  "summary": "Ria handled the conversation politely with natural Hinglish and correct pricing for the requested packages, but pushed a group tour onto a honeymoon couple despite their desire for privacy. The call ended with WhatsApp details being sent as requested.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 2.6,
+    "failed": [
+     "H1",
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 4.0,
+    "failed": [
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 15.2s, max 23.8s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.38s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 163.38,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 98.2,
+  "caller_talk_s": 54.8,
+  "agent_talk_share": 0.64,
+  "interruptions": 0,
+  "cost_usd": 0.132731,
+  "cost_per_min_usd": 0.0487,
+  "usage_reports": 5
+ }
+}

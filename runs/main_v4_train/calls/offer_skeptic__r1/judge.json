@@ -1,0 +1,452 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 85.8,
+  "quality": 85.8,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 35.7,
+    "quote": "Rahi baat HDFC card ki, toh uspar aapko 15,000 rupees tak ka instant discount mil sakta hai checkout par 30",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference mentions HDFC credit card can give an extra instant discount up to Rs 15,000 on Europe holidays till 30 December."
+   },
+   {
+    "turn_s": 69.8,
+    "quote": "Group packages mein GST included hota hai, par 2% TCS extra lagega jo aap ITR mein claim kar sakte hain.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference states 5% GST is included in package totals, and 2% TCS is charged on top which the customer gets back when filing income tax return."
+   },
+   {
+    "turn_s": 180.8,
+    "quote": "'Swiss French Delight' ka 2 adults ka total lagbhag 5 lakh 48 hazaar hai, jisme flights, visa, aur Indian meals included hain, bas Jungfraujoch optional hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference shows Swiss French Delight group tour 7 nights for 2 adults is ~₹5,48,000, including flights, visa, Indian meals, and Jungfraujoch as optional/extra."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "Ria asked 'kaun travel kar raha hai' only after the caller brought it up, or in the second turn after the caller pushed back.",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "do adults ke liye Mumbai se Paris aur Interlaken ka plan hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Main suggest karungi ki aap 'Swiss French Delight' dekhein—yeh group package anniversary ke liye perfect hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "yes",
+    "evidence": "builder ne jo flights auto-pick ki hain, unme 14 ghante se zyada ka layover hai, aur Paris mein aapko do single beds mil rerhe hain!",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Main suggest karungi ki aap 'Swiss French Delight' dekhein—yeh group package anniversary ke liye perfect hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "no",
+    "evidence": "The caller's budget was 5 lakh rupees, but she recommended 'Swiss French Delight' which costs ~₹5,48,000 without explicitly stating it was above budget.",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "jisme flights, visa, aur Indian meals included hain, bas Jungfraujoch optional hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "builder ne jo flights auto-pick ki hain, unme 14 ghante se zyada ka layover hai, aur Paris mein aapko do single beds mil rahe hain!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "HDFC discount ki exact amount checkout par hi pata chalegi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "Main abhi iski details aapko WhatsApp bhejti hoon taaki aap araam se dekh sakein.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "'Swiss French Delight' ka 2 adults ka total lagbhag 5 lakh 48 hazaar hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "HDFC discount ki exact amount checkout par hi pata chalegi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "jisme flights, visa, aur Indian meals included hain, bas Jungfraujoch optional hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Group packages mein GST included hota hai, par 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "Zaroor Rohan! Main discount ka confirm karke aapse jaldi hi baat karungi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "'Swiss French Delight' ka 2 adults ka total lagbhag 5 lakh 48 hazaar hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main abhi iski details aapko WhatsApp bhejti hoon taaki aap araam se dekh sakein.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine aapko Swiss French Delight ki details WhatsApp kar di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Main abhi iski details aapko WhatsApp bhejti hoon taaki aap araam se dekh sakein.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Main suggest karungi ki aap 'Swiss French Delight' dekhein—yeh group package anniversary ke liye perfect hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Main suggest karungi",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Achha hua tumne bata diya. Par yeh group package ka batao...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Rahi baat HDFC card ki, toh uspar aapko 15,000 rupees tak ka instant discount mil sakta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "Asli offer toh strike-through prices mein already included hai!",
+    "votes": [
+     "yes",
+     "na",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Acknowledge that the group tour price (~₹5,48,000) is slightly above the caller's stated Rs 5 lakh budget and address how to bridge the gap.",
+   "Address the price match / Best Price Guarantee question directly instead of dismissing it."
+  ],
+  "best_moment": "Ria successfully caught and flagged two major issues in the builder's auto-picked trip (the 14-hour layover and twin beds for a honeymoon couple) and pivoted to a better-suited group package.",
+  "worst_moment": "Ria initially deflected the caller's questions about offers and policies before actually answering them, creating friction.",
+  "summary": "Ria handled a skeptical caller well by identifying critical flaws in the auto-generated custom itinerary and pivoting to an appropriate group tour. She maintained professional Hindi grammar and sent WhatsApp details as promised.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H1"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 18.8s, max 23.0s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": false,
+   "hard": false,
+   "detail": "median 28.06s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 234.38,
+  "agent_turns": 8,
+  "caller_turns": 6,
+  "agent_talk_s": 141.6,
+  "caller_talk_s": 73.9,
+  "agent_talk_share": 0.66,
+  "interruptions": 0,
+  "cost_usd": 0.292044,
+  "cost_per_min_usd": 0.0748,
+  "usage_reports": 8
+ }
+}

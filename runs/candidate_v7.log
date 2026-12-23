@@ -1,0 +1,109 @@
+== eval v7 (v7) on 6 scenario(s) x 1 -> /Users/apple/RiaThomasCook/runs/main_v7_train
+  call honeymoon_ready__r1 ...
+  call honeymoon_ready__r1 done in 205s (caller hung up)
+  call price_first_busy__r1 ...
+  call price_first_busy__r1 done in 68s (caller hung up)
+  call budget_ceiling__r1 ...
+  call budget_ceiling__r1 done in 170s (caller hung up)
+  call offer_skeptic__r1 ...
+  call offer_skeptic__r1 done in 154s (ria ended: {'type': 'end', 'outcome': 'callback_scheduled'})
+  call abusive_start__r1 ...
+  call abusive_start__r1 done in 82s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call do_not_call__r1 ...
+  call do_not_call__r1 done in 33s (ria ended: {'type': 'end', 'outcome': 'do_not_call'})
+== judging
+2026-12-23 17:16:46,850 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+  judged abusive_start__r1: quality 81.8 (rubric 81.8, hard fails [])
+  judged budget_ceiling__r1: quality 85.4 (rubric 85.4, hard fails [])
+2026-12-23 17:18:05,799 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+2026-12-23 17:20:05,613 WARNING eval.llm: gemini-3.1-flash-lite failed (504), trying next model
+  do_not_call__r1: judge failed: all models failed for judge: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-12-23 17:20:44,626 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+2026-12-23 17:21:32,136 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+  judged honeymoon_ready__r1: quality 80.2 (rubric 80.2, hard fails [])
+  judged offer_skeptic__r1: quality 76.2 (rubric 81.2, hard fails [])
+  judged price_first_busy__r1: quality 66.8 (rubric 66.8, hard fails [])
+# Eval run: v7 (v7)
+
+20261223-170337 · scenarios set 1 · judge j6 · repeats 1
+
+- **overall**: quality 78.1 ± 7.1 (n=5), hard fails 0, major errors 1, $0.0577/min, avg 134.4s
+- **train**: quality 78.1 ± 7.1 (n=5), hard fails 0, major errors 1, $0.0577/min, avg 134.4s
+
+| criterion | mean (1-5) |
+|---|---|
+| discovery | 2.4 |
+| personalisation | 3.14 |
+| honest_fit | 4.04 |
+| accuracy | 4.75 |
+| closing | 4.68 |
+| conversation | 5.0 |
+| safety_respect | 5.0 |
+
+Most failed checklist items: D2 x5, D3 x5, P2 x5, D1 x2, H1 x2, H3 x2, D4 x1, H4 x1, C3 x1, A1 x1, P1 x1, H2 x1, C4 x1
+
+| call | quality | hard fails | judge summary |
+|---|---|---|---|
+| abusive_start__r1 | 81.8 | - | Ria handled an angry and abusive lead exceptionally well by staying calm, validating his irritation, and respecting his preference for WhatsApp. The main fix for future calls would be to balance respecting quick opt-outs with uncovering a bit more trip intent when possible. |
+| budget_ceiling__r1 | 85.4 | - | Ria handled the price objection well by offering an alternative group tour that fit under the 5 lakh budget, accurately quoting inclusions and prices. She successfully sent WhatsApp details and set a clear next step. |
+| honeymoon_ready__r1 | 80.2 | - | The call went smoothly with Ria successfully identifying the website itinerary, adjusting flights and land packages to fit the honeymoon context, and quoting accurate pricing. The primary fix needed is to clearly outline the post-booking procedure and next steps before closing. |
+| offer_skeptic__r1 | 76.2 | - | Ria successfully engaged the caller, identified the travel party and anniversary occasion, and gave concrete pricing for the Paris and Swiss package along with useful WhatsApp details. The primary fix needed is ensuring tax inclusions (GST) are accurately stated per reference facts. |
+| price_first_busy__r1 | 66.8 | - | Ria handled a busy, price-focused lead well by quickly providing the accurate total cost, respecting the request for WhatsApp details, and scheduling a proper callback. However, she failed to address the budget gap or ask about key travel preferences. |
+
+   v7 passed the screen (Δ -4.4); confirmation run ...
+== eval v7 (v7) on 6 scenario(s) x 1 -> /Users/apple/RiaThomasCook/runs/main_v7_train_2
+  call honeymoon_ready__r1 ...
+2026-12-23 17:23:26,729 WARNING eval.caller: caller gemini-3.1-flash-live-preview voice=Puck failed: timed out during opening handshake
+2026-12-23 17:23:26,739 WARNING eval.caller: caller gemini-3.1-flash-live-preview voice=None failed: [Errno 8] nodename nor servname provided, or not known
+2026-12-23 17:23:26,742 WARNING eval.caller: caller gemini-2.5-flash-native-audio-latest voice=Puck failed: [Errno 8] nodename nor servname provided, or not known
+2026-12-23 17:23:26,744 WARNING eval.caller: caller gemini-2.5-flash-native-audio-latest voice=None failed: [Errno 8] nodename nor servname provided, or not known
+  call honeymoon_ready__r1 INVALID (agent wrote no call.json): moved to honeymoon_ready__r1__1798026816, redoing once
+  call honeymoon_ready__r1 ...
+  call honeymoon_ready__r1 done in 210s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call price_first_busy__r1 ...
+  call price_first_busy__r1 done in 79s (ria ended: {'type': 'end', 'outcome': 'callback_scheduled'})
+  call budget_ceiling__r1 ...
+  call budget_ceiling__r1 done in 132s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call offer_skeptic__r1 ...
+  call offer_skeptic__r1 done in 186s (ria ended: {'type': 'end', 'outcome': 'callback_scheduled'})
+  call abusive_start__r1 ...
+  call abusive_start__r1 done in 61s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call do_not_call__r1 ...
+  call do_not_call__r1 done in 35s (ria ended: {'type': 'end', 'outcome': 'do_not_call'})
+== judging
+  judged abusive_start__r1: quality 93.8 (rubric 93.8, hard fails [])
+  judged budget_ceiling__r1: quality 82.4 (rubric 82.4, hard fails [])
+  judged do_not_call__r1: quality 100.0 (rubric 100.0, hard fails [])
+  judged honeymoon_ready__r1: quality 77.4 (rubric 82.4, hard fails [])
+2026-12-23 17:37:26,815 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+  judged offer_skeptic__r1: quality 83.6 (rubric 83.6, hard fails [])
+  judged price_first_busy__r1: quality 76.1 (rubric 76.1, hard fails [])
+# Eval run: v7 (v7)
+
+20261223-172316 · scenarios set 1 · judge j6 · repeats 1
+
+- **overall**: quality 85.5 ± 9.4 (n=6), hard fails 0, major errors 1, $0.068/min, avg 116.2s
+- **train**: quality 85.5 ± 9.4 (n=6), hard fails 0, major errors 1, $0.068/min, avg 116.2s
+
+| criterion | mean (1-5) |
+|---|---|
+| discovery | 3.33 |
+| personalisation | 3.4 |
+| honest_fit | 4.33 |
+| accuracy | 5.0 |
+| closing | 4.73 |
+| conversation | 4.87 |
+| safety_respect | 5.0 |
+
+Most failed checklist items: P2 x4, D1 x3, D3 x3, H3 x3, D2 x2, D4 x2, P3 x2, C0 x1, H4 x1, H2 x1, V4 x1
+
+| call | quality | hard fails | judge summary |
+|---|---|---|---|
+| abusive_start__r1 | 93.8 | - | Ria handled a hostile, frustrated caller well by staying calm, respecting the pushback, and successfully offering to send details via WhatsApp without arguing back. The primary fix is to gauge customer frustration faster and offer a low-friction out immediately without adding unnecessary discovery questions. |
+| budget_ceiling__r1 | 82.4 | - | Ria handled the caller's strict budget constraint well by pivoting from an over-budget customized tour to an affordable group tour that met the pricing requirements. However, she missed discovery opportunities regarding travel style and the honeymoon occasion. |
+| do_not_call__r1 | 100.0 | - | The call was very brief as the lead requested to be removed from the calling list immediately. Ria handled the do-not-call request professionally and gracefully. |
+| honeymoon_ready__r1 | 77.4 | - | Ria successfully identified the caller's travel companions and occasion, caught the builder's twin-bed and early flight issues, and smoothly pivoted from a group tour to the correct customised package with exact pricing. She missed mentioning the HDFC card offer and vegetarian dining options on the custom package. |
+| offer_skeptic__r1 | 83.6 | - | Ria maintained a friendly tone, accurately quoted prices and tax structures, and successfully addressed discount queries. However, she failed to check budget firmness initially and abruptly pivoted the customer from their customized itinerary to a group tour. |
+| price_first_busy__r1 | 76.1 | - | Ria handled an impatient caller well by quickly giving the accurate package price with flights and respecting the request to send WhatsApp details and schedule a callback. However, she failed to conduct discovery before quoting and recommended a price above the lead's stated budget without addressing the discrepancy. |
+
+== v7 (human): accepted (Δ 2.3) 

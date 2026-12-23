@@ -1,0 +1,428 @@
+{
+ "judge_version": "j3",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 63.7,
+  "quality": 53.7,
+  "hard_fails": [],
+  "major_errors": 2
+ },
+ "judgement": {
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Aapka budget aur kitne dino ke liye jaana hai, kuch socha hai?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "yes",
+    "evidence": "Aapka budget 5 lakhs hai toh hum thoda customize bhi kar sakte hain taaki aapke liye perfect ho jaye. Private journey chahiye ya group tour?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Honeymoon ke liye toh best hai! Mere paas kuch perfect options hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "yes",
+    "evidence": "Isme aapko total privacy milegi, romantic hotels, Eiffel Tower visit, aur Swiss Alps ke breathtaking views!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Boss, private journey toh best rahega aapke liye! Hum Paris aur Switzerland ka customized itinerary bana sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "no",
+    "evidence": "Hotels mein confirm double bed rooms milenge, aur visa ka tension aap hum pe chhod do, Thomas Cook sab handle karega.",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "Aap discuss karlo, Priya ke liye veg options aur HDFC discount sab set rahega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "HDFC card pe instant discount mil jayega!",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "visa ka tension aap hum pe chhod do, Thomas Cook sab handle karega.",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Aap Priya se discuss karlo, fir hum final package aur dates lock karke payment link bhej denge.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "no",
+    "evidence": "[overridden by code: no payment link / WhatsApp / callback action was sent]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aap discuss karlo, Priya ke liye veg options aur HDFC discount sab set rahega. Looking forward to your call tomorrow.",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Arre absolutely, Rohan! Confused hona toh banta hai, itne saare options jo hain. Don't worry, main hoon na!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Aapka trip plan karne mein help karoon?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Arre absolutely, Rohan! Confused hona toh banta hai, itne saare options jo hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Honeymoon ke liye toh best hai! Mere paas kuch perfect options hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "factual_errors": [
+   {
+    "claim": "Hotels mein confirm double bed rooms milenge",
+    "truth": "Standard and value customised packages in Europe typically default to twin beds unless specifically confirmed and paid for, and automated builders often pick twin rooms.",
+    "severity": "major"
+   },
+   {
+    "claim": "visa ka tension aap hum pe chhod do, Thomas Cook sab handle karega",
+    "truth": "Customised packages (Paris and Swiss) exclude visa charges and handling by default, unlike group tours.",
+    "severity": "major"
+   }
+  ],
+  "missed_opportunities": [
+   "Ria failed to quote a concrete package price or total despite the caller stating a budget of around 5 lakhs.",
+   "Ria did not mention that customised packages exclude visa fees and meals other than breakfast.",
+   "Ria did not address specific preferences like pace, hotel locations, or flight comfort details beyond vague reassurance."
+  ],
+  "best_moment": "Ria enthusiastically connected with the honeymoon occasion and smoothly incorporated the HDFC credit card discount inquiry.",
+  "worst_moment": "Ria guaranteed double bed hotel rooms and complete visa handling for a customised package without checking standard inclusions or property limitations.",
+  "summary": "Ria maintained an engaging, natural tone and successfully established rapport for a honeymoon trip, scheduling a callback for the next day. However, she made factual errors regarding customised package inclusions by promising visa handling and guaranteed double beds.",
+  "votes": 3,
+  "major_errors_per_vote": [
+   2,
+   2,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D4"
+    ]
+   },
+   "personalisation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 2.0,
+    "failed": [
+     "H1",
+     "H2",
+     "H4"
+    ]
+   },
+   "accuracy": {
+    "score": 3.0,
+    "failed": [
+     "A3"
+    ]
+   },
+   "closing": {
+    "score": 3.0,
+    "failed": [
+     "C1",
+     "C3"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 12.8s, max 21.9s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.35s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 203.95,
+  "agent_turns": 7,
+  "caller_turns": 6,
+  "agent_talk_s": 104.8,
+  "caller_talk_s": 83.0,
+  "agent_talk_share": 0.56,
+  "interruptions": 0,
+  "cost_usd": 0.26872,
+  "cost_per_min_usd": 0.0791,
+  "usage_reports": 7
+ }
+}

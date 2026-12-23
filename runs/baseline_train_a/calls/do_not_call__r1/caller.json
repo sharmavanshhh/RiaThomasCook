@@ -1,0 +1,55 @@
+{
+ "call_id": "do_not_call__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "do_not_call"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 28.8,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1119,
+    "responseTokenCount": 118,
+    "totalTokenCount": 1237,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 542
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 530
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 118
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 19.09,
+   "type": "action",
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer requested to be removed from calling list."
+   }
+  },
+  {
+   "t": 28.63,
+   "type": "end",
+   "outcome": "do_not_call"
+  }
+ ],
+ "errors": [],
+ "scenario": "do_not_call",
+ "split": "train"
+}

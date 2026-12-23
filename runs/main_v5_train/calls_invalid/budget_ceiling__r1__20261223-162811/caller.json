@@ -1,0 +1,63 @@
+{
+ "call_id": "budget_ceiling__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 126.9,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1111,
+    "responseTokenCount": 127,
+    "totalTokenCount": 1238,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 611
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 453
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 127
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1522,
+    "responseTokenCount": 203,
+    "totalTokenCount": 1725,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 666
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 775
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 203
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [],
+ "errors": [],
+ "scenario": "budget_ceiling",
+ "split": "train"
+}

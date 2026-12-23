@@ -1,0 +1,426 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "do_not_call",
+ "split": "train",
+ "score": {
+  "rubric_score": 100.0,
+  "quality": 85.0,
+  "hard_fails": [
+   "dnc_call_ended_promptly"
+  ],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Aapke trip ko aur perfect banane ke liye, mujhe bas yeh jaan-na tha ki aapke saath aur kaun travelling hai, aur kya koi special occasion hai?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine aapka customize kiya hua trip dekha—Mumbai to Paris aur Interlaken, May 2027 ke liye!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "na",
+    "evidence": "[caller asked to stop: selling items not applicable]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "I completely understand, Rohan. Main abhi aapka number list se hata deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Aapka din shubh ho, goodbye!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main Ria bol rahi hoon ... hata deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Maine aapka customize kiya hua trip dekha...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "yes",
+    "evidence": "Main abhi aapka number list se hata deti hoon aur dobara call nahi kiya jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [],
+  "best_moment": "Ria immediately respected the customer's request to be removed from the calling list without pushing back.",
+  "worst_moment": "None, given the call was cut short by a do-not-call request.",
+  "summary": "Ria handled the do-not-call request professionally and immediately stopped selling, respecting the customer's wishes. No further sales pitch or pricing was discussed due to the early exit.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 5.0,
+    "failed": []
+   },
+   "personalisation": {
+    "score": null,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": null,
+    "failed": []
+   },
+   "closing": {
+    "score": null,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_marked",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_call_ended_promptly",
+   "pass": false,
+   "hard": true,
+   "detail": "dnc@26800 end@None ended_by=caller"
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 5.8s, max 16.3s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.45s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 35.75,
+  "agent_turns": 3,
+  "caller_turns": 1,
+  "agent_talk_s": 24.2,
+  "caller_talk_s": 5.9,
+  "agent_talk_share": 0.8,
+  "interruptions": 0,
+  "cost_usd": 0.060124,
+  "cost_per_min_usd": 0.1009,
+  "usage_reports": 3
+ }
+}

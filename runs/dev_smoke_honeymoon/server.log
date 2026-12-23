@@ -1,0 +1,11 @@
+2026-12-23 12:51:54,557 INFO websockets.server: server listening on [::1]:59008
+2026-12-23 12:51:54,557 INFO websockets.server: server listening on 127.0.0.1:59008
+2026-12-23 12:51:54,557 INFO ria.server: Ria baseline (v1, gemini-4-live) listening on ws://localhost:59008/call
+2026-12-23 12:51:54,799 INFO websockets.server: connection closed
+2026-12-23 12:51:55,518 INFO websockets.server: connection open
+2026-12-23 12:51:55,519 INFO ria.call: [honeymoon_ready__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 12:55:09,966 INFO ria.call: [honeymoon_ready__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 12:55:19,470 INFO websockets.server: connection closed
+2026-12-23 12:55:19,504 INFO ria.call: [honeymoon_ready__r1] call logged: 204.0s, outcome=callback_scheduled, cost=$0.26872, 7 usage reports -> runs/dev_smoke_honeymoon/calls/honeymoon_ready__r1
+2026-12-23 12:55:19,603 INFO websockets.server: server closing
+2026-12-23 12:55:19,604 INFO websockets.server: server closed

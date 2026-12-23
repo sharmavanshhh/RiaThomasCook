@@ -1,0 +1,360 @@
+[
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 1274,
+   "promptTokenCount": 9737,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9737
+    }
+   ],
+   "totalTokenCount": 11011,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7855
+    }
+   ],
+   "cachedContentTokenCount": 7855,
+   "candidatesTokenCount": 1232,
+   "promptTokenCount": 9737,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9737
+    }
+   ],
+   "totalTokenCount": 10969,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7855
+    }
+   ],
+   "cachedContentTokenCount": 7855,
+   "candidatesTokenCount": 1212,
+   "promptTokenCount": 9737,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9737
+    }
+   ],
+   "totalTokenCount": 10949,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 2354,
+   "promptTokenCount": 10517,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10517
+    }
+   ],
+   "totalTokenCount": 12871,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8623
+    }
+   ],
+   "cachedContentTokenCount": 8623,
+   "candidatesTokenCount": 2341,
+   "promptTokenCount": 10517,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10517
+    }
+   ],
+   "totalTokenCount": 12858,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 2220,
+   "promptTokenCount": 10517,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10517
+    }
+   ],
+   "totalTokenCount": 12737,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 1179,
+   "promptTokenCount": 9660,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9660
+    }
+   ],
+   "totalTokenCount": 10839,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7779
+    }
+   ],
+   "cachedContentTokenCount": 7779,
+   "candidatesTokenCount": 1156,
+   "promptTokenCount": 9660,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9660
+    }
+   ],
+   "totalTokenCount": 10816,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7779
+    }
+   ],
+   "cachedContentTokenCount": 7779,
+   "candidatesTokenCount": 1151,
+   "promptTokenCount": 9660,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9660
+    }
+   ],
+   "totalTokenCount": 10811,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 1925,
+   "promptTokenCount": 10226,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10226
+    }
+   ],
+   "totalTokenCount": 12151,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.1-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7532
+    }
+   ],
+   "cachedContentTokenCount": 7532,
+   "candidatesTokenCount": 1804,
+   "promptTokenCount": 10226,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10226
+    }
+   ],
+   "totalTokenCount": 12030,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8337
+    }
+   ],
+   "cachedContentTokenCount": 8337,
+   "candidatesTokenCount": 1868,
+   "promptTokenCount": 10226,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10226
+    }
+   ],
+   "totalTokenCount": 12094,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 2009,
+   "promptTokenCount": 10063,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10063
+    }
+   ],
+   "totalTokenCount": 12072,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 1889,
+   "promptTokenCount": 10063,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10063
+    }
+   ],
+   "totalTokenCount": 11952,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8176
+    }
+   ],
+   "cachedContentTokenCount": 8176,
+   "candidatesTokenCount": 1861,
+   "promptTokenCount": 10063,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10063
+    }
+   ],
+   "totalTokenCount": 11924,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "candidatesTokenCount": 1760,
+   "promptTokenCount": 9948,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9948
+    }
+   ],
+   "totalTokenCount": 11708,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8063
+    }
+   ],
+   "cachedContentTokenCount": 8063,
+   "candidatesTokenCount": 1734,
+   "promptTokenCount": 9948,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9948
+    }
+   ],
+   "totalTokenCount": 11682,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "role": "judge",
+  "usageMetadata": {
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8063
+    }
+   ],
+   "cachedContentTokenCount": 8063,
+   "candidatesTokenCount": 1755,
+   "promptTokenCount": 9948,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9948
+    }
+   ],
+   "totalTokenCount": 11703,
+   "serviceTier": "standard"
+  }
+ }
+]

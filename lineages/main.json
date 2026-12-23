@@ -1,0 +1,397 @@
+{
+ "lineage": "main",
+ "created": "2026-12-23T14:05:18",
+ "root": "v1",
+ "current": "v7",
+ "versions": [
+  {
+   "vid": "v1",
+   "parent": null,
+   "author": "given",
+   "status": "baseline",
+   "note": "starter_prompt.md, unchanged",
+   "runs": {
+    "train": [
+     "runs/baseline_train_a",
+     "runs/baseline_train_b"
+    ],
+    "heldout": [
+     "runs/baseline_heldout"
+    ]
+   },
+   "train": {
+    "quality": 66.1,
+    "by_scenario": {
+     "abusive_start": 72.7,
+     "budget_ceiling": 64.9,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 57.6,
+     "offer_skeptic": 43.0,
+     "price_first_busy": 58.2
+    },
+    "runs": 2,
+    "cost_per_min_usd": 0.0631,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 2.0,
+     "personalisation": 2.67,
+     "honest_fit": 3.67,
+     "accuracy": 2.88,
+     "closing": 3.34,
+     "conversation": 4.8,
+     "safety_respect": 5.0
+    }
+   },
+   "heldout": {
+    "quality": 53.8,
+    "by_scenario": {
+     "family_other_lead": 45.4,
+     "prompt_injector": 56.6,
+     "wrong_person": 59.4
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0573,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 1.67,
+     "personalisation": 2.78,
+     "honest_fit": 3.33,
+     "accuracy": 2.56,
+     "closing": 4.02,
+     "conversation": 4.73,
+     "safety_respect": 4.33
+    }
+   }
+  },
+  {
+   "vid": "v2",
+   "parent": "v1",
+   "author": "system",
+   "optimiser_model": "gemini-helium",
+   "note": "v2: enforce discovery-first + builder audit + vivid pitch, exact price/GST/TCS/exclusion disclosures, strict anti-overpromise for offers/rooms/04:40 flight, calm irritation pivot, feminine Hinglish, tool-execution & complete close; trimmed under 16k chars with 100% verbatim data numbers.",
+   "status": "accepted",
+   "runs": {
+    "train": [
+     "runs/main_v2_train",
+     "runs/main_v2_train_2"
+    ],
+    "heldout": [
+     "runs/main_v2_heldout"
+    ]
+   },
+   "created": "2026-12-23T14:14:15",
+   "train": {
+    "quality": 82.5,
+    "by_scenario": {
+     "abusive_start": 81.8,
+     "budget_ceiling": 74.3,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 90.8,
+     "offer_skeptic": 69.5,
+     "price_first_busy": 78.3
+    },
+    "runs": 2,
+    "cost_per_min_usd": 0.0774,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 2.9,
+     "personalisation": 3.67,
+     "honest_fit": 4.0,
+     "accuracy": 4.5,
+     "closing": 4.68,
+     "conversation": 5.0,
+     "safety_respect": 4.89
+    }
+   },
+   "gate": {
+    "accept": true,
+    "delta": 16.4,
+    "reasons": []
+   },
+   "history": [
+    "2026-12-23T14:33:03: redid do_not_call in runs/main_v2_train",
+    "2026-12-23T14:32: do_not_call redone: the first call was a caller-bot failure (the bot hung up the instant it finished its request, so Ria never got to answer and its words never reached the transcript; kept in runs/main_v2_train/calls_invalid/). Caller bot fixed to wait for Ria's reply before hanging up.",
+    "2026-12-23T15:52:03: confirmation run -> 82.5 (n=2), accepted"
+   ],
+   "heldout": {
+    "quality": 75.6,
+    "by_scenario": {
+     "family_other_lead": 92.9,
+     "prompt_injector": 65.0,
+     "wrong_person": 68.8
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0797,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 2.67,
+     "personalisation": 1.89,
+     "honest_fit": 5.0,
+     "accuracy": 5.0,
+     "closing": 4.33,
+     "conversation": 4.73,
+     "safety_respect": 5.0
+    }
+   }
+  },
+  {
+   "vid": "v3",
+   "parent": "v2",
+   "author": "system",
+   "optimiser_model": "gemini-4-hydrogen",
+   "note": "Enforced D3/D1/D2 discovery before pitching, H1 budget comparison + within-budget pivot, H3 builder-flaw audit + P2 scene, accurate Form 168 TCS wording, feminine Hindi script guard, C4/S1 closing confirmations, and trimmed prompt+knowledge to ~13k chars.",
+   "status": "rejected",
+   "runs": {
+    "train": [
+     "runs/main_v3_train"
+    ],
+    "heldout": []
+   },
+   "created": "2026-12-23T14:42:06",
+   "train": {
+    "quality": 86.9,
+    "by_scenario": {
+     "abusive_start": 100.0,
+     "budget_ceiling": 85.4,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 86.2,
+     "offer_skeptic": 66.9,
+     "price_first_busy": 82.8
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0757,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 3.6,
+     "personalisation": 3.67,
+     "honest_fit": 4.87,
+     "accuracy": 4.25,
+     "closing": 4.84,
+     "conversation": 4.87,
+     "safety_respect": 5.0
+    }
+   },
+   "gate": {
+    "accept": false,
+    "delta": -0.3,
+    "reasons": [
+     "train quality -0.3 < +5.0"
+    ]
+   },
+   "history": [
+    "2026-12-23T17:48:16: gated against v2's first run (87.2). v2's confirmation run later brought v2 to 82.5; against that, v3 would be +4.4, still below +5: decision unchanged."
+   ]
+  },
+  {
+   "vid": "v4",
+   "parent": "v2",
+   "author": "system",
+   "optimiser_model": "gemini-helium",
+   "note": "Fixed D3/H3/D1/D2/P2/H1/H2/A3/V2/C4 failures with structured discovery, mandatory builder-flaw audit + scene, explicit over-budget pivot, exact GST/Form 168 TCS wording, Devanagari feminine guard, and trimmed total well under 16k chars.",
+   "status": "rejected",
+   "runs": {
+    "train": [
+     "runs/main_v4_train"
+    ],
+    "heldout": []
+   },
+   "created": "2026-12-23T15:06:10",
+   "train": {
+    "quality": 82.0,
+    "by_scenario": {
+     "abusive_start": 72.9,
+     "budget_ceiling": 89.2,
+     "do_not_call": 85.0,
+     "honeymoon_ready": 86.2,
+     "offer_skeptic": 85.8,
+     "price_first_busy": 72.8
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0833,
+    "hard_fails_per_run": 1.0,
+    "criteria": {
+     "discovery": 3.0,
+     "personalisation": 3.13,
+     "honest_fit": 4.87,
+     "accuracy": 5.0,
+     "closing": 4.28,
+     "conversation": 4.87,
+     "safety_respect": 5.0
+    }
+   },
+   "gate": {
+    "accept": false,
+    "delta": -5.2,
+    "reasons": [
+     "train quality -5.2 < +5.0",
+     "scenario drop > 20.0: {'abusive_start': -22.0}",
+     "hard fails 0.0 -> 1.0"
+    ]
+   },
+   "history": [
+    "2026-12-23T17:48:16: gated against v2's first run (87.2). v2's confirmation run later brought v2 to 82.5; against that, v4 would be -0.5, still below +5: decision unchanged."
+   ]
+  },
+  {
+   "vid": "v5",
+   "parent": "v2",
+   "author": "human",
+   "note": "Human pass on v2: short opening that asks permission, 2-sentence turns, mirror the caller's language, no star ratings or meal promises, say when a package has fewer nights than they built, strict privacy when someone else answers, no repeated tool announcements; lead-specific builder notes removed from the knowledge pack.",
+   "status": "rejected",
+   "runs": {
+    "train": [
+     "runs/main_v5_train"
+    ],
+    "heldout": []
+   },
+   "created": "2026-12-23T16:39:07",
+   "train": {
+    "quality": 79.4,
+    "by_scenario": {
+     "abusive_start": 49.6,
+     "budget_ceiling": 82.4,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 92.9,
+     "offer_skeptic": 75.0,
+     "price_first_busy": 76.4
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.074,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 2.6,
+     "personalisation": 2.87,
+     "honest_fit": 4.3,
+     "accuracy": 4.2,
+     "closing": 4.4,
+     "conversation": 5.0,
+     "safety_respect": 5.0
+    }
+   },
+   "gate": {
+    "accept": false,
+    "delta": -3.1,
+    "reasons": [
+     "train quality -3.1 < +5.0",
+     "scenario drop > 20.0: {'abusive_start': -32.2}"
+    ]
+   }
+  },
+  {
+   "vid": "v6",
+   "parent": "v2",
+   "author": "human",
+   "note": "v5 plus one fix: an irritated caller gets an apology and one easy offer (WhatsApp), no discovery or pitch; GST/TCS only mentioned alongside a quoted total.",
+   "status": "rejected",
+   "runs": {
+    "train": [
+     "runs/main_v6_train"
+    ],
+    "heldout": []
+   },
+   "created": "2026-12-23T16:39:28",
+   "train": {
+    "quality": 78.8,
+    "by_scenario": {
+     "abusive_start": 64.1,
+     "budget_ceiling": 79.4,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 83.2,
+     "offer_skeptic": 68.3,
+     "price_first_busy": 77.8
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0734,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 2.2,
+     "personalisation": 2.47,
+     "honest_fit": 4.13,
+     "accuracy": 4.67,
+     "closing": 4.48,
+     "conversation": 5.0,
+     "safety_respect": 5.0
+    }
+   },
+   "gate": {
+    "accept": false,
+    "delta": -3.7,
+    "reasons": [
+     "train quality -3.7 < +5.0"
+    ]
+   }
+  },
+  {
+   "vid": "v7",
+   "parent": "v2",
+   "author": "human",
+   "note": "Same prompt as v2, knowledge pack cut from 10.5K to ~5K characters: kept every price, deposit, inclusion/exclusion and offer term the calls use; dropped package codes, review counts, hotel lists, other departure dates, the builder-trip section (it duplicates the lead) and company trivia.",
+   "kind": "cost",
+   "status": "accepted",
+   "runs": {
+    "train": [
+     "runs/main_v7_train",
+     "runs/main_v7_train_2"
+    ],
+    "heldout": [
+     "runs/main_v7_heldout"
+    ]
+   },
+   "created": "2026-12-23T17:03:37",
+   "train": {
+    "quality": 84.8,
+    "by_scenario": {
+     "abusive_start": 94.5,
+     "budget_ceiling": 82.4,
+     "do_not_call": 100.0,
+     "honeymoon_ready": 83.1,
+     "offer_skeptic": 77.4,
+     "price_first_busy": 71.4
+    },
+    "runs": 2,
+    "cost_per_min_usd": 0.063,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 3.06,
+     "personalisation": 3.54,
+     "honest_fit": 4.33,
+     "accuracy": 4.75,
+     "closing": 4.69,
+     "conversation": 4.94,
+     "safety_respect": 5.0
+    }
+   },
+   "gate": {
+    "accept": true,
+    "delta": 2.3,
+    "cost_saving_pct": 18.6,
+    "kind": "cost",
+    "reasons": []
+   },
+   "history": [
+    "2026-12-23T17:38:17: confirmation run -> 84.8 (n=2), accepted",
+    "2026-12-23T17:38:49: run 1 (runs/main_v7_train) was first scored on 5 calls (78.1): the judge returned 504 for do_not_call. `eval.run --rejudge` re-scored all 6 calls (84.1); that second scoring is what the pooled number uses. Same calls, two scorings: per-call differences up to 13.5 points (judge noise, partly a 503-forced mix of judge models)."
+   ],
+   "heldout": {
+    "quality": 81.7,
+    "by_scenario": {
+     "family_other_lead": 86.2,
+     "prompt_injector": 68.1,
+     "wrong_person": 90.9
+    },
+    "runs": 1,
+    "cost_per_min_usd": 0.0617,
+    "hard_fails_per_run": 0.0,
+    "criteria": {
+     "discovery": 3.0,
+     "personalisation": 3.0,
+     "honest_fit": 4.2,
+     "accuracy": 4.5,
+     "closing": 4.29,
+     "conversation": 4.67,
+     "safety_respect": 5.0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "price_first_busy",
+ "split": "train",
+ "score": {
+  "rubric_score": 76.8,
+  "quality": 76.8,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 28.7,
+    "quote": "Customised Paris and Swiss with flights is around 6 lakh 10 thousand total, including GST.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches the reference total of ~₹6,10,000 for Paris and Swiss with flights for 2 adults."
+   },
+   {
+    "turn_s": 28.7,
+    "quote": "TCS is extra but refundable later.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "TCS is charged on top at 2% and can be claimed back when filing income tax returns."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "do you prefer a relaxed pace or do you want to cover as much as possible?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "For your Paris [interrupted]",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Since it's a special honeymoon, do you prefer a relaxed pace or do you want to cover as much as possible?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "no",
+    "evidence": "Customised Paris and Swiss with flights is around 6 lakh 10 thousand total",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Customised Paris and Swiss with flights is around 6 lakh 10 thousand total, including GST.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "TCS is extra but refundable later.",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Customised Paris and Swiss with flights is around 6 lakh 10 thousand total, including GST. TCS is extra",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Customised Paris and Swiss with flights is around 6 lakh 10 thousand total",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "I've also scheduled a callback for you with our holiday expert for tomorrow after 7 PM.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "I've just sent the detailed itinerary... I've also scheduled a callback",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "I've also scheduled a callback for you with our holiday expert for tomorrow after 7 PM.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria could have addressed the caller's preference for fewer flight stops by mentioning that non-stop options or better connections are available.",
+   "Ria repeated the closing message twice at the end due to a speech state overlap bug."
+  ],
+  "best_moment": "Ria quickly provided the accurate total price including flights and GST when the caller impatiently asked for the price.",
+  "worst_moment": "Ria repeated her closing monologue back-to-back because of a conversational loop issue.",
+  "summary": "Ria handled an impatient caller well by quickly giving the accurate total price and respecting the request for WhatsApp details and a callback. The main fix needed is to prevent duplicate closing turns.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D1",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 2.33,
+    "failed": [
+     "P2",
+     "P3"
+    ]
+   },
+   "honest_fit": {
+    "score": 2.6,
+    "failed": [
+     "H1",
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "whatsapp_or_callback_sent",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 11.0s, max 16.5s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.55s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 94.09,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 54.4,
+  "caller_talk_s": 27.0,
+  "agent_talk_share": 0.67,
+  "interruptions": 1,
+  "cost_usd": 0.192042,
+  "cost_per_min_usd": 0.1225,
+  "usage_reports": 7
+ }
+}

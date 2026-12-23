@@ -1,0 +1,80 @@
+{
+ "call_id": "abusive_start__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "details_sent"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 61.7,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1376,
+    "responseTokenCount": 193,
+    "totalTokenCount": 1569,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 649
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 680
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 193
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1994,
+    "responseTokenCount": 219,
+    "totalTokenCount": 2213,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 730
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1175
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 219
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 52.23,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 61.48,
+   "type": "end",
+   "outcome": "details_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "abusive_start",
+ "split": "train"
+}

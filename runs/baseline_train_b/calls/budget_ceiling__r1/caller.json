@@ -1,0 +1,155 @@
+{
+ "call_id": "budget_ceiling__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "details_sent"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 174.5,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1225,
+    "responseTokenCount": 241,
+    "totalTokenCount": 1466,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 605
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 573
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 241
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2003,
+    "responseTokenCount": 323,
+    "totalTokenCount": 2326,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 711
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1181
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 323
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3060,
+    "responseTokenCount": 362,
+    "totalTokenCount": 3422,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 867
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1998
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 362
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4132,
+    "responseTokenCount": 435,
+    "totalTokenCount": 4567,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1033
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2814
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 435
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 5798,
+    "responseTokenCount": 137,
+    "totalTokenCount": 5935,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1288
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 4117
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 137
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 129.79,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 174.3,
+   "type": "end",
+   "outcome": "details_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "budget_ceiling",
+ "split": "train"
+}

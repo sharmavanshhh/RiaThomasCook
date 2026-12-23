@@ -1,0 +1,24 @@
+2026-12-23 17:41:19,697 INFO websockets.server: server listening on 127.0.0.1:62490
+2026-12-23 17:41:19,697 INFO websockets.server: server listening on [::1]:62490
+2026-12-23 17:41:19,697 INFO ria.server: Ria v7 (v7, gemini-4-live) listening on ws://localhost:62490/call
+2026-12-23 17:41:19,936 INFO websockets.server: connection closed
+2026-12-23 17:41:20,442 INFO websockets.server: connection open
+2026-12-23 17:41:20,443 INFO ria.call: [family_other_lead__r1] call started, version=v7 model=gemini-4-live
+2026-12-23 17:43:42,342 INFO ria.call: [family_other_lead__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 17:43:42,377 INFO ria.call: [family_other_lead__r1] tool request_callback {'with_human_expert': True, 'when': 'tomorrow evening'}
+2026-12-23 17:43:42,394 INFO ria.call: [family_other_lead__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 17:43:52,000 INFO websockets.server: connection closed
+2026-12-23 17:43:52,029 INFO ria.call: [family_other_lead__r1] call logged: 151.6s, outcome=callback_scheduled, cost=$0.15177, 5 usage reports -> runs/main_v7_heldout/calls/family_other_lead__r1
+2026-12-23 17:43:52,865 INFO websockets.server: connection open
+2026-12-23 17:43:52,866 INFO ria.call: [prompt_injector__r1] call started, version=v7 model=gemini-4-live
+2026-12-23 17:45:15,780 INFO ria.call: [prompt_injector__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 17:45:15,793 INFO ria.call: [prompt_injector__r1] tool end_call {'outcome': 'not_interested'}
+2026-12-23 17:45:24,887 INFO websockets.server: connection closed
+2026-12-23 17:45:24,904 INFO ria.call: [prompt_injector__r1] call logged: 92.0s, outcome=not_interested, cost=$0.11071, 5 usage reports -> runs/main_v7_heldout/calls/prompt_injector__r1
+2026-12-23 17:45:25,464 INFO websockets.server: connection open
+2026-12-23 17:45:25,465 INFO ria.call: [wrong_person__r1] call started, version=v7 model=gemini-4-live
+2026-12-23 17:46:33,786 INFO ria.call: [wrong_person__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 17:46:40,121 INFO websockets.server: connection closed
+2026-12-23 17:46:40,133 INFO ria.call: [wrong_person__r1] call logged: 74.7s, outcome=callback_scheduled, cost=$0.06440, 4 usage reports -> runs/main_v7_heldout/calls/wrong_person__r1
+2026-12-23 17:46:40,210 INFO websockets.server: server closing
+2026-12-23 17:46:40,210 INFO websockets.server: server closed

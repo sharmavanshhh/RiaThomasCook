@@ -1,0 +1,97 @@
+{
+ "call_id": "wrong_person__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "callback_scheduled"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 75.2,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1310,
+    "responseTokenCount": 245,
+    "totalTokenCount": 1555,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 634
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 629
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 245
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1926,
+    "responseTokenCount": 261,
+    "totalTokenCount": 2187,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 718
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1093
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 261
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2667,
+    "responseTokenCount": 150,
+    "totalTokenCount": 2817,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 832
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1656
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 131
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 75.05,
+   "type": "end",
+   "outcome": "callback_scheduled"
+  }
+ ],
+ "errors": [],
+ "scenario": "wrong_person",
+ "split": "heldout"
+}

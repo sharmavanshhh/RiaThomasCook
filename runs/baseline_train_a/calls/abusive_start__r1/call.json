@@ -1,0 +1,140 @@
+{
+  "call_id": "abusive_start__r1",
+  "version": "v1",
+  "version_requested": "baseline",
+  "prompt_sha256": "00825b28c40830735933e46be4753e2b61170e0d2c914dafb5cc7c3dd6bedaaf",
+  "duration_s": 33.59,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "do_not_call",
+  "ended_by": "agent",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hi Rohan! This is Ria calling from Thomas Cook India. I saw you were just checking out the trip builder on our website for a lovely holiday to Paris and Switzerland! Kaise hain aap, and how can I help you finalize this plan today?",
+      "start_ms": 1522,
+      "end_ms": 14134
+    },
+    {
+      "role": "caller",
+      "text": "Kitne calls karoge yaar? Dimag kharab kar diya. Subah se teen call aa chuke hain. Kya bakwas hai ye? Chain se jeene doge ki nahi?",
+      "start_ms": 16398,
+      "end_ms": 23578
+    },
+    {
+      "role": "agent",
+      "text": "I am so sorry for disturbing you, Rohan. I completely understand your frustration. I'll make sure our team doesn't call you again. Sorry for the trouble, have a good day.",
+      "start_ms": 23626,
+      "end_ms": 33191
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 1,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "abusive_start__r1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 24061,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "mark_do_not_call",
+        "args": {
+          "reason": "Customer received multiple calls, is very angry and requested not to be called again."
+        }
+      }
+    },
+    {
+      "t_ms": 33507,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "do_not_call"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 14114,
+      "usageMetadata": {
+        "promptTokenCount": 13765,
+        "responseTokenCount": 826,
+        "totalTokenCount": 14693,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5656
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 320
+          }
+        ],
+        "thoughtsTokenCount": 102
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 33163,
+      "usageMetadata": {
+        "promptTokenCount": 15045,
+        "responseTokenCount": 713,
+        "totalTokenCount": 15817,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5745
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 513
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 244
+          }
+        ],
+        "thoughtsTokenCount": 59
+      }
+    }
+  ],
+  "cost_usd": 0.034642,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

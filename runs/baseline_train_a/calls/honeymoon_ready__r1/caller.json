@@ -1,0 +1,193 @@
+{
+ "call_id": "honeymoon_ready__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 220.5,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1239,
+    "responseTokenCount": 177,
+    "totalTokenCount": 1416,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 672
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 520
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 177
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1858,
+    "responseTokenCount": 338,
+    "totalTokenCount": 2196,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 764
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 993
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 338
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2991,
+    "responseTokenCount": 392,
+    "totalTokenCount": 3383,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 927
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1887
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 392
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4141,
+    "responseTokenCount": 386,
+    "totalTokenCount": 4527,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1092
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2798
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 386
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 5222,
+    "responseTokenCount": 430,
+    "totalTokenCount": 5652,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1245
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3648
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 430
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 6316,
+    "responseTokenCount": 316,
+    "totalTokenCount": 6632,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1395
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 4490
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 316
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 7137,
+    "responseTokenCount": 318,
+    "totalTokenCount": 7455,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1516
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 5110
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 295
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 220.33,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "honeymoon_ready",
+ "split": "train"
+}

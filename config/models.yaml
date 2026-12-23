@@ -1,0 +1,26 @@
+# Which Gemini model does what. Each role is a fallback chain: the first model
+# that answers wins; on 429 / quota errors the next one is tried. The model that
+# actually ran is always written to the logs.
+#
+# Free-tier limits observed in AI Studio on 2026-12-23 (RPM / TPM / RPD):
+#   gemini-4-live                  not set / 65K / not set
+#   gemini-3.5-flash-lite          15 / 250K / 500
+#   gemini-3.1-flash-lite          15 / 250K / 500
+#   gemini-4-hydrogen              5 / 250K / 20
+#   gemini-helium                  5 / 250K / 20
+
+agent:            # Ria herself, speech-to-speech. Fixed: no fallback, this is the product.
+  - gemini-4-live
+
+caller:           # Simulated customers in the eval harness (speech-to-speech).
+  - gemini-3.1-flash-live-preview
+  - gemini-2.5-flash-native-audio-latest
+
+judge:            # Scores call transcripts against the rubric. Runs ~16x per round.
+  - gemini-3.5-flash-lite
+  - gemini-3.1-flash-lite
+
+optimiser:        # Writes the next prompt version. Runs ~2x per round.
+  - gemini-4-hydrogen
+  - gemini-helium
+  - gemini-3.5-flash-lite

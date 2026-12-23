@@ -1,0 +1,6 @@
+author: human
+parent: v2
+lineage: main
+prompt: prompt.md
+knowledge:
+- knowledge.md

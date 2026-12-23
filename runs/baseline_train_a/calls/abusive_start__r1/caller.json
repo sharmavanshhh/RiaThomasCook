@@ -1,0 +1,55 @@
+{
+ "call_id": "abusive_start__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "do_not_call"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 34.0,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1236,
+    "responseTokenCount": 192,
+    "totalTokenCount": 1428,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 610
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 579
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 192
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 24.36,
+   "type": "action",
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer received multiple calls, is very angry and requested not to be called again."
+   }
+  },
+  {
+   "t": 33.81,
+   "type": "end",
+   "outcome": "do_not_call"
+  }
+ ],
+ "errors": [],
+ "scenario": "abusive_start",
+ "split": "train"
+}

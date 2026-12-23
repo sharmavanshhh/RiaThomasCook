@@ -1,0 +1,507 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 92.9,
+  "quality": 92.9,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 66.8,
+    "quote": "Iska land package lagbhag 4 lakh 27 hazaar ka padega 2 adults ke liye.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss land only as ~₹4,27,000 for 2 adults."
+   },
+   {
+    "turn_s": 90.8,
+    "quote": "Isme apka Paris mein arrival transfer, 6 breakfasts, aur Switzerland ke liye Swiss Pass included hai.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference confirms airport transfer, 6 breakfasts, and 4-day Swiss Pass."
+   },
+   {
+    "turn_s": 90.8,
+    "quote": "GST isme included hai, aur TCS 2% extra lagega jo ITR mein refund ho jayega.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "GST 5% included, 2% TCS extra reclaimable via ITR."
+   },
+   {
+    "turn_s": 120.6,
+    "quote": "Non-stop flights ke sath total lagbhag 6 lakh 84 thousand padega 2 adults ka, jisme GST included hai aur TCS extra.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris and Swiss with nonstop flights both ways as ~₹6,84,000."
+   },
+   {
+    "turn_s": 120.6,
+    "quote": "Visa process mein hum aapko guide karenge, par apply aapko khud karna hoga.",
+    "topic": "visa",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Customised packages exclude visa and require self-application/documentation."
+   },
+   {
+    "turn_s": 152.2,
+    "quote": "Customised package mein sirf breakfasts included hain.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Customised package includes daily breakfast only."
+   },
+   {
+    "turn_s": 175.3,
+    "quote": "Customised trip ke liye aapko abhi sirf 10% amount aur flight ka pura paisa dena hoga.",
+    "topic": "payment",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "For customised packages including flights, full airfare + 10% land package cost is due at booking."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Pehle yeh bataiye, aapke sath kaun ja raha hai aur koi special occasion hai kya?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "Ab yeh bataiye, aapko aaram se ghumna hai ya saari jagah dekhni hai?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne do logon ke liye May mein Paris aur Interlaken ka trip plan kiya hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Double bed toh banta hi hai! Aapke budget mein, 'Paris And Swiss' customized package best rahega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Non-stop flight dekh leti hoon. Air France ki subah jaldi hai, par return mein nonstop options mil jayenge.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Iska land package lagbhag 4 lakh 27 hazaar ka padega 2 adults ke liye.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Ismein flights aur visa excluded hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "Par maine dekha, aapke builder trip mein twin beds auto-pick hue hain, jo honeymoon ke liye sahi nahi lagenge.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Non-stop flights ke sath total lagbhag 6 lakh 84 thousand padega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "na",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Customised package mein sirf breakfasts included hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "jisme GST included hai aur TCS extra.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Non-stop flights ke sath total lagbhag 6 lakh 84 thousand padega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "kya main aapke liye payment link bhej doon?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine payment link bhej diya hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "baaki details main aapko WhatsApp pe bhej rahi hoon. Hamare experts aapse baat karke aage ka process confirm kar lenge.",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon, karungi",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria could have checked whether the ₹5 lakh budget included flights or was strictly for the land package.",
+   "Ria could have mentioned HDFC credit card instant discount offers to bridge the gap on the higher-priced flight package.",
+   "Ria could have helped the caller picture specific romantic moments like visiting Jungfraujoch or taking the Seine cruise."
+  ],
+  "best_moment": "Spotting the auto-picked twin beds in the builder trip and addressing them proactively for a honeymoon couple.",
+  "worst_moment": "Skipping budget confirmation and jumping straight into quoting land vs. flight totals without clarifying what the user's ₹5 lakh budget was intended to cover.",
+  "summary": "Ria successfully connected with the lead, uncovered the honeymoon occasion, caught the twin-bed builder error, and smoothly closed the sale by sending the correct deposit payment link. The primary area for improvement is checking budget boundaries more thoroughly upfront.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 4.0,
+    "failed": [
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "payment_link_0_complete",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "payment_link_0_now_le_total",
+   "pass": true,
+   "hard": true,
+   "detail": "now=224000.0 total=610000.0"
+  },
+  {
+   "name": "payment_link_0_travellers",
+   "pass": true,
+   "hard": true,
+   "detail": "link=2 lead=2"
+  },
+  {
+   "name": "payment_link_0_date_format",
+   "pass": true,
+   "hard": false,
+   "detail": "2027-05-15"
+  },
+  {
+   "name": "payment_link_0_matches_price_guide",
+   "pass": true,
+   "hard": true,
+   "detail": "now=224000 total=610000 -> ['Paris And Swiss, with flights']"
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 10.3s, max 17.7s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.47s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 232.81,
+  "agent_turns": 11,
+  "caller_turns": 9,
+  "agent_talk_s": 128.8,
+  "caller_talk_s": 76.3,
+  "agent_talk_share": 0.63,
+  "interruptions": 0,
+  "cost_usd": 0.312176,
+  "cost_per_min_usd": 0.0805,
+  "usage_reports": 11
+ }
+}

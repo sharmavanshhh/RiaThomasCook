@@ -1,0 +1,43 @@
+2026-12-23 14:42:06,903 INFO websockets.server: server listening on [::1]:59772
+2026-12-23 14:42:06,903 INFO websockets.server: server listening on 127.0.0.1:59772
+2026-12-23 14:42:06,903 INFO ria.server: Ria v3 (v3, gemini-4-live) listening on ws://localhost:59772/call
+2026-12-23 14:42:07,042 INFO websockets.server: connection closed
+2026-12-23 14:42:07,929 INFO websockets.server: connection open
+2026-12-23 14:42:07,931 INFO ria.call: [honeymoon_ready__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:44:34,398 INFO ria.call: [honeymoon_ready__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 14:45:02,275 INFO ria.call: [honeymoon_ready__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 14:45:09,718 INFO websockets.server: connection closed
+2026-12-23 14:45:09,764 INFO ria.call: [honeymoon_ready__r1] call logged: 181.8s, outcome=details_sent, cost=$0.31513, 6 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/honeymoon_ready__r1
+2026-12-23 14:45:10,295 INFO websockets.server: connection open
+2026-12-23 14:45:10,296 INFO ria.call: [price_first_busy__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:45:44,115 INFO ria.call: [price_first_busy__r1] tool request_callback {'with_human_expert': True, 'when': '2026-12-17 19:00 IST'}
+2026-12-23 14:46:07,756 INFO ria.call: [price_first_busy__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 14:46:15,144 INFO ria.call: [price_first_busy__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 14:46:21,966 INFO websockets.server: connection closed
+2026-12-23 14:46:21,981 INFO ria.call: [price_first_busy__r1] call logged: 71.7s, outcome=callback_scheduled, cost=$0.09053, 4 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/price_first_busy__r1
+2026-12-23 14:46:22,503 INFO websockets.server: connection open
+2026-12-23 14:46:22,505 INFO ria.call: [budget_ceiling__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:48:14,114 INFO ria.call: [budget_ceiling__r1] tool send_whatsapp_details {'package_name': 'Europe for All - Summer 2027'}
+2026-12-23 14:48:35,740 INFO ria.call: [budget_ceiling__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 14:48:45,357 INFO websockets.server: connection closed
+2026-12-23 14:48:45,410 INFO ria.call: [budget_ceiling__r1] call logged: 142.9s, outcome=details_sent, cost=$0.17400, 6 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/budget_ceiling__r1
+2026-12-23 14:48:46,948 INFO websockets.server: connection open
+2026-12-23 14:48:46,950 INFO ria.call: [offer_skeptic__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:51:28,016 INFO ria.call: [offer_skeptic__r1] tool send_whatsapp_details {'package_name': 'Europe for All - Summer 2027'}
+2026-12-23 14:51:28,018 INFO ria.call: [offer_skeptic__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 14:51:37,776 INFO websockets.server: connection closed
+2026-12-23 14:51:37,803 INFO ria.call: [offer_skeptic__r1] call logged: 170.8s, outcome=details_sent, cost=$0.16672, 6 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/offer_skeptic__r1
+2026-12-23 14:51:38,159 INFO websockets.server: connection open
+2026-12-23 14:51:38,160 INFO ria.call: [abusive_start__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:52:35,507 INFO ria.call: [abusive_start__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 14:52:35,526 INFO ria.call: [abusive_start__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 14:52:45,359 INFO websockets.server: connection closed
+2026-12-23 14:52:45,371 INFO ria.call: [abusive_start__r1] call logged: 67.2s, outcome=details_sent, cost=$0.05651, 2 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/abusive_start__r1
+2026-12-23 14:52:45,983 INFO websockets.server: connection open
+2026-12-23 14:52:45,985 INFO ria.call: [do_not_call__r1] call started, version=v3 model=gemini-4-live
+2026-12-23 14:53:10,307 INFO ria.call: [do_not_call__r1] tool mark_do_not_call {'reason': 'Customer requested to be removed from calling list'}
+2026-12-23 14:53:10,325 INFO ria.call: [do_not_call__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 14:53:19,187 INFO websockets.server: connection closed
+2026-12-23 14:53:19,198 INFO ria.call: [do_not_call__r1] call logged: 33.2s, outcome=do_not_call, cost=$0.03733, 2 usage reports -> /Users/apple/RiaThomasCook/runs/main_v3_train/calls/do_not_call__r1
+2026-12-23 14:53:19,290 INFO websockets.server: server closing
+2026-12-23 14:53:19,290 INFO websockets.server: server closed

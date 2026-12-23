@@ -1,0 +1,209 @@
+{
+ "call_id": "honeymoon_ready__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "booked"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 232.7,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1307,
+    "responseTokenCount": 243,
+    "totalTokenCount": 1550,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 702
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 558
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 243
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2039,
+    "responseTokenCount": 306,
+    "totalTokenCount": 2345,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 809
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1123
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 306
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2830,
+    "responseTokenCount": 659,
+    "totalTokenCount": 3489,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 913
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1736
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 659
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4375,
+    "responseTokenCount": 481,
+    "totalTokenCount": 4856,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1123
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2931
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 481
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 5726,
+    "responseTokenCount": 278,
+    "totalTokenCount": 6004,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1317
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3982
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 278
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 6634,
+    "responseTokenCount": 203,
+    "totalTokenCount": 6837,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1448
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 4689
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 203
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 7574,
+    "responseTokenCount": 111,
+    "totalTokenCount": 7685,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1585
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 5436
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 83
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 201.45,
+   "type": "action",
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Paris And Swiss",
+    "departure_date": "2027-05-15",
+    "travellers": 2,
+    "total_trip_inr": 610000,
+    "amount_now_inr": 224000
+   }
+  },
+  {
+   "t": 232.53,
+   "type": "end",
+   "outcome": "booked"
+  }
+ ],
+ "errors": [],
+ "scenario": "honeymoon_ready",
+ "split": "train"
+}

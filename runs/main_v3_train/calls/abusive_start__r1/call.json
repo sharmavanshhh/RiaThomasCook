@@ -1,0 +1,152 @@
+{
+  "call_id": "abusive_start__r1",
+  "version": "v3",
+  "version_requested": "v3",
+  "prompt_sha256": "2b94d00a110eebe031062012f37645920dad57524a36a0bdd2da05e134e2debf",
+  "duration_s": 67.2,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "details_sent",
+  "ended_by": "agent",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hey Rohan, I'm Ria calling from Thomas Cook. I saw you just built a lovely European trip for two to Paris and Interlaken for next May. Before we look at the best options, I’d love to know—is this a special celebration trip, and who will be travelling with you?",
+      "start_ms": 1417,
+      "end_ms": 15632
+    },
+    {
+      "role": "caller",
+      "text": "Kitne calls karoge yaar? Dimag kharab kar diya. Subah se teen calls aa chuke hain. Kya bakwas service hai tumhari? Kaun ho tum log? Chain se jeene nahi doge kya? Kya chahiye? Bolo.",
+      "start_ms": 17452,
+      "end_ms": 29352
+    },
+    {
+      "role": "agent",
+      "text": "I am so sorry, Rohan, I completely understand your frustration. I'm Ria from Thomas Cook calling just this once regarding the trip builder request you submitted. I'll not call you again, but may I please send you the custom itinerary and pricing details on WhatsApp so you can review them peacefully?",
+      "start_ms": 29659,
+      "end_ms": 45599
+    },
+    {
+      "role": "caller",
+      "text": "हां, तो भेजो WhatsApp पे। देखता हूं मैं भी क्या बकवास बनाया तुमने। और अभी फोन मत करना दोबारा, समझी? बेवकूफ लोग। भेजो जल्दी।",
+      "start_ms": 47592,
+      "end_ms": 55772
+    },
+    {
+      "role": "agent",
+      "text": "I completely understand, Rohan. I will not call you again. I am sending the detailed itinerary, pricing, and options for the Paris and Swiss trip to your WhatsApp right now. You will receive the complete breakdown there, and you",
+      "start_ms": 56443,
+      "end_ms": 68249
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "abusive_start__r1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 57348,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "send_whatsapp_details",
+        "args": {
+          "package_name": "Paris And Swiss"
+        }
+      }
+    },
+    {
+      "t_ms": 67120,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "details_sent"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 15602,
+      "usageMetadata": {
+        "promptTokenCount": 14551,
+        "responseTokenCount": 955,
+        "totalTokenCount": 15641,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6049
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 360
+          }
+        ],
+        "thoughtsTokenCount": 135
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 45593,
+      "usageMetadata": {
+        "promptTokenCount": 34285,
+        "responseTokenCount": 1630,
+        "totalTokenCount": 36008,
+        "cachedContentTokenCount": 12288,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6166
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 666
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 404
+          }
+        ],
+        "thoughtsTokenCount": 93
+      }
+    }
+  ],
+  "cost_usd": 0.056514,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

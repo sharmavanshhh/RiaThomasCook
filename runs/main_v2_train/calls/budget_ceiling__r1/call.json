@@ -1,0 +1,293 @@
+{
+  "call_id": "budget_ceiling__r1",
+  "version": "v2",
+  "version_requested": "v2",
+  "prompt_sha256": "46335a37b266dd2089969b34e16582ad874711e1aa5c6d8265bd996fa2604172",
+  "duration_s": 171.1,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "details_sent",
+  "ended_by": "agent",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hello Rohan! Main Ria baat kar rahi hoon Thomas Cook se. Maine dekha aapne abhi website pe Paris aur Interlaken ka trip plan kiya tha May 2027 ke liye. Conversation shuru karne se pehle, kya main confirm kar sakti hoon ki meri baat Rohan se hi ho rahi hai?",
+      "start_ms": 1281,
+      "end_ms": 16132
+    },
+    {
+      "role": "caller",
+      "text": "Haan, main Rohan bol raha hoon. Woh actually maine kal raat ko thoda research kiya tha. Batao na kya details hain? Sab mila ke kitna padh jayega? Mera budget hai, usse upar nahi ja sakta main.",
+      "start_ms": 18464,
+      "end_ms": 27844
+    },
+    {
+      "role": "agent",
+      "text": "Great! Happy to help. Based on the Paris and Interlaken trip you built, a customised plan with flights would come to around 6 lakh 10,000 rupees total for both of you. This includes GST, but TCS is extra, which you can claim back when filing your ITR. Since you mentioned a strict budget, may I ask who is travelling with you and what special occasion you're celebrating?",
+      "start_ms": 28258,
+      "end_ms": 49204
+    },
+    {
+      "role": "caller",
+      "text": "Arre 6 lakh 10 lakh toh bahut zyada hai. Mera toh 5 lakh ka ekdam hard ceiling hai, usse ek rupaya upar nahi de sakta main. Flights ke saath batao na kuch sasta hai kya? Aur ye TCS wagera kya bol rahe ho? Mujhe toh bas total batao jo mujhe pay karna hai. Aur haan, main aur meri wife ja rahe hain honeymoon ke liye. Kuch achha batao yaar budget mein fit ho jaye waisa.",
+      "start_ms": 50824,
+      "end_ms": 68264
+    },
+    {
+      "role": "agent",
+      "text": "Congratulations on your honeymoon! Since 5 lakh is your hard ceiling, our guided group tour 'Europe for All' fits perfectly at around 4 lakh 59,000 total with flights included.\n\nRegarding TCS, it's an extra 2% government tax, but don't worry, you get it back when you file your ITR. Since this is your honeymoon, would you prefer a relaxed pace or are you okay with a guided group tour to see more?",
+      "start_ms": 68569,
+      "end_ms": 91199
+    },
+    {
+      "role": "caller",
+      "text": "Yaar, ye group tour ka thoda samjhao na. Mujhe aisa nahi chahiye ki bas bus mein baithe aur ek jagah se dusri jagah bhagte rahein. Honeymoon hai, thoda time chahiye humko. Aur ye 4.59 lakh mein sab kuch aa gaya na—flights, hotels, sab kuch? Kuch chupa hua kharcha to nahi hai baad mein? Aur TCS ka jo bol rahe ho, wo baad mein wapas milega pakka?",
+      "start_ms": 93064,
+      "end_ms": 109764
+    },
+    {
+      "role": "agent",
+      "text": "Group tours mein fixed schedule hota hai, toh thoda bhaag-daud lag sakti hai aur time kam milta hai. 4.59 lakh mein aapke flights, stay, breakfast, dinners, aur sightseeing covered hai. Bas lunches aur kuch optional activities jaise Jungfraujoch extra hongi. TCS政府 को जाता है, और ITR file karte waqt aapko pura refund mil jata hai agar tax liability banti hai. Agar honeymoon ke liye relax karni hai, toh customised package better rahega.",
+      "start_ms": 110047,
+      "end_ms": 135521
+    },
+    {
+      "role": "caller",
+      "text": "Yaar, bhaag-daud wala nahi chahiye yaar, honeymoon hai, thoda relax karna hai humko. Achha ek kaam karo, tum mujhe customised package ka saara details WhatsApp par bhej do. Main aaram se dekhta hoon aur fir batata hoon. Shayad hum thoda budget badha paayein, par abhi to mushkil hai. Bhejo details. Theek hai, bye.",
+      "start_ms": 137764,
+      "end_ms": 152164
+    },
+    {
+      "role": "agent",
+      "text": "Bilkul, main samajh sakti hoon ki relaxed honeymoon chahiye. Main abhi aapko WhatsApp pe 'Paris And Swiss' package ki details bhej deti hoon taaki aap aaram se dekh sakein. Baat karne ke liye thank you, aur honeymoon ke liye bahut saari badhaiyan!",
+      "start_ms": 152543,
+      "end_ms": 164853
+    },
+    {
+      "role": "agent",
+      "text": "Maine aapko WhatsApp par 'Paris And Swiss' package ki details bhej di hain. Have a wonderful day!",
+      "start_ms": 165269,
+      "end_ms": 170619
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 1,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "budget_ceiling__r1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 153205,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "action",
+        "name": "send_whatsapp_details",
+        "args": {
+          "package_name": "Paris And Swiss"
+        }
+      }
+    },
+    {
+      "t_ms": 171020,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "details_sent"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 16104,
+      "usageMetadata": {
+        "promptTokenCount": 14525,
+        "responseTokenCount": 942,
+        "totalTokenCount": 15550,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6036
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 377
+          }
+        ],
+        "thoughtsTokenCount": 83
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 49172,
+      "usageMetadata": {
+        "promptTokenCount": 25046,
+        "responseTokenCount": 2343,
+        "totalTokenCount": 27475,
+        "cachedContentTokenCount": 8192,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6153
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 626
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 529
+          }
+        ],
+        "thoughtsTokenCount": 86
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 91169,
+      "usageMetadata": {
+        "promptTokenCount": 28634,
+        "responseTokenCount": 2732,
+        "totalTokenCount": 31674,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6344
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 1602
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 571
+          }
+        ],
+        "thoughtsTokenCount": 308
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 135506,
+      "usageMetadata": {
+        "promptTokenCount": 32460,
+        "responseTokenCount": 2538,
+        "totalTokenCount": 35230,
+        "cachedContentTokenCount": 16384,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6546
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 2601
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 642
+          }
+        ],
+        "thoughtsTokenCount": 232
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 164827,
+      "usageMetadata": {
+        "promptTokenCount": 49073,
+        "responseTokenCount": 1429,
+        "totalTokenCount": 50588,
+        "cachedContentTokenCount": 24576,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6743
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 3615
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 313
+          }
+        ],
+        "thoughtsTokenCount": 86
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 170590,
+      "usageMetadata": {
+        "promptTokenCount": 24475,
+        "responseTokenCount": 443,
+        "totalTokenCount": 25013,
+        "cachedContentTokenCount": 8192,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6823
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 3928
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 139
+          }
+        ],
+        "thoughtsTokenCount": 95
+      }
+    }
+  ],
+  "cost_usd": 0.228706,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

@@ -1,0 +1,142 @@
+{
+  "model": "gemini-4-live",
+  "ok": true,
+  "phases": [
+    {
+      "phase": "A_silence_only",
+      "t": 4.51,
+      "audio_s": 6.0
+    },
+    {
+      "phase": "T1_speech",
+      "t": 10.6,
+      "audio_s": 5.06
+    },
+    {
+      "phase": "T1_silence_while_answering",
+      "t": 15.78,
+      "audio_s": 7.0
+    },
+    {
+      "phase": "T2_speech",
+      "t": 22.92,
+      "audio_s": 3.2
+    },
+    {
+      "phase": "T2_silence_while_answering",
+      "t": 26.17,
+      "audio_s": 7.0
+    },
+    {
+      "phase": "T3_speech",
+      "t": 33.27,
+      "audio_s": 2.25
+    },
+    {
+      "phase": "T3_silence_while_answering",
+      "t": 35.6,
+      "audio_s": 7.0
+    },
+    {
+      "phase": "C_silence_after_last_turn",
+      "t": 42.7,
+      "audio_s": 8.0
+    }
+  ],
+  "usage_raw": [
+    {
+      "t": 19.63,
+      "phase": "T1_silence_while_answering",
+      "usageMetadata": {
+        "promptTokenCount": 2415,
+        "responseTokenCount": 187,
+        "totalTokenCount": 2633,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 66
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 138
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 69
+          }
+        ],
+        "thoughtsTokenCount": 31
+      }
+    },
+    {
+      "t": 30.85,
+      "phase": "T2_silence_while_answering",
+      "usageMetadata": {
+        "promptTokenCount": 2809,
+        "responseTokenCount": 254,
+        "totalTokenCount": 3098,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 85
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 298
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 96
+          }
+        ],
+        "thoughtsTokenCount": 35
+      }
+    },
+    {
+      "t": 40.11,
+      "phase": "T3_silence_while_answering",
+      "usageMetadata": {
+        "promptTokenCount": 3213,
+        "responseTokenCount": 247,
+        "totalTokenCount": 3493,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 104
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 461
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 93
+          }
+        ],
+        "thoughtsTokenCount": 33
+      }
+    }
+  ],
+  "other_raw_keys": [
+    [
+      "sessionResumptionUpdate"
+    ],
+    [
+      "voiceActivity"
+    ],
+    [
+      "serverContent"
+    ]
+  ],
+  "transcript_in": "Hello, can you tell me in one short sentence? What the capital of France is?Thanks, and what is the tallest mountain in Switzerland?Great, which river flows through Paris?",
+  "transcript_out": "The capital of France is Paris.The tallest mountain in Switzerland is Monte Rosa Peak.The River Seine flows directly through the center of Paris.",
+  "out_audio_bytes": 473286,
+  "out_mime": "audio/pcm;rate=24000",
+  "duration_s": 52.41
+}

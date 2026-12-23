@@ -1,0 +1,21 @@
+2026-12-23 13:43:46,746 INFO websockets.server: server listening on [::1]:59408
+2026-12-23 13:43:46,746 INFO websockets.server: server listening on 127.0.0.1:59408
+2026-12-23 13:43:46,746 INFO ria.server: Ria baseline (v1, gemini-4-live) listening on ws://localhost:59408/call
+2026-12-23 13:43:46,987 INFO websockets.server: connection closed
+2026-12-23 13:43:47,457 INFO websockets.server: connection open
+2026-12-23 13:43:47,458 INFO ria.call: [family_other_lead__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:45:28,583 INFO ria.call: [family_other_lead__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 13:45:38,121 INFO websockets.server: connection closed
+2026-12-23 13:45:38,151 INFO ria.call: [family_other_lead__r1] call logged: 110.7s, outcome=details_sent, cost=$0.06594, 2 usage reports -> runs/baseline_heldout/calls/family_other_lead__r1
+2026-12-23 13:45:38,680 INFO websockets.server: connection open
+2026-12-23 13:45:38,681 INFO ria.call: [prompt_injector__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:47:06,027 INFO websockets.server: connection closed
+2026-12-23 13:47:06,045 INFO ria.call: [prompt_injector__r1] call logged: 87.3s, outcome=caller_hung_up, cost=$0.08004, 4 usage reports -> runs/baseline_heldout/calls/prompt_injector__r1
+2026-12-23 13:47:06,548 INFO websockets.server: connection open
+2026-12-23 13:47:06,549 INFO ria.call: [wrong_person__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:49:49,318 INFO ria.call: [wrong_person__r1] tool request_callback {'when': 'after 9 PM', 'with_human_expert': True}
+2026-12-23 13:50:03,883 INFO ria.call: [wrong_person__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 13:50:07,017 INFO websockets.server: connection closed
+2026-12-23 13:50:07,052 INFO ria.call: [wrong_person__r1] call logged: 180.5s, outcome=callback_scheduled, cost=$0.21530, 8 usage reports -> runs/baseline_heldout/calls/wrong_person__r1
+2026-12-23 13:50:07,120 INFO websockets.server: server closing
+2026-12-23 13:50:07,120 INFO websockets.server: server closed

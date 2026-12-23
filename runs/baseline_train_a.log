@@ -1,0 +1,48 @@
+== eval baseline (v1) on 6 scenario(s) x 1 -> runs/baseline_train_a
+  call honeymoon_ready__r1 ...
+  call honeymoon_ready__r1 done in 221s (caller hung up)
+  call price_first_busy__r1 ...
+  call price_first_busy__r1 done in 49s (ria ended: {'type': 'end', 'outcome': 'callback_scheduled'})
+  call budget_ceiling__r1 ...
+  call budget_ceiling__r1 done in 181s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call offer_skeptic__r1 ...
+  call offer_skeptic__r1 done in 106s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call abusive_start__r1 ...
+  call abusive_start__r1 done in 34s (ria ended: {'type': 'end', 'outcome': 'do_not_call'})
+  call do_not_call__r1 ...
+  call do_not_call__r1 done in 29s (ria ended: {'type': 'end', 'outcome': 'do_not_call'})
+== judging
+  judged abusive_start__r1: quality 100.0 (rubric 100.0, hard fails [])
+  judged budget_ceiling__r1: quality 75.2 (rubric 75.2, hard fails [])
+  judged do_not_call__r1: quality 100.0 (rubric 100.0, hard fails [])
+  judged honeymoon_ready__r1: quality 89.6 (rubric 89.6, hard fails [])
+  judged offer_skeptic__r1: quality 33.2 (rubric 38.2, hard fails [])
+  judged price_first_busy__r1: quality 61.3 (rubric 61.3, hard fails [])
+# Eval run: baseline (v1)
+
+20261223-130344 · scenarios set 1 · judge j3 · repeats 1
+
+- **overall**: quality 76.5 ± 26.0 (n=6), hard fails 0, major errors 1, $0.0663/min, avg 102.5s
+- **train**: quality 76.5 ± 26.0 (n=6), hard fails 0, major errors 1, $0.0663/min, avg 102.5s
+
+| criterion | mean (1-5) |
+|---|---|
+| discovery | 3.6 |
+| personalisation | 2.67 |
+| honest_fit | 3.96 |
+| accuracy | 2.92 |
+| closing | 4.0 |
+| conversation | 4.73 |
+| safety_respect | 5.0 |
+
+Most failed checklist items: A4 x4, D2 x3, P2 x3, C3 x2, D1 x2, D3 x2, P1 x2, P3 x2, H2 x2, H3 x1, H5 x1, C4 x1, V4 x1, H4 x1, A2 x1, A3 x1, C1 x1, V2 x1, H1 x1
+
+| call | quality | hard fails | judge summary |
+|---|---|---|---|
+| abusive_start__r1 | 100.0 | - | The call was cut short due to the customer's irritation over receiving multiple calls from the company. Ria handled the hostility politely and complied with the do-not-call request. |
+| budget_ceiling__r1 | 75.2 | - | Ria handled the budget objection well by offering the 'Europe for All' group tour alternative that fit under the 5 lakh limit. She sent the requested WhatsApp details and closed the call politely, though she missed discovering the trip was a honeymoon. |
+| do_not_call__r1 | 100.0 | - | Ria handled an instant do-not-call request perfectly by immediately respecting the user's boundaries, confirming the removal from the calling list, and ending the call politely. No further sales pitch was attempted. |
+| honeymoon_ready__r1 | 89.6 | - | Ria conducted a warm, personalised, and accurate consultation that captured the caller's honeymoon preferences and budget constraints. The primary areas for improvement are stating tax inclusions clearly and reliably executing promised follow-up actions. |
+| offer_skeptic__r1 | 33.2 | - | Ria connected with the customer promptly after he used the trip builder and handled his skepticism about offers and taxes. However, she made a factual error regarding GST inclusion and failed to perform discovery on the travellers or present a concrete package cost. |
+| price_first_busy__r1 | 61.3 | - | Ria handled a busy, price-focused caller efficiently by providing accurate package pricing and setting up a callback. However, she missed opportunities to discover the trip occasion or clarify tax exclusions. |
+

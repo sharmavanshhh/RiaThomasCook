@@ -1,0 +1,48 @@
+[
+ {
+  "model": "gemini-helium",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 7483,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7483
+    }
+   ],
+   "promptTokenCount": 33364,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 33364
+    }
+   ],
+   "thoughtsTokenCount": 15843,
+   "totalTokenCount": 56690,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-helium",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 6436,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6436
+    }
+   ],
+   "promptTokenCount": 33472,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 33472
+    }
+   ],
+   "thoughtsTokenCount": 10941,
+   "totalTokenCount": 50849,
+   "serviceTier": "standard"
+  }
+ }
+]

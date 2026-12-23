@@ -1,0 +1,460 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 88.8,
+  "quality": 88.8,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 30.7,
+    "quote": "For both of you, the land package would come to roughly 4 lakh 27,000 rupees, which includes 5% GST; TCS would be extra but can be claimed back when you file your ITR.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference state for Paris And Swiss land only for 2 adults is ~4,27,000 including GST."
+   },
+   {
+    "turn_s": 85.1,
+    "quote": "Agar hum Air France nonstop aur Etihad ki return flights add karte hain, toh total padega lagbhag 6 lakh 10,000 rupees. Ismein 5% GST already included hai, aur 2% TCS extra lagega jo aap ITR filing ke waqt claim kar sakte hain.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference state for Paris And Swiss with flights (Air France out, Etihad back) is ~6,10,000."
+   },
+   {
+    "turn_s": 135.7,
+    "quote": "HDFC card par aapko 15,000 tak ka instant discount mil sakta hai, jo checkout par پتہ چلےga.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference states HDFC credit card can give an exact instant discount up to Rs 15,000 on Europe holidays at checkout."
+   },
+   {
+    "turn_s": 135.7,
+    "quote": "Abhi book karne ke liye, aapko flight ka pura paisa aur land package ka 10% deposit dena hoga, aur baki ka payment travel se kuch samay pehle.",
+    "topic": "payment",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Matches customized package payment terms including flights."
+   },
+   {
+    "turn_s": 164.3,
+    "quote": "Aaj aapko flight ka pura paisa aur land package ka 10% yani lagbhag 2,24,000 rupees dene hain, aur total trip cost padega 6,10,000 rupees.",
+    "topic": "payment",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Deposit amount of ~2,24,000 matches reference facts for Paris And Swiss with flights."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "I was just looking at the itinerary you built on our website for May",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "For a romantic trip, I'd suggest our 'Paris And Swiss' customised package, where we can ensure a gorgeous room and a much smoother flight.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "yes",
+    "evidence": "Planning a honeymoon in Paris and Switzerland sounds absolutely magical.",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Agar hum Air France nonstop aur Etihad ki return flights add karte hain, toh total padega lagbhag 6 lakh 10,000 rupees.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "the land package would come to roughly 4 lakh 27,000 rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Rohan, is customised package mein flights included nahi hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "I noticed a couple of things we should definitely tweak for a honeymoon—like the auto-selected twin beds and a really long layover.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "land package would come to roughly 4 lakh 27,000 rupees... total padega lagbhag 6 lakh 10,000 rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "HDFC card par aapko 15,000 tak ka instant discount mil sakta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "5% GST already included hai, aur 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Ismein 5% GST already included hai, aur 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "total padega lagbhag 6 lakh 10,000 rupees",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Kya main aapke liye payment link bhejूं?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine details WhatsApp par bhej di hain",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aaj aapko flight ka poora paisa aur land package ka 10% yaani lagbhag 2,24,000 rupees dene hain",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon / karungi grammar used correctly where applicable",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Ismein 5% GST already included hai, aur 2% TCS extra lagega jo aap ITR filing ke waqt claim kar sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria should have sent the actual payment link action tool call when the customer agreed at the end instead of just talking about it.",
+   "Ria could have proactively addressed the meal preference (vegetarian food) for the Swiss/Paris itinerary rather than just promising to note it for Priya."
+  ],
+  "best_moment": "Ria immediately caught the bad builder defaults (twin beds and long layover) and smoothly recommended the Paris and Swiss customized package tailored for a honeymoon.",
+  "worst_moment": "Ria forgot to trigger the payment link action tool at the very end of the call after the customer explicitly agreed to receive and pay it.",
+  "summary": "Ria delivered a friendly, highly accurate consultation that identified flaws in the auto-generated itinerary and guided the customer smoothly toward booking. The single most important fix is ensuring the payment link action tool is actually executed when the customer agrees to proceed.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   1,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 15.6s, max 38.9s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.12s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 203.46,
+  "agent_turns": 7,
+  "caller_turns": 5,
+  "agent_talk_s": 137.2,
+  "caller_talk_s": 50.3,
+  "agent_talk_share": 0.73,
+  "interruptions": 0,
+  "cost_usd": 0.189037,
+  "cost_per_min_usd": 0.0557,
+  "usage_reports": 7
+ }
+}

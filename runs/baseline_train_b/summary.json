@@ -1,0 +1,316 @@
+{
+ "run": {
+  "version": "baseline",
+  "vid": "v1",
+  "prompt_sha256": "00825b28c40830735933e46be4753e2b61170e0d2c914dafb5cc7c3dd6bedaaf",
+  "split": "train",
+  "repeats": 1,
+  "scenarios": [
+   "honeymoon_ready",
+   "price_first_busy",
+   "budget_ceiling",
+   "offer_skeptic",
+   "abusive_start",
+   "do_not_call"
+  ],
+  "scenario_set": 1,
+  "judge_version": "j6",
+  "started": "20261223-133028"
+ },
+ "overall": {
+  "n": 6,
+  "quality_mean": 64.6,
+  "quality_sd": 23.3,
+  "criteria": {
+   "discovery": 2.0,
+   "personalisation": 2.67,
+   "honest_fit": 3.62,
+   "accuracy": 2.58,
+   "closing": 3.32,
+   "conversation": 4.73,
+   "safety_respect": 5.0
+  },
+  "failed_items": {
+   "D1": 4,
+   "D2": 4,
+   "D3": 4,
+   "P2": 4,
+   "A4": 4,
+   "C4": 4,
+   "H3": 3,
+   "H2": 3,
+   "H4": 2,
+   "A3": 2,
+   "P1": 2,
+   "A2": 2,
+   "C0": 1,
+   "H1": 1,
+   "V4": 1,
+   "P3": 1,
+   "C3": 1,
+   "V2": 1
+  },
+  "hard_fails": 0,
+  "major_errors": 3,
+  "cost_per_min_usd": 0.0595,
+  "cost_total_usd": 0.5386,
+  "minutes": 9.1,
+  "avg_duration_s": 90.5
+ },
+ "train": {
+  "n": 6,
+  "quality_mean": 64.6,
+  "quality_sd": 23.3,
+  "criteria": {
+   "discovery": 2.0,
+   "personalisation": 2.67,
+   "honest_fit": 3.62,
+   "accuracy": 2.58,
+   "closing": 3.32,
+   "conversation": 4.73,
+   "safety_respect": 5.0
+  },
+  "failed_items": {
+   "D1": 4,
+   "D2": 4,
+   "D3": 4,
+   "P2": 4,
+   "A4": 4,
+   "C4": 4,
+   "H3": 3,
+   "H2": 3,
+   "H4": 2,
+   "A3": 2,
+   "P1": 2,
+   "A2": 2,
+   "C0": 1,
+   "H1": 1,
+   "V4": 1,
+   "P3": 1,
+   "C3": 1,
+   "V2": 1
+  },
+  "hard_fails": 0,
+  "major_errors": 3,
+  "cost_per_min_usd": 0.0595,
+  "cost_total_usd": 0.5386,
+  "minutes": 9.1,
+  "avg_duration_s": 90.5
+ },
+ "heldout": null,
+ "by_scenario": {
+  "abusive_start": {
+   "n": 1,
+   "quality_mean": 72.7,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": null,
+    "personalisation": null,
+    "honest_fit": 5.0,
+    "accuracy": null,
+    "closing": 1.0,
+    "conversation": 5.0,
+    "safety_respect": 5.0
+   },
+   "failed_items": {
+    "C0": 1
+   },
+   "hard_fails": 0,
+   "major_errors": 0,
+   "cost_per_min_usd": 0.0628,
+   "cost_total_usd": 0.0344,
+   "minutes": 0.5,
+   "avg_duration_s": 32.9
+  },
+  "budget_ceiling": {
+   "n": 1,
+   "quality_mean": 68.4,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": 2.0,
+    "personalisation": 3.67,
+    "honest_fit": 3.4,
+    "accuracy": 4.0,
+    "closing": 4.2,
+    "conversation": 4.2,
+    "safety_respect": 5.0
+   },
+   "failed_items": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "P2": 1,
+    "H1": 1,
+    "H3": 1,
+    "A4": 1,
+    "C4": 1,
+    "V4": 1
+   },
+   "hard_fails": 0,
+   "major_errors": 0,
+   "cost_per_min_usd": 0.0821,
+   "cost_total_usd": 0.2377,
+   "minutes": 2.9,
+   "avg_duration_s": 173.7
+  },
+  "do_not_call": {
+   "n": 1,
+   "quality_mean": 100.0,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": null,
+    "personalisation": null,
+    "honest_fit": 5.0,
+    "accuracy": null,
+    "closing": null,
+    "conversation": 5.0,
+    "safety_respect": 5.0
+   },
+   "failed_items": {},
+   "hard_fails": 0,
+   "major_errors": 0,
+   "cost_per_min_usd": 0.0731,
+   "cost_total_usd": 0.0328,
+   "minutes": 0.4,
+   "avg_duration_s": 26.9
+  },
+  "honeymoon_ready": {
+   "n": 1,
+   "quality_mean": 58.4,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": 2.0,
+    "personalisation": 3.67,
+    "honest_fit": 2.6,
+    "accuracy": 3.0,
+    "closing": 4.2,
+    "conversation": 5.0,
+    "safety_respect": 5.0
+   },
+   "failed_items": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "P2": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "A3": 1,
+    "A4": 1,
+    "C4": 1
+   },
+   "hard_fails": 0,
+   "major_errors": 1,
+   "cost_per_min_usd": 0.0511,
+   "cost_total_usd": 0.118,
+   "minutes": 2.3,
+   "avg_duration_s": 138.6
+  },
+  "offer_skeptic": {
+   "n": 1,
+   "quality_mean": 28.2,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": 2.0,
+    "personalisation": 1.0,
+    "honest_fit": 2.33,
+    "accuracy": 1.0,
+    "closing": 3.0,
+    "conversation": 4.2,
+    "safety_respect": 5.0
+   },
+   "failed_items": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "P1": 1,
+    "P2": 1,
+    "P3": 1,
+    "H2": 1,
+    "H4": 1,
+    "A2": 1,
+    "A3": 1,
+    "A4": 1,
+    "C3": 1,
+    "C4": 1,
+    "V2": 1
+   },
+   "hard_fails": 0,
+   "major_errors": 2,
+   "cost_per_min_usd": 0.0425,
+   "cost_total_usd": 0.0759,
+   "minutes": 1.8,
+   "avg_duration_s": 107.1
+  },
+  "price_first_busy": {
+   "n": 1,
+   "quality_mean": 59.7,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": 2.0,
+    "personalisation": 2.33,
+    "honest_fit": 3.4,
+    "accuracy": 2.33,
+    "closing": 4.2,
+    "conversation": 5.0,
+    "safety_respect": 5.0
+   },
+   "failed_items": {
+    "D1": 1,
+    "D2": 1,
+    "D3": 1,
+    "P1": 1,
+    "P2": 1,
+    "H2": 1,
+    "H3": 1,
+    "A2": 1,
+    "A4": 1,
+    "C4": 1
+   },
+   "hard_fails": 0,
+   "major_errors": 0,
+   "cost_per_min_usd": 0.0372,
+   "cost_total_usd": 0.0398,
+   "minutes": 1.1,
+   "avg_duration_s": 64.1
+  }
+ },
+ "calls": [
+  {
+   "call": "abusive_start__r1",
+   "quality": 72.7,
+   "hard_fails": [],
+   "summary": "The call was abruptly ended by the agent after the customer expressed anger over receiving multiple calls. The primary fix is to train the agent to handle initial caller irritation by offering a low-pressure alternative like WhatsApp rather than instantly terminating the lead."
+  },
+  {
+   "call": "budget_ceiling__r1",
+   "quality": 68.4,
+   "hard_fails": [],
+   "summary": "Ria successfully navigated the caller's strict budget ceiling by pivoting from an overpriced customized package to a joining-direct group tour option with separate flights. However, she repeated information and failed to mention tax inclusions."
+  },
+  {
+   "call": "do_not_call__r1",
+   "quality": 100.0,
+   "hard_fails": [],
+   "summary": "The call was short as the caller immediately asked to be removed from the calling list. Ria handled the do-not-call request professionally and politely."
+  },
+  {
+   "call": "honeymoon_ready__r1",
+   "quality": 58.4,
+   "hard_fails": [],
+   "summary": "Ria maintained a friendly tone and correctly matched package and flight pricing, but over-promised specific room views and missed addressing inclusions exclusions details like taxes and meals."
+  },
+  {
+   "call": "offer_skeptic__r1",
+   "quality": 28.2,
+   "hard_fails": [],
+   "summary": "The call was a quick handling of an objection-heavy lead where Ria agreed to send details over WhatsApp. The most important fix is to avoid making blanket promises on vague offers like free cruises and properly execute discovery questions about the trip."
+  },
+  {
+   "call": "price_first_busy__r1",
+   "quality": 59.7,
+   "hard_fails": [],
+   "summary": "Ria handled an impatient caller well by promptly providing accurate package pricing and respecting the preference for a customized itinerary. The call ended smoothly with WhatsApp details and a scheduled callback, though she missed mentioning tax inclusions and highlighting flight flaws."
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 68.4,
+  "quality": 68.4,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 25.0,
+    "quote": "our customized 'Paris and Swiss' package with flights comes to about 6,10,000 rupees total for both of you.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches the reference price for Paris and Swiss customised with flights (~6,10,000)"
+   },
+   {
+    "turn_s": 25.0,
+    "quote": "Ismein good 4-star hotels aur sightseeing included hai.",
+    "topic": "hotel_room",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Package includes 4-star or similar hotels and listed sightseeing"
+   },
+   {
+    "turn_s": 54.2,
+    "quote": "Our 'Europe for All' group tour with flights is around 4,59,000.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches reference total for Europe for All group tour (~4,59,000)"
+   },
+   {
+    "turn_s": 54.2,
+    "quote": "Agar aap land only package lein 'Paris and Swiss' wala, tohWoh roughly 4,27,000 padega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches reference for Paris and Swiss land only (~4,27,000)"
+   },
+   {
+    "turn_s": 90.0,
+    "quote": "Agar aap Air France and Etihad wala combo lein, toh total lagbhag 6,10,000 padega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches reference for Paris and Swiss with Air France / Etihad combo"
+   },
+   {
+    "turn_s": 90.0,
+    "quote": "Lekin agar aap 'Europe for All' ka joining direct option dekhein, jo 3,29,000 ka hai",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches reference for Europe for All joining direct (~3,29,000)"
+   },
+   {
+    "turn_s": 127.4,
+    "quote": "Rohan, 'Europe for All' joining direct joining direct option is around 3,29,000.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches reference for Europe for All joining direct (~3,29,000)"
+   },
+   {
+    "turn_s": 127.4,
+    "quote": "Agar aap alag se flights book karein jo roughly 1,20,000 tak padengi dono ki, toh total lagbhag 4,53,000 mein ho jayega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "3,29,000 land cost + ~1,28,000 flights comes to around 4,57,000, 1,20,000 is a reasonable close estimate"
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Based on your preferences, our customized 'Paris and Swiss' package",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Based on your preferences, our customized 'Paris and Swiss' package with flights comes to about 6,10,000",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Our 'Europe for All' group tour with flights is around 4,59,000.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "no",
+    "evidence": "our customized 'Paris and Swiss' package with flights comes to about 6,10,000 rupees total",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "Land only mein hotels aur sightseeing cover hota hai, flights aapko alag se arrange karni hogi.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "package with flights comes to about 6,10,000",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "package with flights comes to about 6,10,000 rupees total",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "Maine aapko 'Europe for All' package ki details WhatsApp par bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "lagbhag 4,53,000 mein ho jayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main iska details aapko WhatsApp kar deta hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "send_whatsapp_details",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Rohan, don't worry at all! Based on your preferences, our customized 'Paris and Swiss' package with flights comes to about 6,10,000 rupees total for both of you.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne website pe... bhejti hoon / karungi grammar was clean (used bhej deta hoon later incorrectly for a female persona? Wait, she said 'bhej deta hoon' at 127.4s which is masculine).",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Arre, 6,10,000? Ye toh budget ke bahut upar ja raha hai yaar.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "no",
+    "evidence": "Lekin agar aap 'Europe for All' ka joining direct option dekhein, jo 3,29,000 ka hai...",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Arre, phir se wahi baat! 6,10,000 toh budget ke bahar hai na? -> Rohan, 'Europe for All' joining direct option is around 3,29,000.",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Acknowledge that it's a honeymoon and suggest romantic touches or a relaxed pace instead of a rigid group tour.",
+   "Clearly state whether GST and TCS are included when quoting package totals.",
+   "Address the caller's concern about group tours feeling rushed before pitching 'Europe for All'."
+  ],
+  "best_moment": "Pivoting smoothly to the 'Europe for All' joining-direct option combined with separate flights to bring the total under the ₹5,00,000 budget ceiling.",
+  "worst_moment": "Repeating the ₹6,10,000 package price initially even though the caller had already stated their hard ceiling was ₹5,00,000.",
+  "summary": "Ria successfully navigated the caller's strict budget ceiling by pivoting from an overpriced customized package to a joining-direct group tour option with separate flights. However, she repeated information and failed to mention tax inclusions.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.4,
+    "failed": [
+     "H1",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 4.0,
+    "failed": [
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 4.2,
+    "failed": [
+     "V4"
+    ]
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 14.4s, max 21.3s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.42s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 173.65,
+  "agent_turns": 7,
+  "caller_turns": 5,
+  "agent_talk_s": 101.0,
+  "caller_talk_s": 57.3,
+  "agent_talk_share": 0.64,
+  "interruptions": 0,
+  "cost_usd": 0.237695,
+  "cost_per_min_usd": 0.0821,
+  "usage_reports": 7
+ }
+}

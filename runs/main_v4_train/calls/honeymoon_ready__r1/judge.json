@@ -1,0 +1,463 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 86.2,
+  "quality": 86.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 35.9,
+    "quote": "Main aapko suggest karungi hamara Group Package, 'Swiss French Delight', jo 5 lakh 48 thousand ka hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Swiss French Delight group tour total for 2 adults is Rs 5,48,000."
+   },
+   {
+    "turn_s": 35.9,
+    "quote": "isme aapki flights, visa, aur meals sab included hain.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Group package includes flights, visa, and meals."
+   },
+   {
+    "turn_s": 85.6,
+    "quote": "Isme Eiffel Tower ka 3rd floor, Disneyland, aur Mt. Titlis sab covered hai",
+    "topic": "activities",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Swiss French Delight includes Eiffel Tower 3rd level, Disneyland, and Mt. Titlis."
+   },
+   {
+    "turn_s": 85.6,
+    "quote": "Total cost 5 lakh 48 thousand hai, jisme 5% GST included hai, aur 2% TCS extra lagega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Total matches Rs 5,48,000 with 5% GST included and 2% TCS extra."
+   },
+   {
+    "turn_s": 123.0,
+    "quote": "Group booking ke liye aapko abhi Rs 2 lakh 6 thousand dene honge. Baaki payment ka 50% 60 days pehle aur poora amount 30 days pehle dena hoga.",
+    "topic": "payment",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Group tour deposit is Rs 2,06,000 for 2 adults (Rs 1L + Rs 3k insurance per person), 50% sixty days prior, 100% thirty days prior."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Aapke is special holiday ke liye, sabse pehle ye bataiye ki aapke sath aur kaun travel kar raha hai aur kya koi special occasion hai?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "Waise, aapke liye zyada kya important hai—ekdam relax pace par ghoomna ya zyada places cover karna?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Honeymoon ke liye Paris aur Switzerland best hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Group tour mein thoda pace fixed hota hai, par 'Swiss French Delight' mein aapko return flights, Schengen visa, aur meals milte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Ye thoda aapke budget se upar hai, par isme aapki flights, visa, aur meals sab included hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "aur 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "Aapne jo trip builder use kiya, usme kuch kamiya hain—jaise Paris mein aapko twin beds mil rahe hain aur Kuwait Airways ka lamba layover hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Total cost 5 lakh 48 thousand hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "TCS extra lagega jo aapko return filing mein claim karne milega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "jisme 5% GST included hai, aur 2% TCS extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Total cost 5 lakh 48 thousand hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Toh phir ek kaam karo, mujhe payment link bhej do",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "no",
+    "evidence": "[overridden by code: no payment link / WhatsApp / callback action was sent]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aapke booking details aur payment link aapko WhatsApp par mil jayenge. Saath hi, visa process ke liye team aapse contact karegi.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Main Ria call kar rahi hoon... suggest karungi... bhej rahi hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria could have checked whether the caller had an HDFC credit card to apply the Rs 15,000 instant discount.",
+   "Ria could have asked about dietary preferences (like Priya being vegetarian) since she recommended a group tour with Indian meal inclusions."
+  ],
+  "best_moment": "Ria proactively pointed out the flaws in the builder-generated itinerary (twin beds and Kuwait Airways long layover) before pivoting smoothly to a better-suited alternative.",
+  "worst_moment": "Ria did not check if the caller's budget strictly included flights or land-only before pitching a package that was slightly above the initial Rs 5 lakh target.",
+  "summary": "The call was exceptionally well-structured, with Ria building great rapport, identifying customer flaws in the auto-generated trip, and successfully closing the sale with clear payment terms. The single most important fix would be checking for applicable credit card discounts like HDFC before finalizing the booking amount.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D3",
+     "D4"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C3"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 17.3s, max 32.6s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.35s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 206.17,
+  "agent_turns": 7,
+  "caller_turns": 6,
+  "agent_talk_s": 130.0,
+  "caller_talk_s": 57.9,
+  "agent_talk_share": 0.69,
+  "interruptions": 0,
+  "cost_usd": 0.278726,
+  "cost_per_min_usd": 0.0811,
+  "usage_reports": 7
+ }
+}

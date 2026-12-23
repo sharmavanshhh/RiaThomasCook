@@ -1,0 +1,12 @@
+2026-12-23 12:51:04,229 INFO websockets.server: server listening on [::1]:58980
+2026-12-23 12:51:04,230 INFO websockets.server: server listening on 127.0.0.1:58980
+2026-12-23 12:51:04,230 INFO ria.server: Ria baseline (v1, gemini-4-live) listening on ws://localhost:58980/call
+2026-12-23 12:51:04,455 INFO websockets.server: connection closed
+2026-12-23 12:51:04,854 INFO websockets.server: connection open
+2026-12-23 12:51:04,855 INFO ria.call: [do_not_call__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 12:51:28,835 INFO ria.call: [do_not_call__r1] tool mark_do_not_call {'reason': 'Customer requested not to be called again and stated they are not interested after checking price.'}
+2026-12-23 12:51:28,841 INFO ria.call: [do_not_call__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 12:51:37,241 INFO websockets.server: connection closed
+2026-12-23 12:51:37,251 INFO ria.call: [do_not_call__r1] call logged: 32.4s, outcome=do_not_call, cost=$0.03467, 2 usage reports -> runs/dev_smoke_dnc/calls/do_not_call__r1
+2026-12-23 12:51:37,340 INFO websockets.server: server closing
+2026-12-23 12:51:37,340 INFO websockets.server: server closed

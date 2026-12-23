@@ -1,0 +1,18 @@
+{
+ "version": "v4",
+ "vid": "v4",
+ "prompt_sha256": "0aa8cc1ffba376ce604f16076d2d6273ebad4d7ffeacbe85fe027698049b147d",
+ "split": "train",
+ "repeats": 1,
+ "scenarios": [
+  "honeymoon_ready",
+  "price_first_busy",
+  "budget_ceiling",
+  "offer_skeptic",
+  "abusive_start",
+  "do_not_call"
+ ],
+ "scenario_set": 1,
+ "judge_version": "j6",
+ "started": "20261223-150610"
+}

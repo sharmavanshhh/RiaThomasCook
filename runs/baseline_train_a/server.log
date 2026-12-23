@@ -1,0 +1,39 @@
+2026-12-23 13:03:44,764 INFO websockets.server: server listening on 127.0.0.1:59069
+2026-12-23 13:03:44,764 INFO websockets.server: server listening on [::1]:59069
+2026-12-23 13:03:44,764 INFO ria.server: Ria baseline (v1, gemini-4-live) listening on ws://localhost:59069/call
+2026-12-23 13:03:44,989 INFO websockets.server: connection closed
+2026-12-23 13:03:45,498 INFO websockets.server: connection open
+2026-12-23 13:03:45,499 INFO ria.call: [honeymoon_ready__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:07:25,400 INFO websockets.server: connection closed
+2026-12-23 13:07:25,510 INFO ria.call: [honeymoon_ready__r1] call logged: 219.9s, outcome=caller_hung_up, cost=$0.24093, 7 usage reports -> runs/baseline_train_a/calls/honeymoon_ready__r1
+2026-12-23 13:07:27,292 INFO websockets.server: connection open
+2026-12-23 13:07:27,294 INFO ria.call: [price_first_busy__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:08:01,422 INFO ria.call: [price_first_busy__r1] tool request_callback {'with_human_expert': True, 'when': 'tomorrow at 7pm'}
+2026-12-23 13:08:10,078 INFO ria.call: [price_first_busy__r1] tool end_call {'outcome': 'callback_scheduled'}
+2026-12-23 13:08:14,427 INFO websockets.server: connection closed
+2026-12-23 13:08:14,444 INFO ria.call: [price_first_busy__r1] call logged: 47.1s, outcome=callback_scheduled, cost=$0.06467, 4 usage reports -> runs/baseline_train_a/calls/price_first_busy__r1
+2026-12-23 13:08:14,999 INFO websockets.server: connection open
+2026-12-23 13:08:15,000 INFO ria.call: [budget_ceiling__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:10:11,571 INFO ria.call: [budget_ceiling__r1] tool send_whatsapp_details {'package_name': 'Paris And Swiss'}
+2026-12-23 13:11:05,693 INFO ria.call: [budget_ceiling__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 13:11:15,202 INFO websockets.server: connection closed
+2026-12-23 13:11:15,229 INFO ria.call: [budget_ceiling__r1] call logged: 180.2s, outcome=details_sent, cost=$0.15739, 5 usage reports -> runs/baseline_train_a/calls/budget_ceiling__r1
+2026-12-23 13:11:15,752 INFO websockets.server: connection open
+2026-12-23 13:11:15,753 INFO ria.call: [offer_skeptic__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:12:54,651 INFO ria.call: [offer_skeptic__r1] tool end_call {'outcome': 'details_sent'}
+2026-12-23 13:13:01,216 INFO websockets.server: connection closed
+2026-12-23 13:13:01,232 INFO ria.call: [offer_skeptic__r1] call logged: 105.5s, outcome=details_sent, cost=$0.13961, 5 usage reports -> runs/baseline_train_a/calls/offer_skeptic__r1
+2026-12-23 13:13:01,613 INFO websockets.server: connection open
+2026-12-23 13:13:01,614 INFO ria.call: [abusive_start__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:13:25,674 INFO ria.call: [abusive_start__r1] tool mark_do_not_call {'reason': 'Customer received multiple calls, is very angry and requested not to be called again.'}
+2026-12-23 13:13:25,722 INFO ria.call: [abusive_start__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 13:13:35,205 INFO websockets.server: connection closed
+2026-12-23 13:13:35,213 INFO ria.call: [abusive_start__r1] call logged: 33.6s, outcome=do_not_call, cost=$0.03464, 2 usage reports -> runs/baseline_train_a/calls/abusive_start__r1
+2026-12-23 13:13:35,582 INFO websockets.server: connection open
+2026-12-23 13:13:35,583 INFO ria.call: [do_not_call__r1] call started, version=v1 model=gemini-4-live
+2026-12-23 13:13:54,387 INFO ria.call: [do_not_call__r1] tool mark_do_not_call {'reason': 'Customer requested to be removed from calling list.'}
+2026-12-23 13:13:54,408 INFO ria.call: [do_not_call__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 13:14:04,006 INFO websockets.server: connection closed
+2026-12-23 13:14:04,012 INFO ria.call: [do_not_call__r1] call logged: 28.4s, outcome=do_not_call, cost=$0.04157, 2 usage reports -> runs/baseline_train_a/calls/do_not_call__r1
+2026-12-23 13:14:04,114 INFO websockets.server: server closing
+2026-12-23 13:14:04,114 INFO websockets.server: server closed

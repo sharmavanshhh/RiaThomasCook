@@ -1,0 +1,139 @@
+{
+ "call_id": "family_other_lead__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "callback_scheduled"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 152.1,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1310,
+    "responseTokenCount": 310,
+    "totalTokenCount": 1620,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 666
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 597
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 310
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2123,
+    "responseTokenCount": 404,
+    "totalTokenCount": 2527,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 778
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1222
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 404
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3331,
+    "responseTokenCount": 506,
+    "totalTokenCount": 3837,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 952
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2164
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 506
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4669,
+    "responseTokenCount": 339,
+    "totalTokenCount": 5008,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1154
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3182
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 339
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 142.41,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 142.44,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "with_human_expert": true,
+    "when": "tomorrow evening"
+   }
+  },
+  {
+   "t": 151.98,
+   "type": "end",
+   "outcome": "callback_scheduled"
+  }
+ ],
+ "errors": [],
+ "scenario": "family_other_lead",
+ "split": "heldout"
+}

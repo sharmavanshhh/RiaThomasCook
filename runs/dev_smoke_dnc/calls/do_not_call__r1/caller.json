@@ -1,0 +1,55 @@
+{
+ "call_id": "do_not_call__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "do_not_call"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 32.9,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1085,
+    "responseTokenCount": 182,
+    "totalTokenCount": 1267,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 446
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 592
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 182
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 24.38,
+   "type": "action",
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer requested not to be called again and stated they are not interested after checking price."
+   }
+  },
+  {
+   "t": 32.71,
+   "type": "end",
+   "outcome": "do_not_call"
+  }
+ ],
+ "errors": [],
+ "scenario": "do_not_call",
+ "split": "train"
+}

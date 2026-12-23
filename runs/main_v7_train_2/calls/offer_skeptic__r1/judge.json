@@ -1,0 +1,478 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 83.6,
+  "quality": 83.6,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 53.5,
+    "quote": "HDFC card pe bilkul discount milega - checkout pe up to ₹15,000 tak off mil sakta hai, aur code HDFCOFF26 use karne pe 12,000 tak.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference confirms HDFC instant discount up to ₹15,000 and HDFCOFF26 up to ₹12,000."
+   },
+   {
+    "turn_s": 94.2,
+    "quote": "GST 5% package mein included hai, par TCS 2% extra lagega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states GST is included in package totals, and TCS of 2% is charged on top."
+   },
+   {
+    "turn_s": 94.2,
+    "quote": "Aapke ₹5 lakh ke budget mein 'Europe for All' group tour fit baithta hai – flights aur visa sab mila kar lagbhag ₹4,59,000 total padega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states Europe for All group tour total for 2 is ₹4,59,000 with flights and visa."
+   },
+   {
+    "turn_s": 129.1,
+    "quote": "Cancellation charges group tour mein 46 days pehle 50% hote hain",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference confirms normal cancellation for 46 days and above is 50%."
+   },
+   {
+    "turn_s": 143.6,
+    "quote": "TCS ke paise government ke paas jaate hain jo aapko ITR file karte waqt wapas mil jayenge.",
+    "topic": "other",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference notes TCS is collected and customer gets it back when filing income tax return."
+   },
+   {
+    "turn_s": 143.6,
+    "quote": "Cancellation ka rule yeh hai ki agar aap 46 days pehle cancel karte hain, toh 50% charge lagega.",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference confirms normal cancellation for 46 days and above is 50%."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Sabse pehle yeh bataiye, aapke sath aur kaun travel kar raha hai aur koi special occasion hai kya trip ka?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "yeh bataiye ki aapko aaram se ghumna pasand hai ya fir kam time mein zyada places cover karni hain?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "yes",
+    "evidence": "Chaliye, ab budget pe baat karte hain – kya aapne koi range sochi hai, aur isme flights included rakhni hain?",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Aapka Paris aur Swiss ka plan bohot achha hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Aapke ₹5 lakh ke budget mein 'Europe for All' group tour fit baithta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Europe for All group tour fit baithta hai – flights aur visa sab mila kar lagbhag ₹4,59,000 total padega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Cancellation charges group tour mein 46 days pehle 50% hote hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "GST 5% package mein included hai, par TCS 2% extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Europe for All group tour fit baithta hai – flights aur visa sab mila kar lagbhag ₹4,59,000 total padega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "main aapko expert se baat karwa deti hoon. Kal sham ko aapko expert ka call aa jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "main aapke liye expert ki callback schedule karwa di hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Kal sham ko aapko expert ka call aa jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main Ria baat kar rahi hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Did not check whether the caller wanted a customized tour like they originally built or a group tour, before instantly pivoting to a group tour package.",
+   "Did not mention flight details or itinerary specifics for the recommended 'Europe for All' group tour."
+  ],
+  "best_moment": "Ria smoothly handled the caller's tough questions regarding HDFC credit card discounts and GST/TCS inclusions with accurate figures.",
+  "worst_moment": "Ria completely abandoned the customized Paris and Interlaken trip the user built and abruptly switched them to a rigid group tour without discussing the tradeoffs.",
+  "summary": "Ria maintained a friendly tone, accurately quoted prices and tax structures, and successfully addressed discount queries. However, she failed to check budget firmness initially and abruptly pivoted the customer from their customized itinerary to a group tour.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   2
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 4.0,
+    "failed": [
+     "D4"
+    ]
+   },
+   "personalisation": {
+    "score": 2.33,
+    "failed": [
+     "P2",
+     "P3"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.4,
+    "failed": [
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 15.0s, max 23.5s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.37s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 184.76,
+  "agent_turns": 8,
+  "caller_turns": 5,
+  "agent_talk_s": 122.0,
+  "caller_talk_s": 46.9,
+  "agent_talk_share": 0.72,
+  "interruptions": 0,
+  "cost_usd": 0.207394,
+  "cost_per_min_usd": 0.0674,
+  "usage_reports": 8
+ }
+}

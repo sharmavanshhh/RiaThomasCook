@@ -1,0 +1,522 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 76.9,
+  "quality": 66.9,
+  "hard_fails": [],
+  "major_errors": 2
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 23.6,
+    "quote": "Discount ki baat karein toh, strike-through discounts pehle se applied hain, aur HDFC card pe aapko 15,000 tak ka instant discount mil sakta hai.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference notes HDFC credit card can give up to 15,000 instant discount."
+   },
+   {
+    "turn_s": 55.6,
+    "quote": "Group bookings mein GST included hota hai",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST and TCS are charged on top of tour cost at payment, not included in the tour cost."
+   },
+   {
+    "turn_s": 55.6,
+    "quote": "par TCS 2% extra lagega jo aapko ITR filing mein claim karne milta hai.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference confirms TCS of 2% is charged on top and customer gets it back when filing income tax return."
+   },
+   {
+    "turn_s": 85.2,
+    "quote": "Customised bookings mein, 21 days se pehle cancel karne par sirf 10% land deposit forge hota hai, par uske baad poora amount lag sakta hai.",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Matches customized package cancellation terms."
+   },
+   {
+    "turn_s": 85.2,
+    "quote": "Aise mein, main aapko Customised land-only option suggest karungi, jo lagbhag 4 lakh 27 thousand mein padega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Paris And Swiss customised 6 nights land only total for 2 adults is ~4,27,000."
+   },
+   {
+    "turn_s": 121.0,
+    "quote": "hamari 'Paris And Swiss' package flights mila kar lagbhag 6 lakh 10 thousand ki padegi",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Paris And Swiss with flights for 2 is ~6,10,000."
+   },
+   {
+    "turn_s": 121.0,
+    "quote": "Iske badle, main aapko 'Europe for All' group tour suggest karungi jo 4 lakh 59 thousand mein flights aur visa dono include karta hai",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Europe for All group tour 7 nights total for 2 adults is ~4,59,000 including flights and visa."
+   },
+   {
+    "turn_s": 121.0,
+    "quote": "Isme GST 5% included hai",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST is charged on top at payment."
+   },
+   {
+    "turn_s": 121.0,
+    "quote": "aur TCS 2% extra lagega.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference confirms TCS is 2% extra."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "kya aapke liye hotel aur bed comfort zaroori hai, ya phir sightseeing aur relaxed pace matter karta hai?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "yes",
+    "evidence": "Kya ye budget final hai, ya flights include karni hain?",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Aapka itinerary plan dekh rahi hoon, aur usme kuch badlaav zaroori hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Aapka 5 lakh ka budget hai, par flights aur visa mila kar total cost upar ja sakti hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Aise mein, main aapko Customised land-only option suggest karungi... / main aapko 'Europe for All' group tour suggest karungi",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "jo aapke budget se 1 lakh 10 thousand zyada hai. Iske badle, main aapko 'Europe for All' group tour suggest karungi jo 4 lakh 59 thousand mein flights aur visa dono include karta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "par TCS 2% extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "Main koi anjaan vada nahi karungi",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "lagbhag 4 lakh 27 thousand / 6 lakh 10 thousand / 4 lakh 59 thousand",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "HDFC card pe aapko 15,000 tak ka instant discount mil sakta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "[from claims] Group bookings mein GST included hota hai; Isme GST 5% included hai",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "4 lakh 59 thousand mein flights aur visa dono include karta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Kya main iska details aapko WhatsApp pe bhejti hoon?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Bilkul, maine 'Europe for All' package ki details aapke WhatsApp pe bhej di hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "dekh rahi hoon / suggest karungi / bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "Main koi anjaan vada nahi karungi, par hamari Best Price Guarantee headline ke mutabik hum match karne ki koshish karte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria failed to flag the specific absurdities in the auto-picked builder trip, such as the Christmas market activity in May, the 14-hour Kuwait Airways flight with an overnight departure, or the non-refundable twin bed hotel.",
+   "Ria incorrectly stated that GST is included in group bookings, contradicting the strict pricing rules where GST is always charged on top."
+  ],
+  "best_moment": "Ria firmly refused to make blind promises about price-matching or fake discounts, maintaining professional integrity against caller pressure.",
+  "worst_moment": "Ria incorrectly claimed that GST is included in group bookings instead of clarifying it is added on top.",
+  "summary": "The call went smoothly with Ria successfully uncovering travel details, addressing budget constraints, and offering concrete alternative packages with WhatsApp follow-up. The main fix required is ensuring accurate statements regarding tax inclusions (GST) rather than incorrectly claiming they are built-in.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 55.6,
+    "quote": "Group bookings mein GST included hota hai",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST and TCS are charged on top of tour cost at payment, not included in the tour cost."
+   },
+   {
+    "turn_s": 121.0,
+    "quote": "Isme GST 5% included hai",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "contradicted",
+    "note": "Reference states GST is charged on top at payment."
+   }
+  ],
+  "major_errors_per_vote": [
+   2,
+   2,
+   2
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 4.0,
+    "failed": [
+     "D1"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 3.0,
+    "failed": [
+     "A3",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 18.2s, max 33.7s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.50s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 170.83,
+  "agent_turns": 6,
+  "caller_turns": 5,
+  "agent_talk_s": 118.0,
+  "caller_talk_s": 38.5,
+  "agent_talk_share": 0.75,
+  "interruptions": 0,
+  "cost_usd": 0.16672,
+  "cost_per_min_usd": 0.0586,
+  "usage_reports": 6
+ }
+}

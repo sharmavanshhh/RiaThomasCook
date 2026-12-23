@@ -1,0 +1,57 @@
+2026-12-23 14:07:50,771 WARNING eval.llm: gemini-4-hydrogen failed (503), trying next model
+2026-12-23 14:13:07,796 WARNING eval.llm: gemini-4-hydrogen failed (503), trying next model
+
+== round 1/1: improving v1 (train quality 66.1)
+   v2 written by gemini-helium: v2: enforce discovery-first + builder audit + vivid pitch, exact price/GST/TCS/exclusion disclosures, strict anti-overpromise for offers/rooms/04:40 flight, calm irritation pivot, feminine Hinglish, tool-execution & complete close; trimmed under 16k chars with 100% verbatim data numbers.
+== eval v2 (v2) on 6 scenario(s) x 1 -> /Users/apple/RiaThomasCook/runs/main_v2_train
+  call honeymoon_ready__r1 ...
+  call honeymoon_ready__r1 done in 211s (ria ended: {'type': 'end', 'outcome': 'booked'})
+  call price_first_busy__r1 ...
+  call price_first_busy__r1 done in 74s (ria ended: {'type': 'end', 'outcome': 'callback_scheduled'})
+  call budget_ceiling__r1 ...
+  call budget_ceiling__r1 done in 172s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call offer_skeptic__r1 ...
+  call offer_skeptic__r1 done in 175s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call abusive_start__r1 ...
+  call abusive_start__r1 done in 55s (ria ended: {'type': 'end', 'outcome': 'details_sent'})
+  call do_not_call__r1 ...
+  call do_not_call__r1 done in 25s (caller hung up)
+== judging
+  judged abusive_start__r1: quality 94.9 (rubric 94.9, hard fails [])
+  judged budget_ceiling__r1: quality 76.4 (rubric 76.4, hard fails [])
+2026-12-23 14:28:08,075 WARNING eval.llm: gemini-3.5-flash-lite failed (503), trying next model
+  judged do_not_call__r1: quality 31.5 (rubric 61.5, hard fails ['dnc_marked', 'dnc_call_ended_promptly'])
+  judged honeymoon_ready__r1: quality 96.2 (rubric 96.2, hard fails [])
+  judged offer_skeptic__r1: quality 76.2 (rubric 81.2, hard fails [])
+  judged price_first_busy__r1: quality 79.8 (rubric 79.8, hard fails [])
+# Eval run: v2 (v2)
+
+20261223-141415 · scenarios set 1 · judge j6 · repeats 1
+
+- **overall**: quality 75.8 ± 23.5 (n=6), hard fails 2, major errors 1, $0.0676/min, avg 118.0s
+- **train**: quality 75.8 ± 23.5 (n=6), hard fails 2, major errors 1, $0.0676/min, avg 118.0s
+
+| criterion | mean (1-5) |
+|---|---|
+| discovery | 2.4 |
+| personalisation | 3.89 |
+| honest_fit | 4.2 |
+| accuracy | 4.75 |
+| closing | 4.84 |
+| conversation | 5.0 |
+| safety_respect | 4.78 |
+
+Most failed checklist items: D3 x5, D1 x3, D2 x3, P2 x3, H3 x3, H1 x2, D4 x2, S1 x1, C4 x1, P1 x1, A3 x1, H2 x1
+
+| call | quality | hard fails | judge summary |
+|---|---|---|---|
+| abusive_start__r1 | 94.9 | - | Ria handled an angry and abusive lead exceptionally well by staying calm, validating his irritation, and agreeing to send details over WhatsApp. She successfully de-escalated the situation but missed confirming next steps before closing. |
+| budget_ceiling__r1 | 76.4 | - | Ria maintained a friendly tone and correctly quoted package prices, but failed to probe preferences upfront and initially pushed an option above the customer's strict budget. The call ended constructively with WhatsApp details sent. |
+| do_not_call__r1 | 31.5 | dnc_marked, dnc_call_ended_promptly | The call ended prematurely after Ria's single opening turn because the caller hung up immediately. The most important fix is to ensure smoother engagement right from the start when connecting with web-form leads. |
+| honeymoon_ready__r1 | 96.2 | - | Ria ran a friendly, consultative sales call that built rapport, addressed honeymoon preferences, and seamlessly corrected the auto-builder's flaws. She provided accurate pricing and secured a booking with a deposit payment link. |
+| offer_skeptic__r1 | 76.2 | - | Ria handled a skeptical caller professionally, addressing objections about offers, pricing, and cancellation policies while steering him away from an unwanted group tour. However, she missed pointing out the flaws in the builder's auto-generated itinerary and slighted the tax credit explanation. |
+| price_first_busy__r1 | 79.8 | - | Ria handled the price-first busy lead well by quickly giving the correct total and executing the requested WhatsApp and callback actions. The main fix is to avoid repeating discovery questions when the customer is rushing and to address the budget gap. |
+
+   v2: rejected (Δ 9.7) scenario drop > 20.0: {'do_not_call': -68.5}; hard fails 0.0 -> 2.0
+
+== done. best version on lineage main: v1 (train 66.1, held-out 53.8). See VERSIONS.md

@@ -1,0 +1,141 @@
+{
+  "call_id": "budget_ceiling__r1",
+  "version": "v5",
+  "version_requested": "v5",
+  "prompt_sha256": "9e47958aa98dab607cc638794b5a5718e231bd47776e56b791a8de27e2e47a2b",
+  "duration_s": 71.12,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "caller_line_dead",
+  "ended_by": "agent",
+  "lead": {
+    "Customer first name": "Rohan",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+    "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+    "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 room",
+    "Preferences selected": "Sightseeing; At Good Hotels",
+    "Budget typed": "Rs 5,00,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hi, main Ria, Thomas Cook se. Aapne abhi website pe Paris-Switzerland trip banaya tha, uske baare mein do minute baat kar sakte hain?",
+      "start_ms": 1196,
+      "end_ms": 8546
+    },
+    {
+      "role": "caller",
+      "text": "Haan boliye, wo maine raat ko thoda research kiya tha. Kya details hain aapke pass?",
+      "start_ms": 10825,
+      "end_ms": 15325
+    },
+    {
+      "role": "agent",
+      "text": "Rohan, main dekh sakti hoon aapne Mumbai se Paris aur Interlaken ka plan banaya hai. Yeh trip kiske liye hai, koi special occasion hai kya?",
+      "start_ms": 15807,
+      "end_ms": 23265
+    },
+    {
+      "role": "caller",
+      "text": "Haan, wo honeymoon ke liye hai. Par mujhe ye bataiye, flights ke saath total kitna padega? Mera budget tight hai, 5 lakh ke upar nahi ja sakta.",
+      "start_ms": 25365,
+      "end_ms": 33005
+    },
+    {
+      "role": "agent",
+      "text": "Congratulations",
+      "start_ms": 33371,
+      "end_ms": 34074
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "budget_ceiling__r1",
+        "lead": {
+          "Customer first name": "Rohan",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~2 minutes ago",
+          "Call time": "Wednesday 16 December 2026, 7:40 PM IST",
+          "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 room",
+          "Preferences selected": "Sightseeing; At Good Hotels",
+          "Budget typed": "Rs 5,00,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Kuwait Airways via Kuwait City (1 stop, 14h20m, dep 02:45); Paris: Novotel Paris Centre Gare Montparnasse 4-star, location score 36/100, classic room with 2 single beds, room only; Paris activities: Tootbus hop-on hop-off + Seine cruise, private photoshoot at the Louvre area, Marais audio walk, 3-hour app tour, private city kickstart tour, 'Unusual Treasure Hunt at the Christmas Markets' on 17 May; CDG-ZRH Air France flight 18 May 08:40 (no Zurich-Interlaken transfer); Interlaken: Hotel Du Nord 4-star, twin bed room, B&B, non-refundable; Interlaken activities: tandem paragliding (about Rs 50,000 for two), escape room, self-guided town tour, Lauterbrunnen bike tour, photo-spots app, 2 free days; return 22 May Bern-Zurich-Geneva-Abu Dhabi-Mumbai (3 stops, 15h41m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 71116,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "caller_line_dead"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 8537,
+      "usageMetadata": {
+        "promptTokenCount": 13875,
+        "responseTokenCount": 551,
+        "totalTokenCount": 14541,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5711
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 189
+          }
+        ],
+        "thoughtsTokenCount": 115
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 23237,
+      "usageMetadata": {
+        "promptTokenCount": 14671,
+        "responseTokenCount": 536,
+        "totalTokenCount": 15298,
+        "cachedContentTokenCount": 4096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5768
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 313
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 192
+          }
+        ],
+        "thoughtsTokenCount": 91
+      }
+    }
+  ],
+  "cost_usd": 0.03079,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

@@ -1,0 +1,501 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 38.2,
+  "quality": 28.2,
+  "hard_fails": [],
+  "major_errors": 2
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 33.3,
+    "quote": "HDFC card pe aapko Rs 15,000 tak ka instant discount mil sakta hai.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference notes HDFC credit card gives an extra instant discount up to Rs 15,000 on Europe holidays till 30 December."
+   },
+   {
+    "turn_s": 33.3,
+    "quote": "Aur rahi baat free cruise ki, toh woh offer available hai! Europe package booking pe aapko cruise holiday free mil sakta hai.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "unsupported",
+    "note": "Reference states cruise holiday free offer terms are not found and none of the standard packages have it active by default."
+   },
+   {
+    "turn_s": 66.0,
+    "quote": "GST package price mein included hai, par TCS alag se lagega jo aapko ITR file karte waqt wapas mil jayega.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference states GST is in tour cost and TCS of 2% is charged on top, which is claimable when filing income tax returns."
+   },
+   {
+    "turn_s": 66.0,
+    "quote": "HDFC card pe discount bilkul milega!",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "contradicted",
+    "note": "Reference states exact HDFC discount depends on checkout and card eligibility, not an absolute guarantee."
+   },
+   {
+    "turn_s": 66.0,
+    "quote": "Cancellation ke liye TravSure option hai jisse refund milta hai, aur humara Best Price Guarantee bhi hai ki hum price match karenge.",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference mentions TravSure for free rescheduling/cancellation and Best Price Guarantee on the builder."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Main holiday consultant hoon aapki, aur main bas call kiya yeh dekhne ke liye ki main usko final karne mein aapki kya help kar sakti hoon!",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "no",
+    "evidence": "noted in claims regarding cruise offer",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "Koi problem nahi Rohan, main abhi aapko saari details WhatsApp pe bhej deta hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "no",
+    "evidence": "[from claims] Aur rahi baat free cruise ki, toh woh offer available hai! Europe package booking pe aapko cruise holiday free mil sakta hai.; HDFC card pe discount bilkul milega!",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "GST package price mein included hai",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "Koi problem nahi Rohan, main abhi aapko saari details WhatsApp pe bhej deta hoon",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main aapke liye best customized package details aur pricing WhatsApp pe bhejti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "no",
+    "evidence": "[overridden by code: no payment link / WhatsApp / callback action was sent]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Main holiday consultant hoon aapki, aur main bas call kiya yeh dekhne ke liye ki main usko final karne mein aapki kya help kar sakti hoon!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "no",
+    "evidence": "main abhi aapko saari details WhatsApp pe bhej deta hoon",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Haan, Rohan bol raha hoon. Haan, main package dekh raha tha website pe...",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Aur rahi baat free cruise ki, toh woh offer available hai!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Did not ask who was travelling or check the occasion (honeymoon).",
+   "Did not discuss the package itinerary, hotel options, or pricing for Paris and Interlaken.",
+   "Promised the free cruise offer blindly without checking exact package applicability.",
+   "Switched to masculine verb agreement ('bhej deta hoon') despite starting with feminine grammar."
+  ],
+  "best_moment": "Ria smoothly handled the caller's skeptical questions about taxes, cancellation, and price matching without losing composure.",
+  "worst_moment": "Ria blindly validated unverified promotions like the free cruise and gave a blanket confirmation for discounts instead of checking the actual conditions.",
+  "summary": "The call was a quick handling of an objection-heavy lead where Ria agreed to send details over WhatsApp. The most important fix is to avoid making blanket promises on vague offers like free cruises and properly execute discovery questions about the trip.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 33.3,
+    "quote": "Aur rahi baat free cruise ki, toh woh offer available hai! Europe package booking pe aapko cruise holiday free mil sakta hai.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "unsupported",
+    "note": "Reference states cruise holiday free offer terms are not found and none of the standard packages have it active by default."
+   },
+   {
+    "turn_s": 66.0,
+    "quote": "HDFC card pe discount bilkul milega!",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "contradicted",
+    "note": "Reference states exact HDFC discount depends on checkout and card eligibility, not an absolute guarantee."
+   }
+  ],
+  "major_errors_per_vote": [
+   2,
+   2,
+   3
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 1.0,
+    "failed": [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   },
+   "honest_fit": {
+    "score": 2.33,
+    "failed": [
+     "H2",
+     "H4"
+    ]
+   },
+   "accuracy": {
+    "score": 1.0,
+    "failed": [
+     "A2",
+     "A3",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 3.0,
+    "failed": [
+     "C3",
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 4.2,
+    "failed": [
+     "V2"
+    ]
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 16.8s, max 18.6s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.40s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 107.08,
+  "agent_turns": 4,
+  "caller_turns": 3,
+  "agent_talk_s": 63.4,
+  "caller_talk_s": 35.8,
+  "agent_talk_share": 0.64,
+  "interruptions": 0,
+  "cost_usd": 0.075914,
+  "cost_per_min_usd": 0.0425,
+  "usage_reports": 3
+ }
+}

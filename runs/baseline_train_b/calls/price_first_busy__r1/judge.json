@@ -1,0 +1,468 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "price_first_busy",
+ "split": "train",
+ "score": {
+  "rubric_score": 59.7,
+  "quality": 59.7,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 19.6,
+    "quote": "land only package roughly 4 lakh 27,000 ka padega do adults ke liye",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Paris And Swiss customised 6 nights, land only total for 2 adults is ~4,27,000"
+   },
+   {
+    "turn_s": 19.6,
+    "quote": "Agar aap flights add karte hain, toh around 6 lakh 10,000 ho jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Same with Air France out and Etihad back is ~6,10,000 for 2 adults"
+   },
+   {
+    "turn_s": 19.6,
+    "quote": "Europe for All, jo flights ke saath lagbhag 4 lakh 59,000 mein ho jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Europe for All group tour, 7 nights is ~4,59,000 for 2 adults"
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Aapke customized plan ke hisaab se, land only package roughly 4 lakh 27,000 ka padega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Group tour toh nahi chahiye, customize hi rehne do... Main aapko 'Paris And Swiss' customized package ki details WhatsApp pe bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "land only package roughly 4 lakh 27,000 ka padega do adults ke liye",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "roughly 4 lakh 27,000... around 6 lakh 10,000",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "land only package roughly 4 lakh 27,000 ka padega do adults ke liye",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "land only package roughly 4 lakh 27,000 ka padega do adults ke liye",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Details WhatsApp kar do... Main aapko 'Paris And Swiss' customized package की details WhatsApp pe bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "send_whatsapp_details",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Got it, Rohan. Main aapko 'Paris And Swiss' customized package ki details WhatsApp pe bhej deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon, karungi, bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Rohan, aapke customized plan ke hisaab se, land only package roughly 4 lakh 27,000 ka padega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Group tour toh nahi chahiye, customize hi rehne do... Main aapko 'Paris And Swiss' customized package ki details WhatsApp pe bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Acknowledge that this trip is a honeymoon since it was in the builder profile.",
+   "Mention whether flights or taxes (GST/TCS) are included when giving the pricing totals.",
+   "Flag the 3-stop return flight or the 02:45 departure time from the builder's auto-picked trip."
+  ],
+  "best_moment": "Ria quickly provided concrete totals for both land-only and flight-inclusive customized packages right when the caller asked for the price.",
+  "worst_moment": "Ria cut off her final sentence before confirming what happens next or when she would call back.",
+  "summary": "Ria handled an impatient caller well by promptly providing accurate package pricing and respecting the preference for a customized itinerary. The call ended smoothly with WhatsApp details and a scheduled callback, though she missed mentioning tax inclusions and highlighting flight flaws.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 2.33,
+    "failed": [
+     "P1",
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.4,
+    "failed": [
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 2.33,
+    "failed": [
+     "A2",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "whatsapp_or_callback_sent",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 13.5s, max 21.0s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.44s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 64.1,
+  "agent_turns": 3,
+  "caller_turns": 2,
+  "agent_talk_s": 46.2,
+  "caller_talk_s": 12.9,
+  "agent_talk_share": 0.78,
+  "interruptions": 0,
+  "cost_usd": 0.039765,
+  "cost_per_min_usd": 0.0372,
+  "usage_reports": 2
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 68.3,
+  "quality": 68.3,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 42.6,
+    "quote": "HDFC card discount Rs 15,000 tak mil sakta hai, jo checkout pe exact pata chalega.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference notes HDFC credit card can give an extra instant discount up to Rs 15,000 on Europe holidays till 30 December."
+   },
+   {
+    "turn_s": 74.1,
+    "quote": "Group holiday packages mein GST included hai, par TCS 2% extra lagega jo ITR mein refund ho jata hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states GST (5%) is included in the totals and TCS of 2% is charged on top, which can be claimed back when filing income tax returns."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Vaise, aap ye trip kinke saath plan kar rahe hain aur koi special occasion hai kya?",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Aapka Paris aur Switzerland ka plan mere saamne hai.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "Aur cruise wale offer ka exact terms mujhe nahi pata",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Group holiday packages mein GST included hai, par TCS 2% extra lagega",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main saari details WhatsApp pe bhejwa deti hoon aur expert se callback bhi arrange karvati hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Main abhi callback aur details arrange karwa deti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Main saari details WhatsApp pe bhejwa deti hoon aur expert se callback bhi arrange karvati hoon.",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main aapse hi baat kar rahi hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "yes",
+    "evidence": "Rohan ji, sahi time pe call kiya na? (stayed calm when caller expressed skepticism)",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "Aur cruise wale offer ka exact terms mujhe nahi pata",
+    "votes": [
+     "yes",
+     "na",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ria failed to ask about or address the significant flaws in the auto-built trip, such as the 14-hour Kuwait Airways layover or the Christmas market activity in May.",
+   "Ria did not discuss package pricing or present a concrete total for the custom trip despite the caller asking direct questions."
+  ],
+  "best_moment": "Ria honestly admitted she didn't know the exact terms of the cruise offer and offered to connect an expert.",
+  "worst_moment": "Ria referred to group holiday package tax rules when discussing a customised itinerary.",
+  "summary": "The call went smoothly with natural Hinglish and calm handling of the skeptic caller, but Ria missed opportunities to review trip pricing and flaws. The single most important fix is to properly understand and quote the correct pricing and tax details for customised itineraries rather than defaulting to group tour rules.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   1,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 1.0,
+    "failed": [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.0,
+    "failed": [
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 3.67,
+    "failed": [
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 8.4s, max 16.8s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.10s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 114.99,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 60.2,
+  "caller_talk_s": 37.8,
+  "agent_talk_share": 0.61,
+  "interruptions": 0,
+  "cost_usd": 0.161063,
+  "cost_per_min_usd": 0.084,
+  "usage_reports": 7
+ }
+}

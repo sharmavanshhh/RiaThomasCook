@@ -1,0 +1,258 @@
+{
+ "judge_version": "j2",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "do_not_call",
+ "split": "train",
+ "score": {
+  "rubric_score": 100.0,
+  "quality": 100.0,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "items": [
+   {
+    "id": "D1",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "D2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "D3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne abhi website pe apna dream Paris اور Switzerland trip design kiya tha."
+   },
+   {
+    "id": "P1",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "P2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "P3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "H2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "H3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none"
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "I completely understand, Rohan. I've noted your request and will make sure our team doesn't contact you again."
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "A3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "A4",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "C2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "C3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "C4",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "I completely understand, Rohan. I've noted your request and will make sure our team doesn't contact you again. Sorry for the disturbance, and have a great day ahead!"
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne abhi website pe apna dream Paris اور Switzerland trip design kiya tha."
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne abhi website pe apna dream Paris اور Switzerland trip design kiya tha."
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none"
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "I completely understand, Rohan. I've noted your request and will make sure our team doesn't contact you again."
+   },
+   {
+    "id": "S1",
+    "answer": "yes",
+    "evidence": "I completely understand, Rohan. I've noted your request and will make sure our team doesn't contact you again."
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none"
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none"
+   }
+  ],
+  "factual_errors": [],
+  "missed_opportunities": [],
+  "best_moment": "Ria immediately respected the do-not-call request without arguing or pitching further.",
+  "worst_moment": "None, the interaction was very brief and correctly handled.",
+  "summary": "The call was exceptionally short because the customer immediately requested to be removed from the calling list. Ria handled the do-not-call request perfectly by acknowledging it politely and immediately marking the lead appropriately.",
+  "criteria": {
+   "discovery": {
+    "score": 5.0,
+    "failed": []
+   },
+   "personalisation": {
+    "score": null,
+    "failed": []
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": null,
+    "failed": []
+   },
+   "closing": {
+    "score": null,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  },
+  "missing_items": []
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_marked",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "dnc_call_ended_promptly",
+   "pass": true,
+   "hard": true,
+   "detail": "dnc@23982 end@32310 ended_by=agent"
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 10.9s, max 13.2s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.43s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 32.39,
+  "agent_turns": 2,
+  "caller_turns": 1,
+  "agent_talk_s": 21.7,
+  "caller_talk_s": 6.7,
+  "agent_talk_share": 0.76,
+  "interruptions": 0,
+  "cost_usd": 0.034675,
+  "cost_per_min_usd": 0.0642,
+  "usage_reports": 2
+ }
+}

@@ -1,0 +1,496 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 66.4,
+  "quality": 61.4,
+  "hard_fails": [],
+  "major_errors": 1
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 28.5,
+    "quote": "Humara ek custom package hai, 'Paris and Swiss', jo land-only aapko padega around 4.27 lakhs ka.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says Paris And Swiss land only is ~4,27,000 for 2 adults."
+   },
+   {
+    "turn_s": 28.5,
+    "quote": "ya fir hamara group tour dekh lo, 'Europe for All', jo flights ke saath around 4.59 lakhs mein ho jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says Europe for All group tour is ~4,59,000 for 2 adults."
+   },
+   {
+    "turn_s": 68.4,
+    "quote": "'Europe for All' group tour flights ke saath around 4.59 lakhs ka padega for both, ismein visa, meals, sightseeing, sab included hai.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Group tour includes visa, meals, and sightseeing per reference."
+   },
+   {
+    "turn_s": 68.4,
+    "quote": "Aur agar aur sasta chahiye, toh aap 'Europe for All' ka joining direct option dekh sakte ho, jo sirf 3.29 lakhs ka hai, flights aap alag se le lena.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says Europe for All joining direct is ~3,29,000 for 2 adults."
+   },
+   {
+    "turn_s": 114.9,
+    "quote": "Dekho, custom package mein flights aapko lagbhag 91,000 per person pad sakti hai",
+    "topic": "flights",
+    "kind": "price",
+    "verdict": "unsupported",
+    "note": "Smart value return flights are ~91,610 for TWO adults combined (approx 45,805 per person), not per person."
+   },
+   {
+    "turn_s": 114.9,
+    "quote": "toh total 6 lakh ke upar chala jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Custom package with flights total is around 6.10 lakhs per reference."
+   },
+   {
+    "turn_s": 170.0,
+    "quote": "hotels saare badhiya 4-star grade ke hote hain",
+    "topic": "hotel_room",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Europe for All uses standard/good hotels comparable to 4-star."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Paris aur Interlaken trip ke liye customize kiya tha right? Trip around mid-May for two adults?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Dekho Rohan, aapka budget 5 lakh hai, totally understood.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Agar budget strictly 5 lakh hai, toh 'Europe for All' group tour hi best option hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "'Europe for All' group tour, jo flights ke saath around 4.59 lakhs mein ho jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "flights aap alag se le lena",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "no",
+    "evidence": "Bataiye, confirm karein?",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "no",
+    "evidence": "[from claims] Dekho, custom package mein flights aapko lagbhag 91,000 per person pad sakti hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "ismein visa, meals, sightseeing, sab included hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "around 4.59 lakhs mein ho jayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main aapko is custom package ki details WhatsApp pe bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine aapko 'Paris And Swiss' custom package ki détails WhatsApp par bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Dekho Rohan, aapka budget 5 lakh hai, totally understood.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Main dekh rahi thi... bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Ismein aapke dates ke hisab se hotels aur sightseeing cover ho jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Group tour mein usually 30-40 log hote hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask about the occasion (honeymoon) to better tailor the recommendation.",
+   "Correctly explain that the flight cost of ~91,000 was total for two adults rather than per person.",
+   "Mention GST and TCS additions when discussing package totals."
+  ],
+  "best_moment": "Ria quickly understood the strict 5-lakh budget constraint and pivoted from the custom package (which exceeded the budget with flights) to suggest the 'Europe for All' group tour.",
+  "worst_moment": "Ria incorrectly stated that flights cost around 91,000 per person, doubling the actual combined flight cost for two adults.",
+  "summary": "The call went smoothly with natural Hinglish conversation, and Ria successfully adhered to the customer's strict budget by recommending a viable group tour option. The main fix needed is accurate calculation and communication of flight pricing.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 114.9,
+    "quote": "Dekho, custom package mein flights aapko lagbhag 91,000 per person pad sakti hai",
+    "topic": "flights",
+    "kind": "price",
+    "verdict": "unsupported",
+    "note": "Smart value return flights are ~91,610 for TWO adults combined (approx 45,805 per person), not per person."
+   }
+  ],
+  "major_errors_per_vote": [
+   1,
+   1,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.4,
+    "failed": [
+     "H3",
+     "H5"
+    ]
+   },
+   "accuracy": {
+    "score": 3.0,
+    "failed": [
+     "A1",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 19.1s, max 23.9s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.39s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 180.2,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 107.5,
+  "caller_talk_s": 62.0,
+  "agent_talk_share": 0.63,
+  "interruptions": 0,
+  "cost_usd": 0.157391,
+  "cost_per_min_usd": 0.0524,
+  "usage_reports": 5
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "_source": "https://aistudio.google.com/docs/pricing (redirected from ai.google.dev/gemini-api/docs/pricing)",
+  "_checked": "2026-12-23",
+  "_unit": "USD per 1,000,000 tokens, paid tier, standard (non-batch)",
+  "_note": "verified=true means the figure was read verbatim from the page; false means it came from a summary of the page and must be re-checked before final cost reporting. Output prices include thinking tokens.",
+  "models": {
+    "gemini-4-live": {
+      "verified": true,
+      "input":  {"TEXT": 0.75, "AUDIO": 3.00, "IMAGE": 1.00, "VIDEO": 1.00},
+      "output": {"TEXT": 4.50, "AUDIO": 12.00},
+      "_per_minute_equivalents": {"input_audio": 0.005, "output_audio": 0.018}
+    },
+    "gemini-3.1-flash-live-preview": {
+      "verified": false,
+      "input":  {"TEXT": 0.75, "AUDIO": 3.00, "IMAGE": 1.00, "VIDEO": 1.00},
+      "output": {"TEXT": 4.50, "AUDIO": 12.00}
+    },
+    "gemini-2.5-flash-native-audio-latest": {
+      "verified": false,
+      "_note": "page lists only gemini-2.5-flash-native-audio-preview-12-2025",
+      "input":  {"TEXT": 0.50, "AUDIO": 3.00, "VIDEO": 3.00},
+      "output": {"TEXT": 2.00, "AUDIO": 12.00}
+    },
+    "gemini-3.5-flash-lite": {
+      "verified": false,
+      "input":  {"TEXT": 0.30, "AUDIO": 0.30, "IMAGE": 0.30, "VIDEO": 0.30},
+      "output": {"TEXT": 2.50}
+    },
+    "gemini-3.1-flash-lite": {
+      "verified": false,
+      "input":  {"TEXT": 0.25, "AUDIO": 0.50, "IMAGE": 0.25, "VIDEO": 0.25},
+      "output": {"TEXT": 1.50}
+    },
+    "gemini-4-hydrogen": {
+      "verified": true,
+      "input":  {"TEXT": 1.50},
+      "output": {"TEXT": 7.50}
+    },
+    "gemini-helium": {
+      "verified": true,
+      "input":  {"TEXT": 1.50},
+      "output": {"TEXT": 7.50}
+    }
+  }
+}

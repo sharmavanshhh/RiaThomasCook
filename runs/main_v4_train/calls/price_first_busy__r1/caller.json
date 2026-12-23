@@ -1,0 +1,85 @@
+{
+ "call_id": "price_first_busy__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 76.6,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1352,
+    "responseTokenCount": 214,
+    "totalTokenCount": 1566,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 636
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 669
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 214
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2607,
+    "responseTokenCount": 196,
+    "totalTokenCount": 2803,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 839
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1667
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 176
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 30.89,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  },
+  {
+   "t": 30.92,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-17 19:00 IST",
+    "with_human_expert": true
+   }
+  },
+  {
+   "t": 76.47,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "price_first_busy",
+ "split": "train"
+}

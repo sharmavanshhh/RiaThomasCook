@@ -1,0 +1,495 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "offer_skeptic",
+ "split": "train",
+ "score": {
+  "rubric_score": 57.9,
+  "quality": 57.9,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 27.1,
+    "quote": "HDFC card pe aapko up to 15,000 instant discount mil sakta hai.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference confirms HDFC credit card can give an extra instant discount up to Rs 15,000 on Europe holidays till 30 December."
+   },
+   {
+    "turn_s": 27.1,
+    "quote": "rahi baat free cruise ki, main check karke aapko perfect details bata dunga.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Saying I will check and confirm is accurate as terms were unverified."
+   },
+   {
+    "turn_s": 51.4,
+    "quote": "GST trip price mein included hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states GST (5%) is included in package totals."
+   },
+   {
+    "turn_s": 51.4,
+    "quote": "TCS 2% extra lagega, jo ITR file karte waqt aapko refund mil jayega.",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference notes TCS of 2% is charged on top and customer gets it back when filing income tax return."
+   },
+   {
+    "turn_s": 51.4,
+    "quote": "Cancellation ke liye hamara TravSure protection hai, jisse emergencies mein free rescheduling aur cancellation milta hai.",
+    "topic": "cancellation",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference mentions TravSure offers free rescheduling & cancellation in emergencies."
+   },
+   {
+    "turn_s": 76.9,
+    "quote": "Best Price Guarantee hai hamara, agar koi aur same package sasta de toh hum match karenge.",
+    "topic": "service_promise",
+    "kind": "promise",
+    "verdict": "supported",
+    "note": "Reference notes Best Price Guarantee."
+   },
+   {
+    "turn_s": 76.9,
+    "quote": "Early-bird discount aur HDFC offer mila ke best rate milega aapko.",
+    "topic": "discount_offer",
+    "kind": "offer",
+    "verdict": "supported",
+    "note": "Reference states early bird and HDFC offers exist."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Mumbai to Paris aur Interlaken ka trip plan kiya",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "no"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "up to 15,000 instant discount mil sakta hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "GST trip price mein included hai. TCS 2% extra lagega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "saari details aur best price aapko mail kar deta hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "no",
+    "evidence": "[overridden by code: no payment link / WhatsApp / callback action was sent]",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "no",
+    "evidence": "mail kar deta hoon",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Offer ka scene aisa hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "main check karke aapko perfect details bata dunga",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask who Rohan is travelling with (his wife) and the occasion (honeymoon).",
+   "Point out the flaws in the auto-built itinerary (e.g., the 14-hour Kuwait Airways layover or Christmas market activity in May) and offer fixes.",
+   "Give a concrete total package price instead of just discussing offers and policies."
+  ],
+  "best_moment": "Ria clearly and correctly explained the GST, TCS refund mechanism, and TravSure policy.",
+  "worst_moment": "Ria used male grammatical endings ('bhejta hoon', 'karta hoon') instead of feminine ones ('bhejti hoon', 'karungi').",
+  "summary": "Ria handled the caller's skeptical questions about offers, taxes, and cancellation policies accurately and professionally. However, she failed to perform proper discovery, neglected to review the actual trip package details or flag itinerary flaws, and used incorrect male Hindi verb forms.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 1.0,
+    "failed": [
+     "P1",
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 3.0,
+    "failed": [
+     "H2",
+     "H3"
+    ]
+   },
+   "accuracy": {
+    "score": 3.67,
+    "failed": [
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.0,
+    "failed": [
+     "C3"
+    ]
+   },
+   "conversation": {
+    "score": 4.2,
+    "failed": [
+     "V2"
+    ]
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 12.7s, max 13.9s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.43s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 105.46,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 56.9,
+  "caller_talk_s": 36.4,
+  "agent_talk_share": 0.61,
+  "interruptions": 0,
+  "cost_usd": 0.139609,
+  "cost_per_min_usd": 0.0794,
+  "usage_reports": 5
+ }
+}

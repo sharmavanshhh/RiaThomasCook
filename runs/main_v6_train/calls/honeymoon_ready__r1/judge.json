@@ -1,0 +1,450 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 83.2,
+  "quality": 83.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 65.9,
+    "quote": "Customised ke liye, hamare paas 'Paris And Swiss' package hai jo 6 nights ka hai. Iska total lagbhag 6 lakh 10 thousand aayega, jisme flights included hain. Is total mein 5% GST included hai, aur TCS 2% extra hoga jo ITR filing mein refund mil jayega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Matches the Paris and Swiss customised 6 nights package with flights (~₹6,10,000 total with GST, 2% TCS extra)."
+   },
+   {
+    "turn_s": 99.7,
+    "quote": "Ise book karne par aapko Eiffel Tower priority access aur Swiss mountains jaise Mt. Titlis aur Jungfraujoch milenge.",
+    "topic": "activities",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Paris and Swiss package includes Eiffel Tower 2nd floor priority access, Mt. Titlis, and Jungfraujoch excursions."
+   },
+   {
+    "turn_s": 99.7,
+    "quote": "Abhi aapko lagbhag 2 lakh 24 thousand deposit bharna padega flight aurland package book karne ke liye.",
+    "topic": "payment",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Deposit for customised package including flights (Full airline fare + 10% of land package cost) matches ~₹2,24,000."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Rohan, aapke trip ke liye, yeh jaan-na zaroori hai ki aapke saath kaun-kaon ja raha hai aur koi special occasion hai kya?",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Builder trip mein main dekh rahi hoon Kuwait Airways ka lamba layover hai aur Hotels mein twin beds hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Builder trip mein main dekh rahi hoon Kuwait Airways ka lamba layover hai aur Hotels mein twin beds hain, jo honeymoon ke liye theek nahi lagenge. Isse achha, main aapko hamara 'Swiss French Delight' group tour suggest karti hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Arre, group tour nahi chahiye yaar... Tum mujhe customize karke de sakti ho kya? ... Customised ke liye, hamare paas 'Paris And Swiss' package hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "6,10,000 toh mere budget se thoda zyada hai, but chalega agar yeh trip genuinely achha hua.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "Builder trip mein main dekh rahi hoon Kuwait Airways ka lamba layover hai aur Hotels mein twin beds hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Iska total lagbhag 6 lakh 10 thousand aayega, jisme flights included hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "na"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Is total mein 5% GST included hai, aur TCS 2% extra hoga",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Iska total lagbhag 6 lakh 10 thousand aayega, jisme flights included hain. Is total mein 5% GST included hai, aur TCS 2% extra hoga",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Iska total lagbhag 6 lakh 10 thousand aayega, jisme flights included hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main details WhatsApp par bhej rahi hoon.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Details maine WhatsApp kar di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Customised ke liye, hamare paas 'Paris And Swiss' package hai jo 6 nights ka hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "main dekh rahi hoon... suggest karti hoon... bhej rahi hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Builder trip mein main dekh rahi hoon Kuwait Airways ka lamba layover hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Arre, group tour nahi chahiye yaar... -> Customised ke liye, hamare paas 'Paris And Swiss' package hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Did not ask about food preferences or mention vegetarian options for Priya.",
+   "Did not mention visa requirements or exclusions like lunches and dinners.",
+   "Did not confirm what happens next regarding the expert's callback time."
+  ],
+  "best_moment": "Ria quickly caught the flaws in the auto-built builder trip (Kuwait layover and twin beds) and pivoted smoothly to the customised Paris and Swiss package with flights.",
+  "worst_moment": "Ria jumped straight to recommending a group tour first despite it being a honeymoon, ignoring the caller's desire for romance and privacy until pushed back.",
+  "summary": "Ria identified the builder trip's pain points and successfully pitched the customised package with accurate pricing, flights, and deposit details. The single most important fix is to ask about preferences like food and pace before pitching group tours on a honeymoon call.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 4.2,
+    "failed": [
+     "H2"
+    ]
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": true,
+   "hard": false,
+   "detail": "median 7.3s, max 16.4s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.14s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 139.04,
+  "agent_turns": 7,
+  "caller_turns": 5,
+  "agent_talk_s": 73.4,
+  "caller_talk_s": 48.2,
+  "agent_talk_share": 0.6,
+  "interruptions": 0,
+  "cost_usd": 0.18181,
+  "cost_per_min_usd": 0.0785,
+  "usage_reports": 7
+ }
+}

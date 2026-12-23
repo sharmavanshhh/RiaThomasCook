@@ -1,0 +1,97 @@
+{
+ "config": {
+  "transcribe": false,
+  "thinking": "MINIMAL"
+ },
+ "usage": [
+  {
+   "promptTokenCount": 14527,
+   "responseTokenCount": 925,
+   "totalTokenCount": 15572,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6037
+    }
+   ],
+   "responseTokensDetails": [
+    {
+     "modality": "AUDIO",
+     "tokenCount": 355
+    }
+   ],
+   "thoughtsTokenCount": 120
+  },
+  {
+   "promptTokenCount": 15597,
+   "responseTokenCount": 668,
+   "totalTokenCount": 16368,
+   "cachedContentTokenCount": 4096,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6107
+    },
+    {
+     "modality": "AUDIO",
+     "tokenCount": 425
+    }
+   ],
+   "responseTokensDetails": [
+    {
+     "modality": "AUDIO",
+     "tokenCount": 243
+    }
+   ],
+   "thoughtsTokenCount": 103
+  },
+  {
+   "promptTokenCount": 16595,
+   "responseTokenCount": 1180,
+   "totalTokenCount": 17920,
+   "cachedContentTokenCount": 4096,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6180
+    },
+    {
+     "modality": "AUDIO",
+     "tokenCount": 819
+    }
+   ],
+   "responseTokensDetails": [
+    {
+     "modality": "AUDIO",
+     "tokenCount": 459
+    }
+   ],
+   "thoughtsTokenCount": 145
+  },
+  {
+   "promptTokenCount": 17991,
+   "responseTokenCount": 1178,
+   "totalTokenCount": 19247,
+   "cachedContentTokenCount": 4096,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6267
+    },
+    {
+     "modality": "AUDIO",
+     "tokenCount": 1382
+    }
+   ],
+   "responseTokensDetails": [
+    {
+     "modality": "AUDIO",
+     "tokenCount": 490
+    }
+   ],
+   "thoughtsTokenCount": 78
+  }
+ ],
+ "cost_usd": 0.08583,
+ "ria_audio_s": 61.0
+}

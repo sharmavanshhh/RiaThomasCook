@@ -1,0 +1,7 @@
+author: system
+parent: v2
+lineage: main
+optimiser_model: gemini-4-hydrogen
+prompt: prompt.md
+knowledge:
+- knowledge.md

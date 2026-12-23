@@ -1,0 +1,117 @@
+[
+ {
+  "model": "gemini-helium",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 7216,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7216
+    }
+   ],
+   "promptTokenCount": 34163,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34163
+    }
+   ],
+   "thoughtsTokenCount": 9470,
+   "totalTokenCount": 50849,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-4-hydrogen",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 6326,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6326
+    }
+   ],
+   "promptTokenCount": 34206,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34206
+    }
+   ],
+   "thoughtsTokenCount": 6856,
+   "totalTokenCount": 47388,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-4-hydrogen",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 6773,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6773
+    }
+   ],
+   "promptTokenCount": 34266,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34266
+    }
+   ],
+   "thoughtsTokenCount": 12517,
+   "totalTokenCount": 53556,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-4-hydrogen",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 6654,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6654
+    }
+   ],
+   "promptTokenCount": 34309,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34309
+    }
+   ],
+   "thoughtsTokenCount": 7320,
+   "totalTokenCount": 48283,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "model": "gemini-helium",
+  "role": "optimiser",
+  "usageMetadata": {
+   "candidatesTokenCount": 6606,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6606
+    }
+   ],
+   "promptTokenCount": 34309,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34309
+    }
+   ],
+   "thoughtsTokenCount": 8337,
+   "totalTokenCount": 49252,
+   "serviceTier": "standard"
+  }
+ }
+]

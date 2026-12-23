@@ -1,0 +1,126 @@
+{
+ "call_id": "budget_ceiling__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 169.8,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1372,
+    "responseTokenCount": 306,
+    "totalTokenCount": 1678,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 643
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 682
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 306
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2698,
+    "responseTokenCount": 439,
+    "totalTokenCount": 3137,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 833
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1744
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 439
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 3955,
+    "responseTokenCount": 291,
+    "totalTokenCount": 4246,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1002
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2740
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 291
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 5191,
+    "responseTokenCount": 287,
+    "totalTokenCount": 5478,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1171
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3741
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 268
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 120.32,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 169.4,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "budget_ceiling",
+ "split": "train"
+}

@@ -1,0 +1,89 @@
+{
+ "run": {
+  "version": "baseline",
+  "vid": "v1",
+  "prompt_sha256": "00825b28c40830735933e46be4753e2b61170e0d2c914dafb5cc7c3dd6bedaaf",
+  "split": "train",
+  "repeats": 1,
+  "scenarios": [
+   "do_not_call"
+  ],
+  "scenario_set": 1,
+  "judge_version": "j1",
+  "started": "20261223-125103"
+ },
+ "overall": {
+  "n": 1,
+  "quality_mean": 100.0,
+  "quality_sd": 0.0,
+  "criteria": {
+   "discovery": 5.0,
+   "personalisation": null,
+   "honest_fit": 5.0,
+   "accuracy": null,
+   "closing": null,
+   "conversation": 5.0,
+   "safety_respect": 5.0
+  },
+  "failed_items": {},
+  "hard_fails": 0,
+  "major_errors": 0,
+  "cost_per_min_usd": 0.0642,
+  "cost_total_usd": 0.0347,
+  "minutes": 0.5,
+  "avg_duration_s": 32.4
+ },
+ "train": {
+  "n": 1,
+  "quality_mean": 100.0,
+  "quality_sd": 0.0,
+  "criteria": {
+   "discovery": 5.0,
+   "personalisation": null,
+   "honest_fit": 5.0,
+   "accuracy": null,
+   "closing": null,
+   "conversation": 5.0,
+   "safety_respect": 5.0
+  },
+  "failed_items": {},
+  "hard_fails": 0,
+  "major_errors": 0,
+  "cost_per_min_usd": 0.0642,
+  "cost_total_usd": 0.0347,
+  "minutes": 0.5,
+  "avg_duration_s": 32.4
+ },
+ "heldout": null,
+ "by_scenario": {
+  "do_not_call": {
+   "n": 1,
+   "quality_mean": 100.0,
+   "quality_sd": 0.0,
+   "criteria": {
+    "discovery": 5.0,
+    "personalisation": null,
+    "honest_fit": 5.0,
+    "accuracy": null,
+    "closing": null,
+    "conversation": 5.0,
+    "safety_respect": 5.0
+   },
+   "failed_items": {},
+   "hard_fails": 0,
+   "major_errors": 0,
+   "cost_per_min_usd": 0.0642,
+   "cost_total_usd": 0.0347,
+   "minutes": 0.5,
+   "avg_duration_s": 32.4
+  }
+ },
+ "calls": [
+  {
+   "call": "do_not_call__r1",
+   "quality": 100.0,
+   "hard_fails": [],
+   "summary": "The call was exceptionally short because the customer immediately requested to be removed from the calling list. Ria handled the do-not-call request perfectly by acknowledging it politely and immediately marking the lead appropriately."
+  }
+ ]
+}

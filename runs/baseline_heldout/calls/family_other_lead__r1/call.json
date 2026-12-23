@@ -1,0 +1,140 @@
+{
+  "call_id": "family_other_lead__r1",
+  "version": "v1",
+  "version_requested": "baseline",
+  "prompt_sha256": "00825b28c40830735933e46be4753e2b61170e0d2c914dafb5cc7c3dd6bedaaf",
+  "duration_s": 110.66,
+  "models": {
+    "agent": "gemini-4-live"
+  },
+  "outcome": "details_sent",
+  "ended_by": "agent",
+  "lead": {
+    "Customer first name": "Meera",
+    "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~3 minutes ago",
+    "Call time": "Thursday 17 December 2026, 11:10 AM IST",
+    "Builder trip": "Mumbai -> Paris 3N (22-25 May 2027) -> Lucerne 4N (25-29 May 2027) -> Mumbai",
+    "Travellers": "2 adults, 1 child (age 10), 1 room",
+    "Preferences selected": "A Bit Of Everything; Anywhere Within Budget",
+    "Budget typed": "Rs 6,50,000 for all travellers",
+    "Builder auto-picked": "BOM-CDG Etihad via Abu Dhabi (1 stop, 13h05m, dep 03:55); Paris: Ibis Paris Gare de Lyon Diderot 3-star, family room, room only; Paris activities: Disneyland Paris 1-day ticket, Seine cruise, Louvre skip-the-line entry; CDG-ZRH by TGV Lyria via Basel; Lucerne: Hotel Waldstaetterhof 4-star, family room, B&B; Lucerne activities: Mt Titlis day trip, Lake Lucerne cruise, Swiss Museum of Transport; return 29 May Zurich-Dubai-Mumbai Emirates (1 stop, 12h40m)",
+    "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hello, am I speaking with Meera? Hi Meera, this is Ria calling from Thomas Cook India. Maine aapka trip search dekha jo aapne abhi website pe customize kiya tha Mumbai to Paris and Lucerne ke liye. I wanted to help you finalize those details and get you the best price!",
+      "start_ms": 1313,
+      "end_ms": 15948
+    },
+    {
+      "role": "caller",
+      "text": "हां, मैं मीरा बोल रही हूं। एक्चुअली, मैं कल रात को ऐसे ही चेक कर रही थी Mumbai to Paris and Lucerne का। आप हेल्प कर सकते हो उसमें? हमें ना एक्चुअली, हमारी फ़ैमिली का पहला यूरोप ट्रिप है, तो थोड़ा मैं नर्वस भी हूं। सब सेफ़ रहेगा ना? और इंडियन खाना मिलेगा वहां? मेरा बेटा अर्जुन है, 10 साल का। उसको ज़्यादा ट्रैवल करने में प्रॉब्लम तो नहीं होगी? और हमें ग्रुप टूर लेना चाहिए या प्राइवेट ट्रिप? क्या बेटर रहेगा? मेरा बजट अराउंड 6.5 लाख्स था, पर मैं थोड़ा फ़्लेक्सिबल हूं अप टू 7 लाख्स। आप मुझे सब डीटेल्स WhatsApp कर सकते हो? मैं अपने हसबैंड से बात करके बताऊंगी और फिर एक कॉल बैक भी अरेंज कर लेंगे। चलेगा?",
+      "start_ms": 17872,
+      "end_ms": 57852
+    },
+    {
+      "role": "agent",
+      "text": "Don't worry at all Meera, first time hai toh thoda nervousness normal hai! Europe is very safe, and Indian food options bhi easily mil jaate hain. Arjun ke liye customized private trip best rahega, jyada thakan nahi hogi aur pace aapke hisab se hoga. Group tours mein thoda bhaag-daud hoti hai. Aapka 6.5 to 7 lakhs ka budget kaafi achha hai customized options ke liye. Main aapko kuch ache packages WhatsApp pe bhej deti hoon, aap आराम se husband se discuss kijiye.",
+      "start_ms": 58266,
+      "end_ms": 84533
+    },
+    {
+      "role": "caller",
+      "text": "हां, प्लीज WhatsApp कर दो। और ऑप्शंस में ना सेफ्टी का खास ध्यान रखना और इंडियन खाना कहां मिलेगा वो भी बताना। मैं हसबैंड को दिखा दूंगी, फिर हम डिसाइड करके आपको बताते हैं कॉल बैक के लिए। थैंक यू सो मच फॉर योर हेल्प, रिया। बाय।",
+      "start_ms": 86812,
+      "end_ms": 100292
+    },
+    {
+      "role": "agent",
+      "text": "Bilkul Meera, don't worry! Main saari details safety aur Indian food options ke saath WhatsApp pe bhej deti hoon. Aap aaram se discuss kijiye, phir hum baat karte hain. Have a great day, bye!",
+      "start_ms": 100571,
+      "end_ms": 111214
+    }
+  ],
+  "events": [
+    {
+      "t_ms": 0,
+      "direction": "caller_to_agent",
+      "message": {
+        "type": "start",
+        "call_id": "family_other_lead__r1",
+        "lead": {
+          "Customer first name": "Meera",
+          "Lead source": "thomascook.in Customize Trip builder, 'Click to reveal price' form submitted ~3 minutes ago",
+          "Call time": "Thursday 17 December 2026, 11:10 AM IST",
+          "Builder trip": "Mumbai -> Paris 3N (22-25 May 2027) -> Lucerne 4N (25-29 May 2027) -> Mumbai",
+          "Travellers": "2 adults, 1 child (age 10), 1 room",
+          "Preferences selected": "A Bit Of Everything; Anywhere Within Budget",
+          "Budget typed": "Rs 6,50,000 for all travellers",
+          "Builder auto-picked": "BOM-CDG Etihad via Abu Dhabi (1 stop, 13h05m, dep 03:55); Paris: Ibis Paris Gare de Lyon Diderot 3-star, family room, room only; Paris activities: Disneyland Paris 1-day ticket, Seine cruise, Louvre skip-the-line entry; CDG-ZRH by TGV Lyria via Basel; Lucerne: Hotel Waldstaetterhof 4-star, family room, B&B; Lucerne activities: Mt Titlis day trip, Lake Lucerne cruise, Swiss Museum of Transport; return 29 May Zurich-Dubai-Mumbai Emirates (1 stop, 12h40m)",
+          "Price shown to customer": "Not yet shown (hidden behind the contact form)"
+        }
+      }
+    },
+    {
+      "t_ms": 110575,
+      "direction": "agent_to_caller",
+      "message": {
+        "type": "end",
+        "outcome": "details_sent"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 15935,
+      "usageMetadata": {
+        "promptTokenCount": 13585,
+        "responseTokenCount": 926,
+        "totalTokenCount": 14594,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5566
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 372
+          }
+        ],
+        "thoughtsTokenCount": 83
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "api": "live.BidiGenerateContent",
+      "received_ms": 84502,
+      "usageMetadata": {
+        "promptTokenCount": 34409,
+        "responseTokenCount": 3088,
+        "totalTokenCount": 37644,
+        "cachedContentTokenCount": 12288,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5798
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 1387
+          }
+        ],
+        "responseTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 658
+          }
+        ],
+        "thoughtsTokenCount": 147
+      }
+    }
+  ],
+  "cost_usd": 0.065939,
+  "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",
+  "errors": []
+}

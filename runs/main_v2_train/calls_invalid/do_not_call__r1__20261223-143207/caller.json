@@ -1,0 +1,43 @@
+{
+ "call_id": "do_not_call__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": null,
+ "hung_up_by_caller": true,
+ "duration_s": 25.0,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1262,
+    "responseTokenCount": 150,
+    "totalTokenCount": 1412,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 568
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 647
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 135
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 24.79,
+   "type": "hangup_sent"
+  }
+ ],
+ "errors": [],
+ "scenario": "do_not_call",
+ "split": "train"
+}

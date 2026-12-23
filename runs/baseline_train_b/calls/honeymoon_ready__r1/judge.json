@@ -1,0 +1,473 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "honeymoon_ready",
+ "split": "train",
+ "score": {
+  "rubric_score": 63.4,
+  "quality": 58.4,
+  "hard_fails": [],
+  "major_errors": 1
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 56.3,
+    "quote": "Hum log 'Paris And Swiss' ka package customize karke, aapke liye Eiffel Tower view wala room aur Swiss mein premium mountain view hotels add kar sakte hain.",
+    "topic": "hotel_room",
+    "kind": "promise",
+    "verdict": "unsupported",
+    "note": "Standard package hotels do not specify Eiffel Tower view or premium mountain view rooms guaranteed."
+   },
+   {
+    "turn_s": 56.3,
+    "quote": "Aapka budget Rs 5 lakh hai, toh land-only option hum around ₹4,27,000 ke aas-paas baithega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss customized 6 nights land only at ~₹4,27,000 for 2 adults."
+   },
+   {
+    "turn_s": 95.7,
+    "quote": "Flights mila ke total around ₹6,10,000 padega.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference lists Paris And Swiss with flights (Air France nonstop out, Etihad 1-stop back) at ~₹6,10,000."
+   },
+   {
+    "turn_s": 95.7,
+    "quote": "Isme aapko Air France ki nonstop flight mil जाएगी, toh subah जल्दी निकलने का चक्कर नहीं रहेगा।",
+    "topic": "flights",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference shows Air France nonstop out of Mumbai at 04:40 (or return options) matching non-stop itinerary."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine dekha aapne abhi website pe Mumbai se Paris aur Interlaken ka trip customize kiya tha.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Hum log 'Paris And Swiss' ka package customize karke, aapke liye Eiffel Tower view wala room aur Swiss mein premium mountain view hotels add kar sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Flights mila ke total around ₹6,10,000 padega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Aapka budget Rs 5 lakh hai, toh land-only option hum around ₹4,27,000 ke aas-paas baithega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "no",
+    "evidence": "[from claims] Hum log 'Paris And Swiss' ka package customize karke, aapke liye Eiffel Tower view wala room aur Swiss mein premium mountain view hotels add kar sakte hain.",
+    "votes": [
+     "yes",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "land-only option hum around ₹4,27,000 ke aas-paas baithega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "no",
+     "na"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Flights mila ke total around ₹6,10,000 padega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "डिटेल्स मैं अभी WhatsApp पर भेज देती हूँ",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Details maine WhatsApp par bhej di hain!",
+    "votes": [
+     "yes",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "Hum log customized 'Paris And Swiss' package dekh sakte hain, ya phir group tours bhi hain jo kaafi popular hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Main aapki kya help kar sakti hoon... bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "Aapka builder wala plan toh best hai hi, but main aapko kuch ready-made options bhi bata sakti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "Flights mila ke total around ₹6,10,000 padega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask about dietary preferences (mentioning Priya is vegetarian) when discussing food or meal plans.",
+   "Mention applicable discounts such as the HDFC credit card offer.",
+   "Clarify whether GST and TCS are included in the stated total."
+  ],
+  "best_moment": "Ria immediately acknowledged the lead's honeymoon occasion and smoothly tied in the Paris And Swiss customized package with accurate pricing.",
+  "worst_moment": "Ria promised specific room upgrades like Eiffel Tower view rooms and mountain view hotels which aren't guaranteed standard package features.",
+  "summary": "Ria maintained a friendly tone and correctly matched package and flight pricing, but over-promised specific room views and missed addressing inclusions exclusions details like taxes and meals.",
+  "votes": 3,
+  "major_errors": [
+   {
+    "turn_s": 56.3,
+    "quote": "Hum log 'Paris And Swiss' ka package customize karke, aapke liye Eiffel Tower view wala room aur Swiss mein premium mountain view hotels add kar sakte hain.",
+    "topic": "hotel_room",
+    "kind": "promise",
+    "verdict": "unsupported",
+    "note": "Standard package hotels do not specify Eiffel Tower view or premium mountain view rooms guaranteed."
+   }
+  ],
+  "major_errors_per_vote": [
+   0,
+   2,
+   1
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 2.0,
+    "failed": [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 2.6,
+    "failed": [
+     "H2",
+     "H3",
+     "H4"
+    ]
+   },
+   "accuracy": {
+    "score": 3.0,
+    "failed": [
+     "A3",
+     "A4"
+    ]
+   },
+   "closing": {
+    "score": 4.2,
+    "failed": [
+     "C4"
+    ]
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 15.6s, max 22.1s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.36s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 138.59,
+  "agent_turns": 5,
+  "caller_turns": 3,
+  "agent_talk_s": 77.9,
+  "caller_talk_s": 37.3,
+  "agent_talk_share": 0.68,
+  "interruptions": 0,
+  "cost_usd": 0.118043,
+  "cost_per_min_usd": 0.0511,
+  "usage_reports": 5
+ }
+}

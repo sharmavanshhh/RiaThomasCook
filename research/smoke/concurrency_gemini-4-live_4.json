@@ -1,0 +1,10 @@
+{
+  "model": "gemini-4-live",
+  "requested": 4,
+  "results": [
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+  ]
+}

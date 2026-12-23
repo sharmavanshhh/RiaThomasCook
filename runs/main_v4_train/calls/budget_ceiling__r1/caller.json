@@ -1,0 +1,114 @@
+{
+ "call_id": "budget_ceiling__r1",
+ "caller_model": "gemini-3.1-flash-live-preview",
+ "ria_end": {
+  "type": "end",
+  "outcome": "callback_scheduled"
+ },
+ "hung_up_by_caller": false,
+ "duration_s": 169.9,
+ "caller_usage": [
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 1399,
+    "responseTokenCount": 393,
+    "totalTokenCount": 1792,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 653
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 699
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 393
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 2856,
+    "responseTokenCount": 590,
+    "totalTokenCount": 3446,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 873
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1844
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 590
+     }
+    ]
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-live-preview",
+   "role": "caller",
+   "usageMetadata": {
+    "promptTokenCount": 4503,
+    "responseTokenCount": 468,
+    "totalTokenCount": 4971,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1120
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3118
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 468
+     }
+    ]
+   }
+  }
+ ],
+ "caller_events": [
+  {
+   "t": 93.09,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 141.37,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "with_human_expert": true,
+    "when": "tomorrow evening"
+   }
+  },
+  {
+   "t": 169.75,
+   "type": "end",
+   "outcome": "callback_scheduled"
+  }
+ ],
+ "errors": [],
+ "scenario": "budget_ceiling",
+ "split": "train"
+}

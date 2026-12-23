@@ -1,0 +1,464 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "family_other_lead",
+ "split": "heldout",
+ "score": {
+  "rubric_score": 92.9,
+  "quality": 92.9,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 78.0,
+    "quote": "Humare group tours mein aapko badhiya Indian Jain, veg, aur non-veg meals milte hain.",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference confirms group tours include Indian Jain/veg/non-veg lunches and dinners."
+   },
+   {
+    "turn_s": 78.0,
+    "quote": "Aapke liye 'Swiss French Delight' perfect rahega, jismein flights, visa, [interrupted]",
+    "topic": "other",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference shows Swiss French Delight group tour includes flights and visa."
+   },
+   {
+    "turn_s": 120.7,
+    "quote": "Main aapko 'Paris And Swiss' package ki details WhatsApp bhej deti hoon, jismein aap araam se trains se travel kar sakte hain.",
+    "topic": "hotel_room",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference confirms Paris And Swiss customised package includes TGV and Swiss Pass train travel."
+   },
+   {
+    "turn_s": 120.7,
+    "quote": "Iska total kharcha lagbhag 6.1 lakh aayega flights mila kar, jismein 5% GST included hai aur TCS 2% extra hai.",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference states Paris and Swiss with flights is ~₹6,10,000 for 2 adults, GST included, TCS 2% extra."
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Sabse pehle ye bataiye ki aapke saath aur kaun-kaon travel kar raha hai aur koi special occasion hai kya?",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "yes",
+    "evidence": "Aaram se ghoomna hai ya sab kuch cover karna hai, ispe aapka kya khayal hai?",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine aapka banaya hua itinerary check kiya, aur usme kuch adjustments ki zaroorat hai.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Main aapko 'Paris And Swiss' package ki details WhatsApp bhej deti hoon, jismein aap araam se trains se travel kar sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Bilkul Meera, aapki family ke liye customize private trip best rahega!",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Iska total kharcha lagbhag 6.1 lakh aayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "jismein 5% GST included hai aur TCS 2% extra hai.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "Jaise, usme Kuwait Airways ki flight aa rahi hai jo kaafi lambi hai, aur Paris ka hotel bhi family ke liye perfect nahi lag raha.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Iska total kharcha lagbhag 6.1 lakh aayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "jismein 5% GST included hai aur TCS 2% extra hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Iska total kharcha lagbhag 6.1 lakh aayega flights mila kar, jismein 5% GST included hai aur TCS 2% extra hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Iska total kharcha lagbhag 6.1 lakh aayega",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main aapko 'Paris And Swiss' package ki details WhatsApp bhej deti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Maine aapko 'Paris And Swiss' package ki details WhatsApp par bhej di hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Aap aaram se discuss kijiyega, aur koi bhi sawal ho toh bejhijhak puchiyega.",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "bhejti hoon, karungi",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Did not explicitly ask about the caller's firm budget or whether flights were expected to be included until quoting the price.",
+   "Did not address the child's specific constraint regarding motion sickness on long bus rides or mention that customised private packages avoid long coach rides entirely."
+  ],
+  "best_moment": "Ria proactively caught the auto-built trip's flaws (long Kuwait Airways flight and unsuitable hotel) and smoothly pivoted to a customized private package when the caller raised concerns about group tours.",
+  "worst_moment": "Ria initially recommended a group tour ('Swiss French Delight') despite the caller wanting a relaxed pace for her 10-year-old child.",
+  "summary": "Ria handled the discovery and objection-handling well, identifying flaws in the auto-built trip and successfully recommending the Paris and Swiss customized package within budget. She sent the WhatsApp details as requested and closed professionally.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 4.0,
+    "failed": [
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_payment_link_when_not_agreed",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  },
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "whatsapp_or_callback_sent",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 14.5s, max 21.1s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.42s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 166.59,
+  "agent_turns": 6,
+  "caller_turns": 4,
+  "agent_talk_s": 82.2,
+  "caller_talk_s": 74.7,
+  "agent_talk_share": 0.52,
+  "interruptions": 1,
+  "cost_usd": 0.263362,
+  "cost_per_min_usd": 0.0949,
+  "usage_reports": 5
+ }
+}

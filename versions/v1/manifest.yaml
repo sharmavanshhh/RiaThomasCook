@@ -1,0 +1,13 @@
+# v1 = baseline: starter_prompt.md byte-for-byte (checked at startup via must_equal).
+# The starter prompt says "Their details are below" and "Use only the package information below",
+# so the harness appends the lead and the compact data files. package_details.md (~15K tokens) is left
+# out: Live bills the whole context again every turn, and with 65K TPM on the free tier it would throttle the call.
+author: given
+prompt: prompt.md
+must_equal: starter_prompt.md
+knowledge:
+  - data/price_guide.md
+  - data/paris_swiss_package_listing.md
+  - data/flight_fares_15dec.md
+  - data/company_facts.md
+  - data/custom_trip_builder_flow.md

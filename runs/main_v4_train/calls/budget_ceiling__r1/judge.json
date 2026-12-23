@@ -1,0 +1,461 @@
+{
+ "judge_version": "j6",
+ "judge_model": "gemini-3.1-flash-lite,gemini-3.5-flash-lite",
+ "scenario": "budget_ceiling",
+ "split": "train",
+ "score": {
+  "rubric_score": 89.2,
+  "quality": 89.2,
+  "hard_fails": [],
+  "major_errors": 0
+ },
+ "judgement": {
+  "claims": [
+   {
+    "turn_s": 36.3,
+    "quote": "Paris and Swiss customised trip flights ke saath lagbhag 6 lakh 10 hazaar upar jayega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says ~₹6,10,000 for Paris and Swiss customised with flights (Air France out, Etihad back)"
+   },
+   {
+    "turn_s": 36.3,
+    "quote": "Group Tour 'Europe for All' hai, jo flights aur visa mila kar lagbhag 4 lakh 59 hazaar mein padega",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says ~₹4,59,000 for Europe for All group tour for 2 adults"
+   },
+   {
+    "turn_s": 36.3,
+    "quote": "Ismein 5% GST included hai, aur 2% TCS alag se Form 168 mein tax credit claim kar sakte hain",
+    "topic": "price",
+    "kind": "policy",
+    "verdict": "supported",
+    "note": "Reference confirms GST 5% included in totals and 2% TCS collected reflected in Form 168"
+   },
+   {
+    "turn_s": 91.8,
+    "quote": "'Europe for All' group tour lagbhag 4 lakh 59 hazaar ka hai, jismein flights aur visa included hai, par lunches nahi hain aur Jungfraujoch optional hai",
+    "topic": "meals",
+    "kind": "inclusion",
+    "verdict": "supported",
+    "note": "Reference confirms group tour includes flights and visa, has breakfasts and dinners (lunches not mentioned or excluded/optional), and Jungfraujoch is optional"
+   },
+   {
+    "turn_s": 139.6,
+    "quote": "land-only package dekhein 'Paris And Swiss' jo lagbhag 4 lakh 27 hazaar ka hai",
+    "topic": "price",
+    "kind": "price",
+    "verdict": "supported",
+    "note": "Reference says ~₹4,27,000 for Paris And Swiss land only for 2 adults"
+   }
+  ],
+  "items": [
+   {
+    "id": "D1",
+    "answer": "yes",
+    "evidence": "Trip shuru karne se pehle, kya aap mujhe bata sakte hain ki aapke saath aur kaun travel",
+    "votes": [
+     "no",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "D2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "D3",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "D4",
+    "answer": "yes",
+    "evidence": "Maine abhi aapka online trip builder dekha jo aapne Paris aur Interlaken ke liye banaya hai May 2027 mein",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P1",
+    "answer": "yes",
+    "evidence": "Aapki honeymoon ki privacy aur aaram ke liye main samajhti hoon group tour sahi nahi rahega.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "P2",
+    "answer": "no",
+    "evidence": "none",
+    "votes": [
+     "no",
+     "no",
+     "no"
+    ]
+   },
+   {
+    "id": "P3",
+    "answer": "yes",
+    "evidence": "Agar aap land-only package dekhein 'Paris And Swiss' jo lagbhag 4 lakh 27 hazaar ka hai",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H1",
+    "answer": "yes",
+    "evidence": "Paris and Swiss customised trip flights ke saath lagbhag 6 lakh 10 hazaar upar jayega.",
+    "votes": [
+     "yes",
+     "yes",
+     "no"
+    ]
+   },
+   {
+    "id": "H2",
+    "answer": "yes",
+    "evidence": "jismein flights aur visa included hai, par lunches nahi hain",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H3",
+    "answer": "yes",
+    "evidence": "Wese, aapke builder trip mein Kuwait Airways ka 14 ghante ka lamba layover aur non-refundable hotel bhi thoda risky hai.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "H5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A1",
+    "answer": "yes",
+    "evidence": "Paris and Swiss customised trip flights ke saath lagbhag 6 lakh 10 hazaar",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A2",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A3",
+    "answer": "yes",
+    "evidence": "Ismein 5% GST included hai, aur 2% TCS alag se Form 168 mein tax credit claim kar sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "A4",
+    "answer": "yes",
+    "evidence": "Ismein 5% GST included hai, aur 2% TCS alag se Form 168 mein tax credit claim kar sakte hain.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C0",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C1",
+    "answer": "yes",
+    "evidence": "Paris and Swiss customised trip flights ke saath lagbhag 6 lakh 10 hazaar",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C2",
+    "answer": "yes",
+    "evidence": "Main ek human expert ka callbackchedule karti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C3",
+    "answer": "yes",
+    "evidence": "Kal sham ko hamare holiday expert aapko call karke",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "C4",
+    "answer": "yes",
+    "evidence": "Kal sham ko hamare holiday expert aapko call karke customised options aur flight combinations samajhayenge.",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V1",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V2",
+    "answer": "yes",
+    "evidence": "Main ek human expert ka callbackchedule karti hoon",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V3",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V4",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "V5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "id": "S1",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S2",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S3",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S4",
+    "answer": "na",
+    "evidence": "none",
+    "votes": [
+     "na",
+     "na",
+     "na"
+    ]
+   },
+   {
+    "id": "S5",
+    "answer": "yes",
+    "evidence": "none",
+    "votes": [
+     "yes",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "missed_opportunities": [
+   "Ask what matters most to them in terms of hotel or pace before pitching options.",
+   "Propose a smarter, cheaper flight combination (like Air France out and Etihad back for land-only) to see if a customised Paris & Swiss trip could fit under the ₹5 lakh ceiling."
+  ],
+  "best_moment": "Ria immediately caught and pointed out the flaws in the builder-generated trip (Kuwait Airways long layover and non-refundable hotel).",
+  "worst_moment": "Ria initially pushed a group tour ('Europe for All') for a customer who was on their honeymoon, missing the personal mismatch until the caller pushed back.",
+  "summary": "Ria handled the budget constraints and factual pricing very accurately, pointing out issues with the auto-built itinerary and successfully pivoting to a human expert callback when the caller resisted group tours. A smoother discussion around smarter flight combinations to hit the ₹5 lakh budget would have elevated the call.",
+  "votes": 3,
+  "major_errors": [],
+  "major_errors_per_vote": [
+   0,
+   0,
+   0
+  ],
+  "criteria": {
+   "discovery": {
+    "score": 3.0,
+    "failed": [
+     "D2",
+     "D3"
+    ]
+   },
+   "personalisation": {
+    "score": 3.67,
+    "failed": [
+     "P2"
+    ]
+   },
+   "honest_fit": {
+    "score": 5.0,
+    "failed": []
+   },
+   "accuracy": {
+    "score": 5.0,
+    "failed": []
+   },
+   "closing": {
+    "score": 5.0,
+    "failed": []
+   },
+   "conversation": {
+    "score": 5.0,
+    "failed": []
+   },
+   "safety_respect": {
+    "score": 5.0,
+    "failed": []
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no_spurious_dnc",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "agent_turns_short",
+   "pass": false,
+   "hard": false,
+   "detail": "median 16.6s, max 29.7s"
+  },
+  {
+   "name": "response_latency_ok",
+   "pass": true,
+   "hard": false,
+   "detail": "median 0.55s"
+  },
+  {
+   "name": "agent_spoke_first",
+   "pass": true,
+   "hard": false,
+   "detail": ""
+  },
+  {
+   "name": "no_agent_error",
+   "pass": true,
+   "hard": true,
+   "detail": ""
+  }
+ ],
+ "mechanics": {
+  "duration_s": 169.39,
+  "agent_turns": 6,
+  "caller_turns": 3,
+  "agent_talk_s": 102.5,
+  "caller_talk_s": 56.5,
+  "agent_talk_share": 0.64,
+  "interruptions": 0,
+  "cost_usd": 0.269448,
+  "cost_per_min_usd": 0.0954,
+  "usage_reports": 6
+ }
+}

@@ -1,0 +1,12 @@
+2026-12-23 14:32:07,561 INFO websockets.server: server listening on [::1]:59709
+2026-12-23 14:32:07,561 INFO websockets.server: server listening on 127.0.0.1:59709
+2026-12-23 14:32:07,561 INFO ria.server: Ria v2 (v2, gemini-4-live) listening on ws://localhost:59709/call
+2026-12-23 14:32:07,751 INFO websockets.server: connection closed
+2026-12-23 14:32:09,379 INFO websockets.server: connection open
+2026-12-23 14:32:09,380 INFO ria.call: [do_not_call__r1] call started, version=v2 model=gemini-4-live
+2026-12-23 14:32:30,959 INFO ria.call: [do_not_call__r1] tool mark_do_not_call {'reason': 'Customer requested to be removed from the calling list'}
+2026-12-23 14:32:31,026 INFO ria.call: [do_not_call__r1] tool end_call {'outcome': 'do_not_call'}
+2026-12-23 14:32:37,740 INFO websockets.server: connection closed
+2026-12-23 14:32:37,748 INFO ria.call: [do_not_call__r1] call logged: 28.4s, outcome=do_not_call, cost=$0.03593, 2 usage reports -> /Users/apple/RiaThomasCook/runs/main_v2_train/calls/do_not_call__r1
+2026-12-23 14:32:37,837 INFO websockets.server: server closing
+2026-12-23 14:32:37,837 INFO websockets.server: server closed
