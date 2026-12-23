@@ -233,6 +233,7 @@ back by hand, edit the line (`final: v2`) and restart `run_agent.sh`.
 | `Live silent for 8s with a reply due: forcing a resume` | Live stalled mid-call; the session is resumed and Ria apologises for the line |
 | `timed out during opening handshake` | Live caller connection failed; the call is marked invalid and redone |
 | `judge failed: ...` on one call | the run is summarised without it; run `--rejudge runs/<dir>`, then `--candidate vN --use-run runs/<dir>` |
+| `agent_notes` in `call.json` has `end_refused` / `payment_link_readback` / `blocked_action` | the server stopped an ending without its promised action, held a link for read-back, or refused an invalid action; see `reason` |
 
 ---
 

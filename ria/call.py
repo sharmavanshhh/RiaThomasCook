@@ -66,6 +66,32 @@ def _norm_args(args: dict) -> dict:
     return {k: int(v) if isinstance(v, float) and v.is_integer() else v for k, v in (args or {}).items()}
 
 
+_LAKH = r"(?:lakh|lac|lakhs|लाख)"
+_THOU = r"(?:thousand|hazaar|hazar|hajar|हज़ार|हजार|k)"
+
+
+def _close(x: int, y: int) -> bool:
+    return abs(x - y) <= max(1000, 0.01 * y)
+
+
+def spoken_amounts(text: str) -> list[int]:
+    """Rupee amounts in a transcript line: '6,10,000', '610000', 'Rs 2,24,000', '6 lakh 10 thousand',
+    '6 lakh 10,000', '6.1 lakh', '2 लाख 24 हज़ार'. Hindi number words aren't parsed (the read-back then applies)."""
+    t = text.lower().replace("₹", " ").replace("rs.", " ").replace("rs ", " ")
+    out = []
+    for m in re.finditer(rf"(\d+(?:\.\d+)?)\s*{_LAKH}(?:\s*(?:and\s*)?(\d[\d,]*)\s*({_THOU})?)?", t):
+        v = float(m.group(1)) * 100_000
+        if m.group(2):
+            rest = int(m.group(2).replace(",", ""))
+            v += rest * 1000 if m.group(3) or rest < 1000 else rest
+        out.append(int(v))
+    for m in re.finditer(r"\d[\d,]{3,}", t):
+        n = int(m.group().replace(",", ""))
+        if n >= 1000:
+            out.append(n)
+    return out
+
+
 def validate_payment_link(a: dict, already_sent: int) -> str | None:
     """Sanity rules for a payment link, independent of any one price list (leads and packages differ)."""
     import datetime as dt
@@ -101,6 +127,8 @@ class Call:
         self.lead: dict = {}
         self.rec = Recorder()
         self.events: list[dict] = []
+        self.agent_notes: list[dict] = []
+        self.end_refused = False
         self.transcript: list[dict] = []
         self.usage: list[dict] = []
         self.errors: list[str] = []
@@ -146,7 +174,12 @@ class Call:
         return soxr.ResampleStream(config.LIVE_OUT_RATE, config.IN_RATE, 1, dtype="int16", quality="HQ")
 
     def _event(self, direction: str, msg: dict):
-        self.events.append({"t_ms": round(self.now_ms()), "direction": direction, "message": msg})
+        """Wire messages (caller_to_agent / agent_to_caller) go to `events`, exactly as INTERFACE.md defines it;
+        the server's own notes (blocked action, payment-link read-back, session resumed) go to `agent_notes`."""
+        if direction in ("caller_to_agent", "agent_to_caller"):
+            self.events.append({"t_ms": round(self.now_ms()), "direction": direction, "message": msg})
+        else:
+            self.agent_notes.append({"t_ms": round(self.now_ms()), "kind": direction, **msg})
 
     async def send_json(self, msg: dict):
         self._event("agent_to_caller", msg)
@@ -460,9 +493,20 @@ class Call:
             args = _norm_args(dict(fc.args or {}))
             log.info("[%s] tool %s %s", self.call_id, fc.name, args)
             if fc.name == "end_call":
+                outcome = str(args.get("outcome") or "other")
+                missing = self._unkept_promise(outcome)
+                if missing:
+                    self._event("end_refused", {"outcome": outcome, "missing_action": missing})
+                    responses.append(types.FunctionResponse(id=fc.id, name=fc.name, response={
+                        "result": "not_ended",
+                        "reason": f"outcome '{outcome}' but {missing} was never called on this call. If the customer "
+                                  f"agreed to it, call {missing} now (it may say the payment link needs a read-back "
+                                  f"first: do that), then end the call. If they didn't agree, end with the outcome "
+                                  f"that actually happened."}))
+                    continue
                 responses.append(types.FunctionResponse(id=fc.id, name=fc.name,
                                                         response={"result": "ok, the line will close after you finish speaking"}))
-                self._schedule_end(str(args.get("outcome") or "other"))
+                self._schedule_end(outcome)
                 continue
             readback = self._readback_needed(fc.name, args)
             if readback:
@@ -487,12 +531,47 @@ class Call:
         if responses:
             await self.session.send_tool_response(function_responses=responses)
 
+    PROMISED_ACTION = {"booked": "send_payment_link", "details_sent": "send_whatsapp_details",
+                       "callback_scheduled": "request_callback"}
+
+    def _unkept_promise(self, outcome: str) -> str | None:
+        """Ria ending as booked / details_sent / callback_scheduled without having sent that action is a promise the
+        customer never gets. Refuse the hang-up once and say what's missing; a second end_call always goes through."""
+        need = self.PROMISED_ACTION.get(outcome)
+        if not need or self.end_refused:
+            return None
+        sent = {e["message"].get("name") for e in self.events if e["message"].get("type") == "action"}
+        if need in sent:
+            return None
+        self.end_refused = True
+        return need
+
+    def _figures_already_confirmed(self, args: dict) -> bool:
+        """True if one of Ria's turns this call stated both the amount due now and the total (in any common form),
+        and the customer spoke after that turn: the read-back already happened, so don't make her repeat it."""
+        try:
+            now_, total = int(args["amount_now_inr"]), int(args["total_trip_inr"])
+        except (KeyError, TypeError, ValueError):
+            return False
+        heard_after = lambda t0: any(seg[1] > t0 + 300 for seg in self.rec.voiced)
+        turns = [t for t in self.transcript if t["role"] == "agent"]
+        if self.agent_turn is not None:
+            turns.append({**self.agent_turn, "end_ms": self.now_ms()})
+        for t in turns:
+            said = spoken_amounts(t.get("text", ""))
+            if any(_close(x, now_) for x in said) and any(_close(x, total) for x in said) \
+                    and heard_after(t.get("start_ms", 0)):
+                return True
+        return False
+
     def _readback_needed(self, name: str, args: dict) -> str | None:
         """A payment link goes out only after Ria has read its exact figures to the customer and they answered.
         The first (valid) call is held; the same link is sent when it's requested again after the customer spoke."""
         if name != "send_payment_link" or self._guard_action(name, args):
             return None
         key = json.dumps(args, sort_keys=True)
+        if self._figures_already_confirmed(args):
+            return None
         held = self.readback
         if held and held[0] == key and any(seg[1] > held[1] + 300 for seg in self.rec.voiced):
             self.readback = None
@@ -627,6 +706,7 @@ class Call:
             "lead": self.lead,
             "transcript": sorted(self.transcript, key=lambda e: e["start_ms"]),
             "events": self.events,
+            "agent_notes": self.agent_notes,
             "usage": self.usage,
             "cost_usd": round(cost, 6),
             "cost_rule": "see ria/cost.py: itemised tokens at modality rate; un-itemised prompt/response and thoughts at TEXT rate",

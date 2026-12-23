@@ -95,7 +95,9 @@ How calls are simulated and judged: [`eval/README.md`](eval/README.md).
 `ria/cost.py` at the paid prices in `config/pricing.json` (source and date in the file):
 tokens the API itemises by modality are priced at that modality's rate; prompt/response tokens it does not itemise,
 thinking and tool-use tokens at the text rate; cached tokens at the full rate (no published Live cache price).
-That rule is written into every `call.json` as `cost_rule`. Ria's cost uses only `gemini-4-live`'s prices, which are verified
+That rule is written into every `call.json` as `cost_rule`. `call.json` → `events` holds exactly the INTERFACE.md
+messages; the server's own notes (a held or blocked action, a refused hang-up, a resumed session) are in
+`agent_notes`. Calls recorded before that split (everything in `runs/`) have those notes inside `events`. Ria's cost uses only `gemini-4-live`'s prices, which are verified
 against the published page. The other entries in `pricing.json` (caller, judge, optimiser: test tooling, not part of
 the agent's cost) are marked `verified: false` where I couldn't confirm a paid price. Where the cost goes: NOTES.md.
 
@@ -103,8 +105,10 @@ the agent's cost) are marked `verified: false` where I couldn't confirm a paid p
 
 - payment links are validated by the server before they're sent (amounts, travellers, date, at most 2 per call);
   a rejected link is never sent and the model is told why;
-- read-back: the first `send_payment_link` is held; the server tells Ria to read the exact figures to the customer,
-  and sends the link only when she asks again after the customer has answered;
+- read-back: a payment link goes out only once Ria has said its amount-now and total on the call and the customer
+  has answered; if she hasn't, the server holds the link and tells her to read the exact figures first;
+- no empty promises: if Ria ends a call as `booked`, `details_sent` or `callback_scheduled` without having sent that
+  action, the server refuses the hang-up once and tells her what's missing;
 - after `mark_do_not_call`, no further sales actions;
 - silent caller: Ria checks the line, then ends politely; the server ends it if she doesn't;
 - caller audio faster than real time is dropped; dead line after 20 s; hard cap 12 min with a wrap-up at 11;

@@ -5,7 +5,8 @@
 **Agent.** One Gemini Live session per call (`gemini-4-live`, audio in/out) behind the INTERFACE.md server. The
 system instruction is the prompt, a compact knowledge pack distilled from `data/`, and the sanitised lead. Anything
 that must never go wrong is enforced in code, not asked for in the prompt: payment-link sanity checks plus a
-read-back (the link is held until Ria has said its figures and the customer answered), no sales actions after
+read-back (no link until Ria has said its amounts and the customer answered), no "booked" or "details sent"
+ending without the matching action, no sales actions after
 do-not-call, silent-caller and dead-line handling, a 12-minute cap, an audio-flood guard, and resumption when Live
 drops, sends `go_away` or silently stalls.
 
@@ -37,7 +38,10 @@ drops, sends `go_away` or silently stalls.
   travelling" of someone who'd just called her an idiot. The judge scored the better call lower (see below).
 - **Live itself:** once the session stopped mid-word: no error, no `go_away`. That's now detected and resumed.
 - **Final (v7), known gaps:** when the father answers, she refuses price and details twice, but her opening has
-  already named the destination; she sometimes promises "I'll call you at 9" without calling `request_callback`.
+  already named the destination. In the final check she ended a call as "booked" after saying "I'll send the link
+  now" without ever sending it; the server now refuses such an ending once and tells her what's missing (same for
+  WhatsApp and callbacks). My first read-back made things worse: it held a link Ria had *already* read back, so
+  the customer left without it. It now recognises amounts she has already said.
 
 ## What didn't work
 
@@ -99,8 +103,7 @@ offer term (numbers re-checked against `data/`). The prompt is v2's, byte for by
 - **Cost:** activity-detection tuning with an interruption test set; a knowledge pack trimmed per lead.
 - **Production:**
   - confirm identity before naming the trip;
-  - require a tool call behind every promise;
-  - a read-back that recognises figures already spoken;
+  - parse Hindi number words in the read-back (today they fall back to a second read-back);
   - alerts on Live stalls and resumptions;
   - a human-handoff path;
   - live pricing.
